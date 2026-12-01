@@ -73,17 +73,17 @@ try{
   assert.match(await page.locator('figure').nth(1).locator('.figure').textContent(),/Transmit 101010; receive 010101/);
   return{topics:5};
  });
- await check('Scientific references retain zoom while live models stay in the lesson',async()=>{
+ await check('Lessons show their reference figures inline, with no enlarge buttons',async()=>{
   for(const t of topics.filter(t=>t.simulation)){
    await goto(t);
-   const reference=page.locator('figure.topic-demonstration').first(),live=page.locator('figure.topic-demonstration').nth(1);
-   assert.equal(await reference.getByRole('button',{name:'Enlarge figure',exact:true}).count(),1,t.id);
-   assert.equal(await live.locator('.figure-enlarge-actions').count(),0,t.id);
+   const reference=page.locator('figure.topic-demonstration').first();
+   assert.ok(await reference.locator('.course-static > svg, .course-static > img').count()>=1,t.id);
+   assert.equal(await page.locator('.figure-enlarge, .figure-enlarge-actions, dialog.figure-viewer').count(),0,t.id);
   }return{models:topics.filter(t=>t.simulation).length};
  });
- await check('Multi-diagram simulations redraw their geometry without duplicate zoom actions',async()=>{
+ await check('Multi-diagram simulations redraw their geometry in place',async()=>{
   await page.goto(base+'/courses/gt/ece6390/topics/look-triangle/');await page.waitForSelector('#figure > svg');
-  const figure=page.locator('#figure'),diagrams=figure.locator(':scope > svg:not(.legend-key)'),actions=page.locator('#figure + .figure-enlarge-actions button');
+  const figure=page.locator('#figure'),diagrams=figure.locator(':scope > svg:not(.legend-key)'),actions=page.locator('.figure-enlarge');
   assert.equal(await diagrams.count(),3);assert.equal(await actions.count(),0);
   const old=await diagrams.first().innerHTML();await page.locator('#input-gamma').evaluate(e=>{e.value='70';e.dispatchEvent(new Event('input',{bubbles:true}));});assert.notEqual(await diagrams.first().innerHTML(),old,'look-triangle redraws in place');
   assert.equal(await diagrams.count(),3);assert.equal(await actions.count(),0);
@@ -91,10 +91,15 @@ try{
  });
  await check('Dark static references retain their surface and text contrast, and large narrative figures fit mobile',async()=>{
   await page.emulateMedia({colorScheme:'dark'});await goto(topics.find(t=>t.id==='bpsk-detection'));
-  const figure=page.locator('figure').first(),source=figure.locator('.course-static > svg'),expected=await source.evaluate(svg=>{let n=svg.parentElement,bg;while(n){bg=getComputedStyle(n).backgroundColor;if(bg!=='transparent'&&bg!=='rgba(0, 0, 0, 0)')break;n=n.parentElement;}return{background:bg,fills:[...svg.querySelectorAll('text')].map(e=>getComputedStyle(e).fill)};});
-  await figure.getByRole('button',{name:'Enlarge figure',exact:true}).click();const dialog=page.locator('.figure-viewer');assert.equal(await dialog.locator('[data-viewer-background]').getAttribute('fill'),expected.background);assert.deepEqual(await dialog.locator('.fv-stage > svg text').evaluateAll(es=>es.map(e=>getComputedStyle(e).fill)),expected.fills);
-  const contrast=await dialog.evaluate((e,colors)=>{const luminance=s=>{const v=s.match(/[\d.]+/g).slice(0,3).map(x=>{const c=Number(x)/255;return c<=.04045?c/12.92:((c+.055)/1.055)**2.4;});return .2126*v[0]+.7152*v[1]+.0722*v[2];},a=luminance(colors.background);return Math.min(...colors.fills.map(fill=>{const b=luminance(fill);return(Math.max(a,b)+.05)/(Math.min(a,b)+.05);}));},expected);assert.ok(contrast>=4.5,'enlarged reference text contrast '+contrast);await page.screenshot({path:out+'/reference-viewer-dark.png'});await page.keyboard.press('Escape');
-  await page.setViewportSize({width:320,height:800});await page.goto(base+'/courses/gt/ece6390/study/exam-1/orbits/');await page.locator('.figure-enlarge').first().click();await page.getByRole('button',{name:'Fit the complete figure'}).click();const fitted=await page.locator('.fv-stage').evaluate(stage=>({width:stage.clientWidth,height:stage.clientHeight,imageWidth:stage.firstElementChild.getBoundingClientRect().width,imageHeight:stage.firstElementChild.getBoundingClientRect().height}));assert.ok(fitted.imageWidth<=fitted.width&&fitted.imageHeight<=fitted.height,JSON.stringify(fitted));await page.screenshot({path:out+'/narrative-fit-320.png'});await page.keyboard.press('Escape');await page.setViewportSize({width:1440,height:1050});await page.emulateMedia({colorScheme:'light'});return{darkContrast:contrast,fitted};
+  const source=page.locator('figure').first().locator('.course-static > svg');
+  const contrast=await source.evaluate(svg=>{let n=svg.parentElement,bg;while(n){bg=getComputedStyle(n).backgroundColor;if(bg!=='transparent'&&bg!=='rgba(0, 0, 0, 0)')break;n=n.parentElement;}bg=bg||'rgb(255, 255, 255)';
+   const luminance=s=>{const v=s.match(/[\d.]+/g).slice(0,3).map(x=>{const c=Number(x)/255;return c<=.04045?c/12.92:((c+.055)/1.055)**2.4;});return .2126*v[0]+.7152*v[1]+.0722*v[2];};const a=luminance(bg);return Math.min(...[...svg.querySelectorAll('text')].map(e=>{const b=luminance(getComputedStyle(e).fill);return(Math.max(a,b)+.05)/(Math.min(a,b)+.05);}));});
+  assert.ok(contrast>=4.5,'reference text contrast '+contrast);await page.screenshot({path:out+'/reference-dark.png'});
+  await page.setViewportSize({width:320,height:800});await page.goto(base+'/courses/gt/ece6390/study/exam-1/orbits/');
+  assert.equal(await page.locator('.figure-enlarge, dialog.figure-viewer').count(),0);
+  const fitted=await page.locator('.narrative-figure :is(img,svg)').first().evaluate(e=>({width:e.getBoundingClientRect().width,viewport:document.documentElement.clientWidth}));
+  assert.ok(fitted.width<=fitted.viewport,JSON.stringify(fitted));await page.screenshot({path:out+'/narrative-fit-320.png'});
+  await page.setViewportSize({width:1440,height:1050});await page.emulateMedia({colorScheme:'light'});return{darkContrast:contrast,fitted};
  });
  await check('All default topics remain within desktop/mobile viewports in light and dark themes',async()=>{
   for(const scheme of ['light','dark'])for(const width of [320,390,1440]){await page.emulateMedia({colorScheme:scheme});await page.setViewportSize({width,height:1050});

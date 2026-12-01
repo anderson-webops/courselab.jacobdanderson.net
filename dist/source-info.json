@@ -70,8 +70,6 @@
     "favicon.svg": "6d5ac81a213f9e697420b1253e19f863056141567e64840e1314ee0b941f23a1",
     "fermi-model.js": "080a23db72e640288992d3097773c8d6a3129e20f2f966482f1cf2fe14572af4",
     "figure-registry.js": "8b78afe49e427550e672619bd81b01ee32350ef0f115cefa31e133e292a2d80b",
-    "figure-viewer.css": "5ca522cdde3f0a287bc9a01946fab80a08827338d30367240f3b197b094ff6c3",
-    "figure-viewer.js": "d2984f2f96a1a8d4b0a1ea5d8ce884ccc734ecbc504c0a172a0a716ce6a574de",
     "georgia-help.js": "7bbb649b328cdc33d3eb966feae1bc0e028db3ba7aeb629dadc0ac34d95826d5",
     "georgia-optimal.js": "92d3a30391c894daf252836fee9fdc95bda27956fb6707426de420a49a581912",
     "georgia-system-model.js": "33670b05355c49b7b5f7434e010e2c04b58402f7975cfe5e4b0d112a9c772b79",
@@ -268,7 +266,7 @@
     "narrative-figures/exam-2/wave-projection-3d.png": "0862ef176b611b310b32317b43abc9c614120d24ed00a4edf378b0bcd29cc983",
     "narrative-figures/exam-2/wave-propagation-effects.png": "550cb40d5857be93534b2f7b81017f163b5f7ce8666593b0390c2e52ad783b24",
     "narrative-figures/exam-2/wave-transverse.png": "178d90aa15d21ff4b2d2449ad0f83a3a841277dc1eae07c889f57b595435a8bb",
-    "narratives.css": "e7812c69c9e3814fd951e8bf835a3ce45274b19033a9a7d6dca4cd9786c8e4a5",
+    "narratives.css": "dbb35fd458281b22f8dfb5b394f8afc7a540f2b3ab2183b0fdb77998bffd27bd",
     "orbit-runtime.css": "6dd52dbf5c67b5616c75cfbe576d6677d4cc94128dea92819195648f3eed2afa",
     "orbit-types-topic.json": "245faf51230071f0cb8ebdd272239ae07f538872db0d7bd166ce30d5d51aa9dd",
     "orbit-types.js": "6b6cf0c776e99e7045ee2beb020311a59383eb382e8857d8fe7eb527134d879c",
@@ -347,5 +345,5 @@
     "https://www.youtube.com/watch?v=qjN4bdMASjE",
     "https://www.youtube.com/watch?v=ulCRyxC5H3o"
   ],
-  "version": "1.12.0"
+  "version": "1.12.1"
 }

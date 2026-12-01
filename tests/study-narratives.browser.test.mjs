@@ -36,16 +36,12 @@ try{
   }
   return{chapters:books.reduce((n,b)=>n+b.chapters.length,0),responsiveStates:states};
  });
- await check('Narrative figures enlarge clearly, zoom, and return keyboard focus',async()=>{
+ await check('Narrative figures appear inline without enlarge buttons',async()=>{
   await page.setViewportSize({width:390,height:900});await page.goto(new URL('/courses/gt/ece6390/study/exam-2/coding/',base).href);
-  const launch=page.locator('.figure-enlarge').first();await launch.click();
-  const dialog=page.locator('dialog.figure-viewer');assert.ok(await dialog.isVisible());
-  assert.equal(await dialog.locator('img').count(),1);
-  assert.ok(await dialog.locator('h2').textContent());
-  const before=Number(await dialog.locator('img').getAttribute('width'));
-  await dialog.getByRole('button',{name:'Zoom in',exact:true}).click();
-  assert.ok(Number(await dialog.locator('img').getAttribute('width'))>before);
-  await page.keyboard.press('Escape');assert.equal(await dialog.isVisible(),false);await assert.doesNotReject(()=>launch.evaluate(button=>{if(document.activeElement!==button)throw Error('Focus not restored');}));
+  assert.equal(await page.locator('.figure-enlarge, dialog.figure-viewer').count(),0);
+  const image=page.locator('.narrative-figure img').first();assert.ok(await image.isVisible());
+  const box=await image.evaluate(e=>({width:e.getBoundingClientRect().width,viewport:document.documentElement.clientWidth}));
+  assert.ok(box.width<=box.viewport,JSON.stringify(box));
  });
  await check('Lesson readings open the matching figure and retain their section on refresh',async()=>{
   for(const [topic,chapter,label] of [['array-normalization','link','fig:arr-normal'],['soft-decisions','coding','fig:vid789-soft-decisions'],['amplifier-backoff','advanced-digital','fig:vid789-amplifier']]){

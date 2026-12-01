@@ -144,7 +144,7 @@ def build_study_pages(root, csp, courses, page, relative, practice, index):
             body=('<main id="main" class="study-page"><p class="topic-breadcrumb"><a href="'+relative(file,COURSE)+'">ECE 6390</a> / <a href="../">'+book['title']+'</a></p>'
                   '<h1 id="'+chapter['label']+'">'+html.escape(chapter['title'])+'</h1>'+content+
                   '<nav class="topic-sequence" aria-label="Reading sequence">'+''.join(sequence)+'</nav></main>')
-            assets='<link rel="stylesheet" href="'+relative(file,'/assets/narratives.css')+'"><script src="'+relative(file,'/assets/topic-practice.js')+'" defer></script><script src="'+relative(file,'/assets/figure-viewer.js')+'" defer></script>'
+            assets='<link rel="stylesheet" href="'+relative(file,'/assets/narratives.css')+'"><script src="'+relative(file,'/assets/topic-practice.js')+'" defer></script>'
             out=dest/file;out.parent.mkdir(parents=True,exist_ok=True)
             out.write_text(page(file,chapter['title'],body,csp,courses,'gt/ece6390',extra=assets))
             chapter_links.append('<li><a href="'+relative(overview_file,chapter['route'])+'">'+html.escape(chapter['title'])+'</a></li>')
