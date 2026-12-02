@@ -53,12 +53,12 @@
     "byu-topics-part-b.json": "88210379e1f0cce754032356d5bbc6659d68603318b7934b7181bf294915c4ab",
     "catalog.css": "384764c75e5f89ed9df8764bca5394023e64d2ddfe8b2f52336639bcfbf17a72",
     "course-extensions.js": "70bde2df9603d750a7125404a8cf1437e6320ff85c805f32de6263f46e378f0b",
-    "course-figures.js": "7bf4d4364142464ad8772aaa3ca649cebe82235cdb4e4ec9a7057b4f5acf8bd0",
+    "course-figures.js": "3f8457941ffa16438e60fc96151e0faaaa396007976d99196e422a7bace29585",
     "course-lab.html": "cbbd184f816b1ad9a84e51b536e5b515eb0ccab23c0db1a55b4230c75318c1a8",
     "course-model-assets.json": "83c2320da1de8a78dddccd853b7f5d3926466a201d7a1c5bf32c025d653b3929",
     "course-navigation.js": "795637e84ef220716d873fdda3c7145350e1b3f529255b3deaebabd54da4b1ca",
     "course-pageview.js": "08814aa55cb32678ec066a6f05a61fba52b25beaea4562a0fcdcadd4d9faf9a2",
-    "course-topics/ece6390-narrative.json": "8d65ada8d7c1f45889b2979cbc568c8c804fda1cfb2bd8103197f9bb0c2bdbe7",
+    "course-topics/ece6390-narrative.json": "117f0094206474d10caa2f4221b1daf7c2bd90181783e8fc6016ac3f2dceaaf4",
     "course-topics/ece6612-applications.json": "46505a4a7ac142623129c73888adf7ecdb0cd5411946dd247493afa0fa4aaf53",
     "course-topics/ece6612-foundations.json": "a276dbf4f2cdcf3521ff2fa6f7037872173138f5a1c242fc865fdbf5a5abae8a",
     "course-topics/ece6612-protocols.json": "5a320bb2642b6f86927297d3d02536e2293fb52f125a56d5dd43b54ba5df9cc1",
@@ -67,7 +67,7 @@
     "device-models.js": "e70e4f4e72f4aa728a91edb62782a3c70fe30d9e03ff29f8cef20a5e70cc0bae",
     "ece6390-models.js": "73ed816032c281311e3299b2c586d84e32d5633bdb0b8ec0c995b0261e7da06b",
     "ece6390-signal-link-models.js": "cae4fe98afd9da55e28df19d8a6dd96c8ea483ead476dca66091c0171bfcd1ba",
-    "ece6390-timing-geometry-models.js": "3003682cb827f8ede36d94ea9c7adc48cdae41d40fcaa448ff4e3d975c8fc494",
+    "ece6390-timing-geometry-models.js": "e1f9063fa01be631ff3f52c87fdeec91af82d34c32a158defaa4c52ba33348a4",
     "favicon.svg": "6d5ac81a213f9e697420b1253e19f863056141567e64840e1314ee0b941f23a1",
     "fermi-model.js": "080a23db72e640288992d3097773c8d6a3129e20f2f966482f1cf2fe14572af4",
     "figure-registry.js": "8b78afe49e427550e672619bd81b01ee32350ef0f115cefa31e133e292a2d80b",
@@ -403,7 +403,7 @@
     "site.js": "54e3d11c5eca82748f3a574a5526fe35b3160e20b9b1afb4d8d3e832a86cd427",
     "solar-acceleration-visualizer.html": "8f2b49f1315fde5973ff1bb87cadf40900ed27e94f9ea2326c11ff8764ce5cea",
     "spatial-devices.js": "79b3fdab7f92c67422a98a3b588d0052d1e4734e41845c4ba0ae0685190b4f9c",
-    "spatial-figures.js": "25a49ca51e5482bf1728dc607d2acbd07c2ad50a7b76c1b6f061aeaf2ef27ca9",
+    "spatial-figures.js": "34d255f1aef4638238f3d0953777dd8af1d3f722fc87c07d7b57ba68c70e2cb6",
     "spatial-navigation.js": "fd4104aada2663abff4788897d469ae969a854205bec3336301c722ccfbfb845",
     "spatial-systems.js": "06f1ee429195367b065224f2f9e7c730a6e8e71cf43fe02e2982bd2e7cc7637f",
     "spatial-waves.js": "fbc4294d273816f69c9a650aa3bc5081f210d680e84b3dd116c81f38077af1be",
@@ -463,5 +463,5 @@
     "https://www.youtube.com/watch?v=qjN4bdMASjE",
     "https://www.youtube.com/watch?v=ulCRyxC5H3o"
   ],
-  "version": "1.14.0"
+  "version": "1.14.1"
 }

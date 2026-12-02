@@ -16,7 +16,7 @@
     const stats=document.createElement('div');stats.className='stats';stats.setAttribute('aria-live','polite');
     const equation=document.createElement('div');equation.className='equation';const note=document.createElement('p');note.className='note';
     const outputs=new Map();
-    const draw=()=>{const r=model.render(values,U);figure.classList.remove('course-static');figure.innerHTML=r.svg;stats.replaceChildren();for(const[label,value]of(r.stats||[]).slice(0,3)){const d=document.createElement('div');d.className='stat';const s=document.createElement('span'),b=document.createElement('strong');s.textContent=label;b.textContent=value;d.append(s,b);stats.append(d);}equation.innerHTML=r.equation||'';note.textContent=r.note||'';for(const c of model.controls){const option=c.options?.find(option=>option.value===values[c.id]);outputs.get(c.id).textContent=option?option.label:U.fmt(values[c.id],3)+(c.unit?' '+c.unit:'');}};
+    const draw=()=>{const r=model.render(values,U);figure.classList.remove('course-static');figure.innerHTML=r.svg;stats.replaceChildren();for(const[label,value,notation]of(r.stats||[]).slice(0,3)){const d=document.createElement('div');d.className='stat';const s=document.createElement('span'),b=document.createElement('strong');s.textContent=label;if(notation){s.append(" ");s.insertAdjacentHTML("beforeend",notation);}b.textContent=value;d.append(s,b);stats.append(d);}equation.innerHTML=r.equation||'';note.textContent=r.note||'';for(const c of model.controls){const option=c.options?.find(option=>option.value===values[c.id]);outputs.get(c.id).textContent=option?option.label:U.fmt(values[c.id],3)+(c.unit?' '+c.unit:'');}};
     const save=()=>{
       try{
         const url=new URL(location.href);

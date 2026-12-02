@@ -51,7 +51,7 @@ try{
     assert.equal(await azimuth.inputValue(),originalAzimuth,'A click leaves the camera alone');
     await drag(figure);
     assert.notEqual(await figure.innerHTML(),original);
-    assert.notEqual(await azimuth.inputValue(),originalAzimuth);
+    assert.ok(Number(await azimuth.inputValue()) < Number(originalAzimuth));
     assert.notEqual(await elevation.inputValue(),originalElevation);
     assert.equal(await page.locator('#stats').textContent(),stats);
     const rotatedAzimuth=await azimuth.inputValue(),rotatedElevation=await elevation.inputValue();
@@ -82,7 +82,15 @@ try{
       await figure.waitFor();
       const before=await slider.inputValue();
       await drag(figure);
-      assert.notEqual(await slider.inputValue(),before,route);
+      const after=Number(await slider.inputValue());
+      assert.equal((Number(before)-after+360)%360,34,route);
+      await drag(figure,-75,0);
+      assert.equal(Number(await slider.inputValue()),Number(before),route);
+      if(route.includes('satellite-scan-angle')){
+        assert.ok(await page.locator('.topic-reading math msub').count()>10);
+        assert.equal(await page.locator('.stats math msub').count(),2);
+        assert.doesNotMatch(await page.locator('main').innerText(),/u_[xy]|q̂_[gs]|θ_scan/);
+      }
     }
   });
   await check('Spatial labels remain inside their figures at camera corners on phones and desktops',async()=>{

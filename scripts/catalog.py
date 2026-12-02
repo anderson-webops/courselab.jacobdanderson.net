@@ -42,8 +42,14 @@ def page(file, title, body, csp, courses, current=None, extra='', noindex=False,
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="{csp}"><title>{html.escape(title) + (' | Course Lab' if title != 'Course Lab' else '')}</title><link rel="canonical" href="{PRIMARY+(canonical or route(file))}">{'<meta name="robots" content="noindex">' if noindex else ''}<link rel="icon" href="{relative(file,'/assets/favicon.svg')}" type="image/svg+xml">{css}{extra}</head><body class="topic-site"><a class="lab-skip" href="#main">Skip to content</a>{header(file,courses,current)}{body}</body></html>'''
 
 
-def practice(ident, questions):
-    e = html.escape
+def inline_equations(text, equations):
+    if not equations:
+        return html.escape(text)
+    pattern = '(' + '|'.join(re.escape(key) for key in sorted(equations, key=len, reverse=True)) + ')'
+    return ''.join(equations.get(part, html.escape(part)) for part in re.split(pattern, text))
+
+
+def practice(ident, questions, e=html.escape):
     return '<section class="topic-reading practice"><h2>Practice</h2>'+''.join(f'''<article class="practice-question" data-practice="{ident}-{n}"><h3>{n}. {e(q['prompt'])}</h3><label for="attempt-{n}">Your reasoning</label><textarea id="attempt-{n}" rows="4" maxlength="8000"></textarea><div class="practice-actions"><button type="button" data-hint aria-controls="hint-{n}">Hint</button><button type="button" data-compare aria-controls="answer-{n}" disabled>Compare reasoning</button></div><p id="hint-{n}" class="practice-hint" hidden>{e(q['hint'])}</p><p id="answer-{n}" class="practice-answer" hidden>{e(q['answer'])}</p></article>''' for n,q in enumerate(questions,1))+'</section>'
 
 
@@ -146,8 +152,10 @@ def build_catalog(root, csp):
         file='courses/'+key+'/topics/'+t['id']+'/index.html'
         e=html.escape
         assert '<script' not in t['figureSvg'] and 'style=' not in t['figureSvg'] and 'onload=' not in t['figureSvg']
+        def prose(text):
+            return inline_equations(text, t.get('inlineMath'))
         model_attr = f' data-course-figure="{e(t["simulation"])}"' if t.get('simulation') else ''
-        body=f'<main id="main" class="topic-page"><p class="topic-breadcrumb"><a href="{relative(file,"/courses/"+key+"/")}">{e(next(c["displayCode"] for c in courses if c["institution"]+"/"+c["code"]==key))}</a></p><h1>{e(t["title"])}</h1><figure class="topic-demonstration"{model_attr}><div class="figure course-static" role="region" tabindex="0" aria-label="{e(t["heading"])}">{t["figureSvg"]}</div><figcaption>Fig. 1. {e(t["heading"])}</figcaption></figure><section class="topic-reading"><h2>From the figure to the concept</h2><p>Fig. 1 shows {e(t["problem"])}</p>'+''.join('<p>'+e(p)+'</p>' for p in t['explanation'])+'</section><section class="topic-reading"><h2>Example</h2><p>'+e(t['example'])+'</p></section><details><summary>Sources and scope</summary><ul>'+''.join('<li>'+e(s)+'</li>' for s in t['sourceNotes'])+'</ul></details>'+practice(key.replace('/','-')+'-'+t['id'],t['questions'])+'</main>'
+        body=f'<main id="main" class="topic-page"><p class="topic-breadcrumb"><a href="{relative(file,"/courses/"+key+"/")}">{e(next(c["displayCode"] for c in courses if c["institution"]+"/"+c["code"]==key))}</a></p><h1>{e(t["title"])}</h1><figure class="topic-demonstration"{model_attr}><div class="figure course-static" role="region" tabindex="0" aria-label="{e(t["heading"])}">{t["figureSvg"]}</div><figcaption>Fig. 1. {e(t["heading"])}</figcaption></figure><section class="topic-reading"><h2>From the figure to the concept</h2><p>Fig. 1 shows {e(t["problem"])}</p>'+''.join('<p>'+prose(p)+'</p>' for p in t['explanation'])+'</section><section class="topic-reading"><h2>Example</h2><p>'+prose(t['example'])+'</p></section><details><summary>Sources and scope</summary><ul>'+''.join('<li>'+e(s)+'</li>' for s in t['sourceNotes'])+'</ul></details>'+practice(key.replace('/','-')+'-'+t['id'],t['questions'],prose)+'</main>'
         scripts = ['topic-practice.js']
         if model_attr:
             scripts = ['figure-utils.js','figure-registry.js']+model_assets.get(key,[])+['course-figures.js','topic-practice.js']

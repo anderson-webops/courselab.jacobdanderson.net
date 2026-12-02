@@ -175,7 +175,7 @@
         m+=sc.label(P(add(z.sat,scale(z.qs,RS*.45))),`scan ${U.fmt(z.scan,2)}° at the satellite`,U.C.a,0,-16);
         return m;
       });
-      return{svg,stats:[['Ground elevation, azimuth',`${U.fmt(z.el,2)}°, ${U.fmt(z.az,1)}°`],['Satellite scan angle',`${U.fmt(z.scan,3)}°`],['Antenna direction cosines (uₓ, u_y)',`(${U.fmt(z.ux,4)}, ${U.fmt(z.uy,4)})`]],
+      return{svg,stats:[['Ground elevation, azimuth',`${U.fmt(z.el,2)}°, ${U.fmt(z.az,1)}°`],['Satellite scan angle',`${U.fmt(z.scan,3)}°`],['Antenna direction cosines',`(${U.fmt(z.ux,4)}, ${U.fmt(z.uy,4)})`, '<math><mo>(</mo><msub><mi>u</mi><mi>x</mi></msub><mo>,</mo><msub><mi>u</mi><mi>y</mi></msub><mo>)</mo></math>']],
         equation:'q̂<sub>g</sub> = (r<sub>s</sub> − r<sub>g</sub>)/R; q̂<sub>s</sub> = −q̂<sub>g</sub>; El = asin(q̂<sub>g</sub>·û); θ<sub>scan</sub> = acos(q̂<sub>s</sub>·ẑ<sub>s</sub>); u<sub>x</sub> = q̂<sub>s</sub>·x̂<sub>s</sub>, u<sub>y</sub> = q̂<sub>s</sub>·ŷ<sub>s</sub>',
         note:`Spherical Earth, a geostationary satellite over longitude 0 and an antenna z axis pointing from the satellite to the aim point; x̂ points east and ŷ = ẑ × x̂. Slant range here is ${U.fmt(z.range,0)} km. ${z.el<0?'This station is below its horizon, so the ray is blocked by Earth.':'Ground angles use the station horizon; the scan angle uses the satellite antenna axes.'}`};
     },

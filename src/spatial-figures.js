@@ -90,7 +90,7 @@ const Spatial=(() => {
     }
     function move(event){
       if(drag?.id!==event.pointerId)return;
-      drag.delta=[event.clientX-drag.start[0],event.clientY-drag.start[1]];
+      drag.delta=[drag.start[0]-event.clientX,event.clientY-drag.start[1]];
       if(!drag.rotating && Math.hypot(...drag.delta)<4)return;
       drag.rotating=true;
       host.dataset.cameraDragging='';
