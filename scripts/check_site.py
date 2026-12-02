@@ -32,7 +32,7 @@ class Page(HTMLParser):
             self.canonical.append(attrs.get('href'))
         if attrs.get('id'):
             self.ids.append(attrs['id'])
-        for key in ('src', 'href'):
+        for key in ('src', 'href', 'poster'):
             if attrs.get(key):
                 self.assets.append((tag, key, attrs[key], attrs.get('rel')))
 
@@ -80,7 +80,11 @@ def check():
             target = (file.parent / unquote(parsed.path)).resolve()
             assert target.is_relative_to(dist), f'Path escapes dist: {url}'
             if tag in ('video', 'track'):
-                assert target.relative_to(dist).as_posix() in media, f'Unlisted media {url}'
+                path = target.relative_to(dist).as_posix()
+                if key == 'poster':  # host-provided thumbnail beside each listed segment
+                    assert path.endswith('.jpg') and path[:-4] + '.mp4' in media, f'Poster without a listed segment {url}'
+                else:
+                    assert path in media, f'Unlisted media {url}'
                 continue
             if target.is_dir():
                 target /= 'index.html'

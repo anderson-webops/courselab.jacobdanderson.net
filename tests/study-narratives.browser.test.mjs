@@ -43,14 +43,15 @@ try{
   const box=await image.evaluate(e=>({width:e.getBoundingClientRect().width,viewport:document.documentElement.clientWidth}));
   assert.ok(box.width<=box.viewport,JSON.stringify(box));
  });
- await check('Readings end with their video segments and fetch nothing until play',async()=>{
+ await check('Readings end with their video segments and fetch only posters until play',async()=>{
   const segments=JSON.parse(await readFile(new URL('../src/video-segments.json',import.meta.url),'utf8')).books;
-  const media=[];const listen=r=>{if(new URL(r.url()).pathname.startsWith('/media/'))media.push(r.url());};page.on('request',listen);
+  const media=[];const listen=r=>{const p=new URL(r.url()).pathname;if(p.startsWith('/media/')&&!p.endsWith('.jpg'))media.push(r.url());};page.on('request',listen);
   for(const [book,slug] of [['exam-2','apertures'],['exam-2','navigation'],['exam-1','orbits']]){
    await page.goto(new URL('/courses/gt/ece6390/study/'+book+'/'+slug+'/',base).href);
    const section=page.locator('section.study-videos');assert.equal(await section.count(),1,slug);
    const videos=section.locator('video');assert.equal(await videos.count(),segments[book][slug].length,slug);
    assert.deepEqual(await videos.evaluateAll(v=>[...new Set(v.map(x=>x.preload+'|'+x.querySelectorAll('track[kind="captions"]').length))]),['none|1']);
+   assert.deepEqual(await videos.evaluateAll(v=>v.filter(x=>x.getAttribute('poster')!==x.getAttribute('src').replace(/\.mp4$/,'.jpg')).length),0,'each poster is the .jpg beside its .mp4');
    assert.ok(await section.evaluate(e=>e.nextElementSibling&&e.nextElementSibling.matches('.practice')),'video section sits directly above Practice');
    await section.scrollIntoViewIfNeeded();
   }
@@ -61,7 +62,7 @@ try{
    assert.equal(await section.locator('video').count(),topics[ident].length,ident);
    assert.ok(await section.evaluate(e=>e.nextElementSibling&&e.nextElementSibling.matches('.practice')),'lesson videos sit directly above Practice: '+ident);
   }
-  page.off('request',listen);assert.deepEqual(media,[],'segments load only on play');
+  page.off('request',listen);assert.deepEqual(media,[],'videos and captions load only on play');
   return{checkedChapters:3,checkedLessons:3};
  });
  await check('Lesson readings open the matching figure and retain their section on refresh',async()=>{

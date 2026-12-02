@@ -52,7 +52,7 @@ The detection/coding additions and the timing, synchronization and link-geometry
 
 ## Study-video segments
 
-Each ECE 6390 study reading, and each ECE 6390 lesson with a matching topic, ends with a **Video segments** list placed directly above its Practice section. The segments are lossless chapter cuts of the two published study videos with English WebVTT captions. `src/video-segments.json` lists the segments for every reading chapter (`books`) and the curated segments for each lesson (`topics`). The players use `preload="none"`, so a page requests nothing from `/media/` until a viewer presses play.
+Each ECE 6390 study reading, and each ECE 6390 lesson with a matching topic, ends with a **Video segments** list placed directly above its Practice section. The segments are lossless chapter cuts of the two published study videos with English WebVTT captions. `src/video-segments.json` lists the segments for every reading chapter (`books`) and the curated segments for each lesson (`topics`). The players use `preload="none"` with a `poster` that points to the `.jpg` thumbnail beside each `.mp4`, so a page loads only the thumbnails from `/media/` and fetches a video when a viewer presses play.
 
 The media files are not part of `dist/`. They ship separately as the segment archive (`media/ece6390/exam-1|exam-2/NN-slug.mp4|.vtt`, `manifest.json`, `SHA256SUMS`, `README.txt`), which the host extracts into a persistent directory and serves at `/media/` for every hostname; `deploy/nginx-course-lab.example.conf` shows the location block. The page CSP includes `media-src 'self'`. `scripts/check_site.py` accepts a `<video>` or `<track>` path only if it appears in the manifest.
 

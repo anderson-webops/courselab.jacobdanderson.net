@@ -100,12 +100,18 @@ QUESTIONS = {
 
 
 def video_section(file, relative, segments):
-    """Chapter segments of the study videos, served by the host at /media/; nothing loads until play."""
+    """Chapter segments of the study videos, served by the host at /media/.
+
+    Only the poster (the .jpg beside each .mp4) loads with the page; preload="none" defers the video until play.
+    """
     items = []
     for n, seg in enumerate(segments, 1):
+        assert seg['video'].endswith('.mp4'), seg['video']
+        poster = seg['video'][:-len('.mp4')] + '.jpg'
         minutes, seconds = divmod(round(seg['seconds']), 60)
         label = ' · '.join(x for x in (f'{minutes}:{seconds:02d}', seg['part'], seg.get('worked') or '') if x)
-        items.append('<li><div class="study-video"><video controls preload="none" playsinline width="1920" height="1080" src="'
+        items.append('<li><div class="study-video"><video controls preload="none" playsinline width="1920" height="1080" poster="'
+                     + html.escape(relative(file, poster), quote=True) + '" src="'
                      + html.escape(relative(file, seg['video']), quote=True) + '"><track kind="captions" srclang="en" label="English" src="'
                      + html.escape(relative(file, seg['captions']), quote=True) + '"></video><p class="study-video-caption"><strong>'
                      + html.escape(seg['title']) + '</strong> <span class="study-video-meta">' + html.escape(label) + '</span></p></div></li>')
