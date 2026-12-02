@@ -478,11 +478,11 @@
   "aperture-phasors": {
     "problem": "how the aperture field distribution determines an angular radiation pattern.",
     "explanation": [
-      "Each illuminated aperture point contributes a field with a direction-dependent path phase. In this scalar one-dimensional model, F(θ) is proportional to ∫Eₐ(x) exp(jkx sin θ) dx.",
-      "Uniform illumination over width a produces a sinc-shaped field factor, with first null at sin θ = λ/a. Increasing electrical width makes contributions cancel at a smaller departure from boresight.",
-      "An edge amplitude taper can reduce sidelobes while broadening the main beam. Separately normalizing each curve hides absolute gain differences. In a discrete equal-amplitude exercise, amplitude tapering changes a constraint; phase choices and allowed element locations are separate design variables."
+      "A dish feed illuminates the reflector. A narrower feed can leave the rim weaker than the centre. On a phased array, each element’s feed amplitude can be adjusted directly. A digital receiver can multiply the sampled signal from each channel by the same weights before adding them.",
+      "The far-field pattern samples the spatial Fourier transform of the aperture field. A hard edge in a uniformly lit opening produces sidelobes. Reducing the field gradually toward the edges works like applying a window before an FFT. The simulator weights a rectangular opening along one axis, a circular opening by radius, or 17 discrete channels along a line.",
+      "Watch the neighboring receiver as you change the taper. Lower sidelobes can reject an interfering broadcast, while a wider main beam can admit a nearby interferer. A uniform aperture has the highest taper efficiency. At equal aperture power, stronger taper generally lowers peak gain and effective collecting area."
     ],
-    "example": "For a uniform width a = 4λ, the first null is at asin(1/4) ≈ 14.5°. This is a field zero and therefore also a power zero.",
+    "example": "Select the circular dish, set its diameter to 10 wavelengths and place the neighbor at 9.5°. With the cosine profile, a taper strength of 0.40 leaves the rim field at 60% of the centre, or 36% in local power density. Compare the two power readings, then move the neighbor closer to boresight. Each curve is referenced to its own peak.",
     "questions": [
       {
         "prompt": "Why can a tapered pattern look better in sidelobes without establishing a larger absolute peak gain?",

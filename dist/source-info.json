@@ -49,6 +49,7 @@
   ],
   "source_sha256": {
     "additional-course-topics.json": "c5b63044c854e081416598ad3a2c69ac16275cc82df792163354d1f04a1b52ca",
+    "aperture-taper.js": "9a4dad7a472f374c07b9fce4d43f44bd79ce7b55d75297ba3ea83b674423324b",
     "byu-topics-part-a.json": "74cac3c2fabc485337116536ddcee8034e9f9a3aefa8bfcdaf858b980d05e9cb",
     "byu-topics-part-b.json": "88210379e1f0cce754032356d5bbc6659d68603318b7934b7181bf294915c4ab",
     "catalog.css": "384764c75e5f89ed9df8764bca5394023e64d2ddfe8b2f52336639bcfbf17a72",
@@ -412,7 +413,7 @@
     "study-narratives.json": "5290035cbdf4abc5f39fd0e56df95e9b59cacc39342ca955fdcd2eb060bcfe5f",
     "sun-view.html": "621291cfebba79f65e737c85ec6d2109c742a1d82011802dc1c36a2ab0dfa1e6",
     "sun-view.js": "70301ffa1b839e387ee0c4cfe787f4bdfceed2bffbe5cb7589beab5dc2a66de1",
-    "topic-content.json": "2ca1b6e080d0b838860130536078da432ca58565879d155d1d94d4aec2145bee",
+    "topic-content.json": "ef1ba2cd73e89c33cbcd1643b3fac765ee74ec1f7b7e200807bba263fbba29e4",
     "topic-extensions.json": "653d3ee8c32b92ff1af03609eb21d822a5c84755ab44ca4b70c49263e334db4c",
     "topic-groups.json": "45bcdd0fa99ae961574417bffb9cc9960456d98877945fbba0dba463aa2af9cf",
     "topic-navigation.json": "d92cc056c59e1b19f4ae4644d008f4391864b70b96a1c465b2f05170265b3c8a",
@@ -463,5 +464,5 @@
     "https://www.youtube.com/watch?v=qjN4bdMASjE",
     "https://www.youtube.com/watch?v=ulCRyxC5H3o"
   ],
-  "version": "1.14.1"
+  "version": "1.15.0"
 }

@@ -122,6 +122,10 @@ def course_lab(source):
   return 'Supplied course notes and guided reading';
 }
 const groups=[""")
+    # Upgrade the supplied aperture demonstration in place, preserving its route and saved controls.
+    aperture_start = js.index('  function apertureSum(')
+    aperture_end = js.index("  modules.push({\n    id:'circular-aperture'", aperture_start)
+    js = js[:aperture_start] + (ROOT / 'src/aperture-taper.js').read_text() + '\n' + js[aperture_end:]
     for ident, title in TITLE_OVERRIDES.items():
         js, count = re.subn(r"(id:'" + ident + r"',group:'[A-Za-z]+',title:')[^']*'", lambda m: m.group(1) + title + "'", js)
         assert count == 1, ident
