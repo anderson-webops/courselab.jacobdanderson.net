@@ -104,7 +104,7 @@ try {
       }
       return { states, failures };
     });
-    assert.equal(result.states, 646);
+    assert.equal(result.states, 653);
     assert.deepEqual(result.failures, []);
     return result;
   });
@@ -115,6 +115,10 @@ try {
     for (const module of modules) {
       await page.evaluate(id => CourseLab.select(id), module.id);
       for (const control of module.controls) {
+        // All window functions reduce to uniform illumination at zero taper.
+        if (module.id === 'aperture-phasors' && control.id === 'window') {
+          await page.locator('#input-taper').fill('0.4');
+        }
         const before = await page.locator('#figure').innerHTML() + await page.locator('#stats').innerHTML();
         const input = page.locator(`#input-${control.id}`);
         if (control.options) {
