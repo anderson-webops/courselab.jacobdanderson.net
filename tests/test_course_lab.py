@@ -46,7 +46,7 @@ class CourseLabTests(unittest.TestCase):
                     == 'content-security-policy']
         self.assertEqual(len(policies), 1)
         for required in ["default-src 'none'", "script-src 'self'",
-                         "style-src 'self'", "connect-src 'none'"]:
+                         "style-src 'self'", "connect-src 'self' https://analytics.jacobdanderson.net/api/send"]:
             self.assertIn(required, policies[0])
         self.assertNotIn('unsafe-inline', policies[0])
         self.assertNotIn('unsafe-eval', policies[0])

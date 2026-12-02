@@ -40,7 +40,7 @@ Shared Sites policy (`../AGENTS.md` when available) applies. These essentials al
 
 ## Site Boundary and Validation
 
-- Local, static teaching site. Serve only `dist/`; no backend, accounts, analytics, or provider calls. A built artifact does not establish a public custom-domain deployment.
+- Static teaching site with no application backend or accounts. Serve `dist/`; the optional same-origin public analytics configuration enables pageview-only tracking on the canonical host via the existing shared Analytics instance.
 - DNS and remote repository creation require separate authority.
 - The original supplied visualizations are preserved in `src/`. Adaptations belong in `scripts/build.py`, shared assets, and tests.
 - Keep the two demonstrations distinct: Orbit & Code integrates a teaching trajectory; Solar Components is normalized vector geometry, not another orbital propagator.

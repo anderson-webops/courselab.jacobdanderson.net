@@ -14,6 +14,7 @@ except ModuleNotFoundError:
 
 ROOT = Path(__file__).resolve().parents[1]
 CSP = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'"
+ANALYTICS_CONNECT = "connect-src 'self' https://analytics.jacobdanderson.net/api/send"
 
 
 def write_generated(path, text):
@@ -357,12 +358,19 @@ def build():
         if (ROOT/'src'/name).exists():
             shutil.copyfile(ROOT/'src'/name,assets/name)
     build_catalog(ROOT, CSP)
+    shutil.copyfile(ROOT / 'src/course-pageview.js', assets / 'course-pageview.js')
     # Known automatic feedback uses reserved frames on all applicable routes.
     for page in dest.rglob('*.html'):
         prefix = '../' * (len(page.relative_to(dest).parts) - 1)
         extra = f'<link rel="stylesheet" href="{prefix}assets/status-slots.css"><script src="{prefix}assets/status-slots.js" defer></script>'
-        page.write_text(page.read_text().replace('</head>', extra + '</head>'))
-    (dest / '_headers').write_text('/*\n  Content-Security-Policy: ' + CSP + "; frame-ancestors 'none'\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: DENY\n  Referrer-Policy: no-referrer\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n  Cache-Control: no-cache\n")
+        content = page.read_text()
+        relative_path = page.relative_to(dest)
+        if not {'admin', 'progress'}.intersection(relative_path.parts) and 'http-equiv="refresh"' not in content:
+            page_path = '/' + relative_path.as_posix().removesuffix('index.html')
+            extra += f'<script src="{prefix}assets/course-pageview.js" data-page-path="{html.escape(page_path, quote=True)}" defer></script>'
+            content = content.replace(CSP, CSP.replace("connect-src 'none'", ANALYTICS_CONNECT))
+        page.write_text(content.replace('</head>', extra + '</head>'))
+    (dest / '_headers').write_text('/*\n  Content-Security-Policy: ' + CSP.replace("connect-src 'none'", ANALYTICS_CONNECT) + "; frame-ancestors 'none'\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: DENY\n  Referrer-Policy: no-referrer\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n  Cache-Control: no-cache\n")
     provenance = json.loads((ROOT / 'src/provenance.json').read_text())
     provenance['version'] = (ROOT / 'VERSION').read_text().strip()
     for source in sorted((ROOT/'src').rglob('*')):

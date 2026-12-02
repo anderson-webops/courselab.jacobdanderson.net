@@ -3,12 +3,12 @@ import argparse
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from build import CSP
+from build import ANALYTICS_CONNECT, CSP
 
 
 class Handler(SimpleHTTPRequestHandler):
     def end_headers(self):
-        self.send_header('Content-Security-Policy', CSP + "; frame-ancestors 'none'")
+        self.send_header('Content-Security-Policy', CSP.replace("connect-src 'none'", ANALYTICS_CONNECT) + "; frame-ancestors 'none'")
         self.send_header('X-Content-Type-Options', 'nosniff')
         self.send_header('Referrer-Policy', 'no-referrer')
         self.send_header('Cache-Control', 'no-store')
