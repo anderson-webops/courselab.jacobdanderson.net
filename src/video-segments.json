@@ -98,16 +98,16 @@
         {
           "title": "How big a dish makes a five-degree beam?",
           "part": "Ground receiver and downlink",
-          "worked": "Spring 2017 Test 2",
-          "seconds": 100.292,
+          "worked": "Test 2 · Spring 2017 Q2(a)",
+          "seconds": 119.417,
           "video": "/media/ece6390/exam-2/74-how-big-a-dish-makes-a-five-degree-beam.mp4",
           "captions": "/media/ece6390/exam-2/74-how-big-a-dish-makes-a-five-degree-beam.vtt"
         },
         {
           "title": "How smooth does the reflector need to be?",
           "part": "Ground receiver and downlink",
-          "worked": "Spring 2017 Test 2",
-          "seconds": 90.0,
+          "worked": "Test 2 · Spring 2017 Q2(b)",
+          "seconds": 114.125,
           "video": "/media/ece6390/exam-2/75-how-smooth-does-the-reflector-need-to-be.mp4",
           "captions": "/media/ece6390/exam-2/75-how-smooth-does-the-reflector-need-to-be.vtt"
         },
@@ -238,8 +238,8 @@
         {
           "title": "How much noise does the amplifier add?",
           "part": "Ground receiver and downlink",
-          "worked": "Spring 2017 Test 2",
-          "seconds": 78.458,
+          "worked": "Test 2 · Spring 2017 Q1",
+          "seconds": 101.125,
           "video": "/media/ece6390/exam-2/73-how-much-noise-does-the-amplifier-add.mp4",
           "captions": "/media/ece6390/exam-2/73-how-much-noise-does-the-amplifier-add.vtt"
         }
@@ -296,16 +296,16 @@
         {
           "title": "From a 10 MHz analog signal to a symbol rate",
           "part": "Protecting and transmitting data",
-          "worked": "Fall 2012 Test 3",
-          "seconds": 91.5,
+          "worked": "Test 3 · Fall 2012 Q2",
+          "seconds": 124.208,
           "video": "/media/ece6390/exam-2/85-from-a-10-mhz-analog-signal-to-a-symbol-rate.mp4",
           "captions": "/media/ece6390/exam-2/85-from-a-10-mhz-analog-signal-to-a-symbol-rate.vtt"
         },
         {
           "title": "Can the same instrument use fewer symbols?",
           "part": "Protecting and transmitting data",
-          "worked": "Fall 2012 Test 3",
-          "seconds": 76.292,
+          "worked": "Test 3 · Fall 2012 Q2 (continued)",
+          "seconds": 72.5,
           "video": "/media/ece6390/exam-2/86-can-the-same-instrument-use-fewer-symbols.mp4",
           "captions": "/media/ece6390/exam-2/86-can-the-same-instrument-use-fewer-symbols.vtt"
         }
@@ -444,16 +444,16 @@
         {
           "title": "How much carrier power does an ideal channel require?",
           "part": "Power required for reliable bits",
-          "worked": "Fall 2012 Test 3",
-          "seconds": 76.25,
+          "worked": "Test 3 · Fall 2012 Q3",
+          "seconds": 96.583,
           "video": "/media/ece6390/exam-2/87-how-much-carrier-power-does-an-ideal-channel-require.mp4",
           "captions": "/media/ece6390/exam-2/87-how-much-carrier-power-does-an-ideal-channel-require.vtt"
         },
         {
           "title": "Compare QPSK with the capacity limit on the same scale",
           "part": "Power required for reliable bits",
-          "worked": "Fall 2012 Test 3",
-          "seconds": 78.458,
+          "worked": "Test 3 · Fall 2012 Q3 (continued)",
+          "seconds": 72.417,
           "video": "/media/ece6390/exam-2/89-compare-qpsk-with-the-capacity-limit-on-the-same-scale.mp4",
           "captions": "/media/ece6390/exam-2/89-compare-qpsk-with-the-capacity-limit-on-the-same-scale.vtt"
         },
@@ -494,16 +494,16 @@
         {
           "title": "How many more bits fit in the same channel?",
           "part": "Ground receiver and downlink",
-          "worked": "Spring 2017 Test 2",
-          "seconds": 76.459,
+          "worked": "Test 2 · Spring 2017 Q3(a)",
+          "seconds": 156.792,
           "video": "/media/ece6390/exam-2/77-how-many-more-bits-fit-in-the-same-channel.mp4",
           "captions": "/media/ece6390/exam-2/77-how-many-more-bits-fit-in-the-same-channel.vtt"
         },
         {
           "title": "How can 64 symbols occupy four power levels?",
           "part": "Ground receiver and downlink",
-          "worked": "Spring 2017 Test 2",
-          "seconds": 72.083,
+          "worked": "Test 2 · Spring 2017 Q3(c)",
+          "seconds": 98.875,
           "video": "/media/ece6390/exam-2/79-how-can-64-symbols-occupy-four-power-levels.mp4",
           "captions": "/media/ece6390/exam-2/79-how-can-64-symbols-occupy-four-power-levels.vtt"
         }
@@ -544,16 +544,16 @@
         {
           "title": "A symbol error and a bit error count different things",
           "part": "Ground receiver and downlink",
-          "worked": "Spring 2017 Test 2",
-          "seconds": 100.875,
+          "worked": "Test 2 · Spring 2017 Q3(b)",
+          "seconds": 157.458,
           "video": "/media/ece6390/exam-2/78-a-symbol-error-and-a-bit-error-count-different-things.mp4",
           "captions": "/media/ece6390/exam-2/78-a-symbol-error-and-a-bit-error-count-different-things.vtt"
         },
         {
           "title": "How much energy does an uncoded bit need?",
           "part": "Power required for reliable bits",
-          "worked": "Fall 2012 Test 3",
-          "seconds": 76.375,
+          "worked": "Test 3 · Fall 2012 Q3 (continued)",
+          "seconds": 72.417,
           "video": "/media/ece6390/exam-2/88-how-much-energy-does-an-uncoded-bit-need.mp4",
           "captions": "/media/ece6390/exam-2/88-how-much-energy-does-an-uncoded-bit-need.vtt"
         }
@@ -618,8 +618,8 @@
         {
           "title": "Which kind of redundancy protects a message?",
           "part": "Protecting and transmitting data",
-          "worked": "Fall 2012 Test 3",
-          "seconds": 78.042,
+          "worked": "Test 3 · Fall 2012 Q1(a–e)",
+          "seconds": 125.25,
           "video": "/media/ece6390/exam-2/83-which-kind-of-redundancy-protects-a-message.mp4",
           "captions": "/media/ece6390/exam-2/83-which-kind-of-redundancy-protects-a-message.vtt"
         }
@@ -716,72 +716,72 @@
         {
           "title": "Which changes make a ranging signal more precise?",
           "part": "Satellite ranging and clocks",
-          "worked": "Spring 2017 Test 2",
-          "seconds": 81.208,
+          "worked": "Test 2 · Spring 2017 Q4",
+          "seconds": 153.083,
           "video": "/media/ece6390/exam-2/80-which-changes-make-a-ranging-signal-more-precise.mp4",
           "captions": "/media/ece6390/exam-2/80-which-changes-make-a-ranging-signal-more-precise.vtt"
         },
         {
           "title": "Three ranging signals against one GPS reference",
           "part": "Satellite ranging and clocks",
-          "worked": "Spring 2017 Test 2",
-          "seconds": 94.584,
+          "worked": "Test 2 · Spring 2017 Q4 (continued)",
+          "seconds": 87.208,
           "video": "/media/ece6390/exam-2/81-three-ranging-signals-against-one-gps-reference.mp4",
           "captions": "/media/ece6390/exam-2/81-three-ranging-signals-against-one-gps-reference.vtt"
         },
         {
           "title": "What does averaging four clock readings buy?",
           "part": "Satellite ranging and clocks",
-          "worked": "Spring 2017 Test 2",
-          "seconds": 78.833,
+          "worked": "Test 2 · Spring 2017 Q4 · follow-up",
+          "seconds": 108.375,
           "video": "/media/ece6390/exam-2/82-what-does-averaging-four-clock-readings-buy.mp4",
           "captions": "/media/ece6390/exam-2/82-what-does-averaging-four-clock-readings-buy.vtt"
         },
         {
           "title": "What happens when a radio changes frequency mid-message?",
           "part": "Protecting and transmitting data",
-          "worked": "Fall 2012 Test 3",
-          "seconds": 65.333,
+          "worked": "Test 3 · Fall 2012 Q1(a–e) (continued)",
+          "seconds": 60.417,
           "video": "/media/ece6390/exam-2/84-what-happens-when-a-radio-changes-frequency-mid-message.mp4",
           "captions": "/media/ece6390/exam-2/84-what-happens-when-a-radio-changes-frequency-mid-message.vtt"
         },
         {
           "title": "Where should three receivers listen from?",
           "part": "Locating a transmitter by time of arrival",
-          "worked": "Fall 2012 Test 3",
-          "seconds": 83.084,
+          "worked": "Test 3 · Fall 2012 Q4(a)",
+          "seconds": 124.208,
           "video": "/media/ece6390/exam-2/91-where-should-three-receivers-listen-from.mp4",
           "captions": "/media/ece6390/exam-2/91-where-should-three-receivers-listen-from.vtt"
         },
         {
           "title": "What limits the timing measurement at one base station?",
           "part": "Locating a transmitter by time of arrival",
-          "worked": "Fall 2012 Test 3",
-          "seconds": 76.708,
+          "worked": "Test 3 · Fall 2012 Q4(b)",
+          "seconds": 166.25,
           "video": "/media/ece6390/exam-2/92-what-limits-the-timing-measurement-at-one-base-station.mp4",
           "captions": "/media/ece6390/exam-2/92-what-limits-the-timing-measurement-at-one-base-station.vtt"
         },
         {
           "title": "How far can a millisecond of timing data resolve?",
           "part": "Locating a transmitter by time of arrival",
-          "worked": "Fall 2012 Test 3",
-          "seconds": 80.458,
+          "worked": "Test 3 · Fall 2012 Q4(b) (continued)",
+          "seconds": 75.458,
           "video": "/media/ece6390/exam-2/93-how-far-can-a-millisecond-of-timing-data-resolve.mp4",
           "captions": "/media/ece6390/exam-2/93-how-far-can-a-millisecond-of-timing-data-resolve.vtt"
         },
         {
           "title": "Why can a precise arrival time point to the wrong place?",
           "part": "Locating a transmitter by time of arrival",
-          "worked": "Fall 2012 Test 3",
-          "seconds": 66.834,
+          "worked": "Test 3 · Fall 2012 Q4(c)",
+          "seconds": 104.583,
           "video": "/media/ece6390/exam-2/94-why-can-a-precise-arrival-time-point-to-the-wrong-place.mp4",
           "captions": "/media/ece6390/exam-2/94-why-can-a-precise-arrival-time-point-to-the-wrong-place.vtt"
         },
         {
           "title": "Will a shorter chip always improve a position estimate?",
           "part": "Locating a transmitter by time of arrival",
-          "worked": "Fall 2012 Test 3",
-          "seconds": 90.25,
+          "worked": "Test 3 · Fall 2012 Q4(d)",
+          "seconds": 147.958,
           "video": "/media/ece6390/exam-2/95-will-a-shorter-chip-always-improve-a-position-estimate.mp4",
           "captions": "/media/ece6390/exam-2/95-will-a-shorter-chip-always-improve-a-position-estimate.vtt"
         }
@@ -898,32 +898,32 @@
         {
           "title": "An ellipse from two speed readings",
           "part": "A positioning link and its spacecraft",
-          "worked": "Practice problem",
-          "seconds": 67.25,
+          "worked": "Test 1 · Fall 2022 Q2",
+          "seconds": 85.083,
           "video": "/media/ece6390/exam-1/56-an-ellipse-from-two-speed-readings.mp4",
           "captions": "/media/ece6390/exam-1/56-an-ellipse-from-two-speed-readings.vtt"
         },
         {
           "title": "Time a lunar orbit with one radius",
           "part": "An Earth–Moon observing mission",
-          "worked": "Practice problem",
-          "seconds": 72.084,
+          "worked": "Test 1 · Summer 2015 Q1(a)",
+          "seconds": 95.0,
           "video": "/media/ece6390/exam-1/64-time-a-lunar-orbit-with-one-radius.mp4",
           "captions": "/media/ece6390/exam-1/64-time-a-lunar-orbit-with-one-radius.vtt"
         },
         {
           "title": "How much does the Moon change the net pull?",
           "part": "An Earth–Moon observing mission",
-          "worked": "Practice problem",
-          "seconds": 73.666,
+          "worked": "Test 1 · Summer 2015 Q1(b)",
+          "seconds": 140.0,
           "video": "/media/ece6390/exam-1/65-how-much-does-the-moon-change-the-net-pull.mp4",
           "captions": "/media/ece6390/exam-1/65-how-much-does-the-moon-change-the-net-pull.vtt"
         },
         {
           "title": "Find the shape when the speed doubles",
           "part": "An Earth–Moon observing mission",
-          "worked": "Practice problem",
-          "seconds": 64.5,
+          "worked": "Test 1 · Summer 2015 Q4",
+          "seconds": 76.75,
           "video": "/media/ece6390/exam-1/68-find-the-shape-when-the-speed-doubles.mp4",
           "captions": "/media/ece6390/exam-1/68-find-the-shape-when-the-speed-doubles.vtt"
         }
@@ -964,8 +964,8 @@
         {
           "title": "Can one elevation measurement reveal altitude?",
           "part": "A positioning link and its spacecraft",
-          "worked": "Practice problem",
-          "seconds": 71.583,
+          "worked": "Test 1 · Fall 2022 Q3",
+          "seconds": 106.0,
           "video": "/media/ece6390/exam-1/57-can-one-elevation-measurement-reveal-altitude.mp4",
           "captions": "/media/ece6390/exam-1/57-can-one-elevation-measurement-reveal-altitude.vtt"
         }
@@ -1070,24 +1070,24 @@
         {
           "title": "What powers an instrument beyond the planets?",
           "part": "A positioning link and its spacecraft",
-          "worked": "Practice problem",
-          "seconds": 70.667,
+          "worked": "Test 1 · Fall 2022 Q4a",
+          "seconds": 89.333,
           "video": "/media/ece6390/exam-1/58-what-powers-an-instrument-beyond-the-planets.mp4",
           "captions": "/media/ece6390/exam-1/58-what-powers-an-instrument-beyond-the-planets.vtt"
         },
         {
           "title": "Why choose liquids for a crewed ascent?",
           "part": "A positioning link and its spacecraft",
-          "worked": "Practice problem",
-          "seconds": 69.166,
+          "worked": "Test 1 · Fall 2022 Q4b",
+          "seconds": 87.083,
           "video": "/media/ece6390/exam-1/59-why-choose-liquids-for-a-crewed-ascent.mp4",
           "captions": "/media/ece6390/exam-1/59-why-choose-liquids-for-a-crewed-ascent.vtt"
         },
         {
           "title": "Where can solar electric propulsion keep pushing?",
           "part": "A positioning link and its spacecraft",
-          "worked": "Practice problem",
-          "seconds": 67.25,
+          "worked": "Test 1 · Fall 2022 Q4c",
+          "seconds": 78.0,
           "video": "/media/ece6390/exam-1/60-where-can-solar-electric-propulsion-keep-pushing.mp4",
           "captions": "/media/ece6390/exam-1/60-where-can-solar-electric-propulsion-keep-pushing.vtt"
         }
@@ -1152,40 +1152,40 @@
         {
           "title": "Build the fields of an incoming radio wave",
           "part": "A positioning link and its spacecraft",
-          "worked": "Practice problem",
-          "seconds": 71.75,
+          "worked": "Test 1 · Fall 2022 Q5",
+          "seconds": 105.25,
           "video": "/media/ece6390/exam-1/61-build-the-fields-of-an-incoming-radio-wave.mp4",
           "captions": "/media/ece6390/exam-1/61-build-the-fields-of-an-incoming-radio-wave.vtt"
         },
         {
           "title": "Read frequency decades through their wavelengths",
           "part": "A positioning link and its spacecraft",
-          "worked": "Practice problem",
-          "seconds": 74.917,
+          "worked": "Test 1 · Fall 2022 Q6",
+          "seconds": 101.917,
           "video": "/media/ece6390/exam-1/62-read-frequency-decades-through-their-wavelengths.mp4",
           "captions": "/media/ece6390/exam-1/62-read-frequency-decades-through-their-wavelengths.vtt"
         },
         {
           "title": "Translate the microwave letter bands",
           "part": "A positioning link and its spacecraft",
-          "worked": "Practice problem",
-          "seconds": 67.583,
+          "worked": "Test 1 · Fall 2022 Q6 · IEEE bands",
+          "seconds": 87.583,
           "video": "/media/ece6390/exam-1/63-translate-the-microwave-letter-bands.mp4",
           "captions": "/media/ece6390/exam-1/63-translate-the-microwave-letter-bands.vtt"
         },
         {
           "title": "Recover the electric field from a magnetic probe",
           "part": "An Earth–Moon observing mission",
-          "worked": "Practice problem",
-          "seconds": 74.5,
+          "worked": "Test 1 · Summer 2015 Q5(a)",
+          "seconds": 110.167,
           "video": "/media/ece6390/exam-1/69-recover-the-electric-field-from-a-magnetic-probe.mp4",
           "captions": "/media/ece6390/exam-1/69-recover-the-electric-field-from-a-magnetic-probe.vtt"
         },
         {
           "title": "Does a downward-traveling wave arrive from above?",
           "part": "An Earth–Moon observing mission",
-          "worked": "Practice problem",
-          "seconds": 78.25,
+          "worked": "Test 1 · Summer 2015 Q5(b–c)",
+          "seconds": 125.75,
           "video": "/media/ece6390/exam-1/70-does-a-downward-traveling-wave-arrive-from-above.mp4",
           "captions": "/media/ece6390/exam-1/70-does-a-downward-traveling-wave-arrive-from-above.vtt"
         }
@@ -1274,8 +1274,8 @@
         {
           "title": "Fit Earth inside an antenna cone at apogee",
           "part": "An Earth–Moon observing mission",
-          "worked": "Practice problem",
-          "seconds": 71.25,
+          "worked": "Test 1 · Summer 2015 Q2",
+          "seconds": 106.417,
           "video": "/media/ece6390/exam-1/66-fit-earth-inside-an-antenna-cone-at-apogee.mp4",
           "captions": "/media/ece6390/exam-1/66-fit-earth-inside-an-antenna-cone-at-apogee.vtt"
         }
@@ -1348,16 +1348,16 @@
         {
           "title": "How high can the navigation carrier go?",
           "part": "A positioning link and its spacecraft",
-          "worked": "Practice problem",
-          "seconds": 71.917,
+          "worked": "Test 1 · Fall 2022 Q1",
+          "seconds": 111.583,
           "video": "/media/ece6390/exam-1/55-how-high-can-the-navigation-carrier-go.mp4",
           "captions": "/media/ece6390/exam-1/55-how-high-can-the-navigation-carrier-go.vtt"
         },
         {
           "title": "Choose a carrier for a small satellite",
           "part": "An Earth–Moon observing mission",
-          "worked": "Practice problem",
-          "seconds": 73.0,
+          "worked": "Test 1 · Summer 2015 Q3",
+          "seconds": 112.25,
           "video": "/media/ece6390/exam-1/67-choose-a-carrier-for-a-small-satellite.mp4",
           "captions": "/media/ece6390/exam-1/67-choose-a-carrier-for-a-small-satellite.vtt"
         }
