@@ -43,6 +43,27 @@ try{
   const box=await image.evaluate(e=>({width:e.getBoundingClientRect().width,viewport:document.documentElement.clientWidth}));
   assert.ok(box.width<=box.viewport,JSON.stringify(box));
  });
+ await check('Readings end with their video segments and fetch nothing until play',async()=>{
+  const segments=JSON.parse(await readFile(new URL('../src/video-segments.json',import.meta.url),'utf8')).books;
+  const media=[];const listen=r=>{if(new URL(r.url()).pathname.startsWith('/media/'))media.push(r.url());};page.on('request',listen);
+  for(const [book,slug] of [['exam-2','apertures'],['exam-2','navigation'],['exam-1','orbits']]){
+   await page.goto(new URL('/courses/gt/ece6390/study/'+book+'/'+slug+'/',base).href);
+   const section=page.locator('section.study-videos');assert.equal(await section.count(),1,slug);
+   const videos=section.locator('video');assert.equal(await videos.count(),segments[book][slug].length,slug);
+   assert.deepEqual(await videos.evaluateAll(v=>[...new Set(v.map(x=>x.preload+'|'+x.querySelectorAll('track[kind="captions"]').length))]),['none|1']);
+   assert.ok(await section.evaluate(e=>e.nextElementSibling&&e.nextElementSibling.matches('.practice')),'video section sits directly above Practice');
+   await section.scrollIntoViewIfNeeded();
+  }
+  const topics=JSON.parse(await readFile(new URL('../src/video-segments.json',import.meta.url),'utf8')).topics;
+  for(const ident of ['dish-gain','qam-error-probability','kepler-ellipse']){
+   await page.goto(new URL('/courses/gt/ece6390/topics/'+ident+'/',base).href);
+   const section=page.locator('section.study-videos');assert.equal(await section.count(),1,ident);
+   assert.equal(await section.locator('video').count(),topics[ident].length,ident);
+   assert.ok(await section.evaluate(e=>e.nextElementSibling&&e.nextElementSibling.matches('.practice')),'lesson videos sit directly above Practice: '+ident);
+  }
+  page.off('request',listen);assert.deepEqual(media,[],'segments load only on play');
+  return{checkedChapters:3,checkedLessons:3};
+ });
  await check('Lesson readings open the matching figure and retain their section on refresh',async()=>{
   for(const [topic,chapter,label] of [['array-normalization','link','fig:arr-normal'],['soft-decisions','coding','fig:vid789-soft-decisions'],['amplifier-backoff','advanced-digital','fig:vid789-amplifier']]){
    await page.goto(new URL('/courses/gt/ece6390/topics/'+topic+'/',base).href);

@@ -38,3 +38,11 @@
 .library-extensions ul { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px 24px; padding-left:20px; }
 .library-extensions a { line-height:1.6; }
 @media(max-width:700px) { .library-extensions ul { grid-template-columns:1fr; } }
+/* Study-video segments on lesson pages (same rules as the study readings). */
+.study-videos { margin:2.4rem 0 1.6rem; }
+.study-video-list { list-style:none; margin:0; padding:0; display:grid; gap:1.4rem; }
+.study-video { margin:0; }
+.study-video video { display:block; width:100%; max-width:100%; height:auto; aspect-ratio:16/9; background:#000; border-radius:6px; }
+.study-video-caption { margin:.45rem 0 0; line-height:1.45; }
+.study-video-meta { display:block; font-size:.9em; opacity:.8; }
+@media print { .study-videos { display:none; } }

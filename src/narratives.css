@@ -28,4 +28,11 @@
 .study-cards strong { font-size:1.2rem; }
 .study-cards span { color:var(--muted); line-height:1.6; }
 @media(max-width:700px) { .study-cards,.study-links { grid-template-columns:1fr; } .study-page { margin-top:24px; font-size:1rem; } .narrative-figure .figure { padding:6px; } }
-@media print { .study-page { max-width:none; font-size:11pt; } .narrative-figure { break-inside:avoid; } .study-experiments,.study-page .practice,.study-page .topic-sequence { display:none; } }
+.study-videos { margin:2.4rem 0 1.6rem; }
+.study-videos-intro { color:var(--muted, inherit); }
+.study-video-list { list-style:none; margin:0; padding:0; display:grid; gap:1.4rem; }
+.study-video { margin:0; }
+.study-video video { display:block; width:100%; max-width:100%; height:auto; aspect-ratio:16/9; background:#000; border-radius:6px; }
+.study-video-caption { margin:.45rem 0 0; line-height:1.45; }
+.study-video-meta { display:block; font-size:.9em; opacity:.8; }
+@media print { .study-page { max-width:none; font-size:11pt; } .narrative-figure { break-inside:avoid; } .study-experiments,.study-videos,.study-page .practice,.study-page .topic-sequence { display:none; } }

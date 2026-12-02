@@ -50,6 +50,12 @@ The course overview links Exam 1 and Exam 2 readings under `/courses/gt/ece6390/
 
 The detection/coding additions and the timing, synchronization and link-geometry lessons are in `src/course-topics/ece6390-narrative.json`; their adjustable models are in `src/ece6390-models.js`, `src/ece6390-timing-geometry-models.js` and `src/ece6390-signal-link-models.js`, which load in that order. Library sections on `/lab/` follow the course topic groups in `src/topic-groups.json`. [Coverage and remaining depth](ECE6390-COVERAGE.md) maps course material to lessons. Discrete profile controls use named native selections, URL state validates supported choices, and enlarged figures capture the current simulation state. Existing progress keys are preserved.
 
+## Study-video segments
+
+Each ECE 6390 study reading, and each ECE 6390 lesson with a matching topic, ends with a **Video segments** list placed directly above its Practice section. The segments are lossless chapter cuts of the two published study videos with English WebVTT captions. `src/video-segments.json` lists the segments for every reading chapter (`books`) and the curated segments for each lesson (`topics`). The players use `preload="none"`, so a page requests nothing from `/media/` until a viewer presses play.
+
+The media files are not part of `dist/`. They ship separately as the segment archive (`media/ece6390/exam-1|exam-2/NN-slug.mp4|.vtt`, `manifest.json`, `SHA256SUMS`, `README.txt`), which the host extracts into a persistent directory and serves at `/media/` for every hostname; `deploy/nginx-course-lab.example.conf` shows the location block. The page CSP includes `media-src 'self'`. `scripts/check_site.py` accepts a `<video>` or `<track>` path only if it appears in the manifest.
+
 ## State and sharing
 
 Existing storage keys are preserved: `orbitalhw:orbit:v1`, `ece6390-course-lab-v1` and `orbitalhw-attempt-*`. Storage failure does not disable simulations. Written attempts stay local and comparison feedback begins hidden. Topic controls use validated `c_<control-id>` query parameters where supported; direct links and refreshes restore those values. Question answers are never put in URLs.

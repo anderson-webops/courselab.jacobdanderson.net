@@ -51,7 +51,7 @@
     "additional-course-topics.json": "c5b63044c854e081416598ad3a2c69ac16275cc82df792163354d1f04a1b52ca",
     "byu-topics-part-a.json": "74cac3c2fabc485337116536ddcee8034e9f9a3aefa8bfcdaf858b980d05e9cb",
     "byu-topics-part-b.json": "88210379e1f0cce754032356d5bbc6659d68603318b7934b7181bf294915c4ab",
-    "catalog.css": "870c9398154717f805dddeb5a57acb3022c61f8606c628487ecde24136077d15",
+    "catalog.css": "384764c75e5f89ed9df8764bca5394023e64d2ddfe8b2f52336639bcfbf17a72",
     "course-extensions.js": "70bde2df9603d750a7125404a8cf1437e6320ff85c805f32de6263f46e378f0b",
     "course-figures.js": "7bf4d4364142464ad8772aaa3ca649cebe82235cdb4e4ec9a7057b4f5acf8bd0",
     "course-lab.html": "cbbd184f816b1ad9a84e51b536e5b515eb0ccab23c0db1a55b4230c75318c1a8",
@@ -199,6 +199,10 @@
     "narrative-figures/exam-2/audit-nav-tdoa-construction.png": "c1306632443b60fac02228412ae354b466607f969aab42c7034a875b69eea2b2",
     "narrative-figures/exam-2/audit-nav-tdoa-intersections.png": "b7fb78350cd1d310af6365832fe83c4bb7d42143863996541bb373b3e92985fe",
     "narrative-figures/exam-2/audit-nav-visible-sky-dop.png": "4cbf70508780d3d967bd17b52b41c1e42ef877b594aad8f54517992ee6c379ca",
+    "narrative-figures/exam-2/dec01-ber-backwards.png": "0934b66a4ea8565d38ba0211c7da09daf03b03e738ab48cd165e08b3fe2d042c",
+    "narrative-figures/exam-2/dec01-gnss.png": "88bf0fdc171ace040f8a169cd2cc04ee4e05f65485755717dda0f2d908ef8fca",
+    "narrative-figures/exam-2/dec01-papr.png": "6dc148e7a99a16e7f84a8a2adf297b25f322a10c1abf7771bf924681ac6293a4",
+    "narrative-figures/exam-2/dec01-receivers.png": "bcca51d68e3e83c7dcd8adbe5fb7d3af1fbf2736eb708a03f4e0e0371a4a78e9",
     "narrative-figures/exam-2/local-operators-3d.png": "b47b6c361727aa0685e95dff7f39b31e62bcf994c6ede87f6f8ab12682f22ee7",
     "narrative-figures/exam-2/mod-adaptation.png": "2ab77ff56def95679674e35355e2994a6a184f04e8f448524d758b5c5d1f0aef",
     "narrative-figures/exam-2/mod-constellations.png": "eb845c48dabff95e7256b3308e45cda3c1b91d4e2866a640436eb581f8686f3d",
@@ -266,7 +270,7 @@
     "narrative-figures/exam-2/wave-projection-3d.png": "0862ef176b611b310b32317b43abc9c614120d24ed00a4edf378b0bcd29cc983",
     "narrative-figures/exam-2/wave-propagation-effects.png": "550cb40d5857be93534b2f7b81017f163b5f7ce8666593b0390c2e52ad783b24",
     "narrative-figures/exam-2/wave-transverse.png": "178d90aa15d21ff4b2d2449ad0f83a3a841277dc1eae07c889f57b595435a8bb",
-    "narratives.css": "dbb35fd458281b22f8dfb5b394f8afc7a540f2b3ab2183b0fdb77998bffd27bd",
+    "narratives.css": "6e12228b42880b8b04e0253dc9c8c1cac356ccc5e5d33acbf9f3c0e35d5c8fae",
     "orbit-runtime.css": "6dd52dbf5c67b5616c75cfbe576d6677d4cc94128dea92819195648f3eed2afa",
     "orbit-types-topic.json": "245faf51230071f0cb8ebdd272239ae07f538872db0d7bd166ce30d5d51aa9dd",
     "orbit-types.js": "6b6cf0c776e99e7045ee2beb020311a59383eb382e8857d8fe7eb527134d879c",
@@ -292,7 +296,7 @@
     "spatial-waves.js": "fbc4294d273816f69c9a650aa3bc5081f210d680e84b3dd116c81f38077af1be",
     "status-slots.css": "3d53bd84b90777ee60596cf3480984a0ffd2e2dc72e21d742f9105f99ad5ccf8",
     "status-slots.js": "d889c8ced102b137876bc4bd63dfa51ffdea5b60c2e6852bd3596885cc4bc2eb",
-    "study-narratives.json": "4106a76483760f3d5b1b470b1fc056014ebf56f575e2b104713102cda7a7f18b",
+    "study-narratives.json": "5290035cbdf4abc5f39fd0e56df95e9b59cacc39342ca955fdcd2eb060bcfe5f",
     "sun-view.html": "621291cfebba79f65e737c85ec6d2109c742a1d82011802dc1c36a2ab0dfa1e6",
     "sun-view.js": "70301ffa1b839e387ee0c4cfe787f4bdfceed2bffbe5cb7589beab5dc2a66de1",
     "topic-content.json": "2ca1b6e080d0b838860130536078da432ca58565879d155d1d94d4aec2145bee",
@@ -300,7 +304,8 @@
     "topic-groups.json": "45bcdd0fa99ae961574417bffb9cc9960456d98877945fbba0dba463aa2af9cf",
     "topic-navigation.json": "d92cc056c59e1b19f4ae4644d008f4391864b70b96a1c465b2f05170265b3c8a",
     "topic-practice.js": "0f730cf9322f1a558e200e91e224316f473e02db81d03a94049424b0a48bd56a",
-    "topics.css": "cf238cc417b39fd562cec7ca2bc581c5f84879e2147b596aa2f58f29d229d23b"
+    "topics.css": "cf238cc417b39fd562cec7ca2bc581c5f84879e2147b596aa2f58f29d229d23b",
+    "video-segments.json": "061c32caf00847923d8bfa3a2229ceb1c36cb30fd171fa5774bce51752b09774"
   },
   "aliases": [
     "learn.jacobdanderson.net"
@@ -345,5 +350,5 @@
     "https://www.youtube.com/watch?v=qjN4bdMASjE",
     "https://www.youtube.com/watch?v=ulCRyxC5H3o"
   ],
-  "version": "1.12.1"
+  "version": "1.13.0"
 }

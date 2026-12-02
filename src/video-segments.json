@@ -1,0 +1,1715 @@
+{
+  "generated": "2026-12-01",
+  "books": {
+    "exam-2": {
+      "introduction": [
+        {
+          "title": "One wave, three engineering questions",
+          "part": "The whole link",
+          "worked": null,
+          "seconds": 51.792,
+          "video": "/media/ece6390/exam-2/01-one-wave-three-engineering-questions.mp4",
+          "captions": "/media/ece6390/exam-2/01-one-wave-three-engineering-questions.vtt"
+        }
+      ],
+      "waves": [
+        {
+          "title": "Represent a wave as a rotating arrow",
+          "part": "The whole link",
+          "worked": null,
+          "seconds": 74.208,
+          "video": "/media/ece6390/exam-2/02-represent-a-wave-as-a-rotating-arrow.mp4",
+          "captions": "/media/ece6390/exam-2/02-represent-a-wave-as-a-rotating-arrow.vtt"
+        },
+        {
+          "title": "Phase turns distance into interference",
+          "part": "The whole link",
+          "worked": null,
+          "seconds": 60.583,
+          "video": "/media/ece6390/exam-2/03-phase-turns-distance-into-interference.mp4",
+          "captions": "/media/ece6390/exam-2/03-phase-turns-distance-into-interference.vtt"
+        },
+        {
+          "title": "From wave curvature to array phase",
+          "part": "The whole link",
+          "worked": null,
+          "seconds": 86.5,
+          "video": "/media/ece6390/exam-2/04-from-wave-curvature-to-array-phase.mp4",
+          "captions": "/media/ece6390/exam-2/04-from-wave-curvature-to-array-phase.vtt"
+        }
+      ],
+      "apertures": [
+        {
+          "title": "An opening becomes a beam",
+          "part": "Apertures and dishes",
+          "worked": null,
+          "seconds": 128.292,
+          "video": "/media/ece6390/exam-2/05-an-opening-becomes-a-beam.mp4",
+          "captions": "/media/ece6390/exam-2/05-an-opening-becomes-a-beam.vtt"
+        },
+        {
+          "title": "Read the landmarks of a beam",
+          "part": "Apertures and dishes",
+          "worked": null,
+          "seconds": 67.375,
+          "video": "/media/ece6390/exam-2/06-read-the-landmarks-of-a-beam.mp4",
+          "captions": "/media/ece6390/exam-2/06-read-the-landmarks-of-a-beam.vtt"
+        },
+        {
+          "title": "Taper exchanges sidelobes for beam width",
+          "part": "Apertures and dishes",
+          "worked": null,
+          "seconds": 174.75,
+          "video": "/media/ece6390/exam-2/07-taper-exchanges-sidelobes-for-beam-width.mp4",
+          "captions": "/media/ece6390/exam-2/07-taper-exchanges-sidelobes-for-beam-width.vtt"
+        },
+        {
+          "title": "Which edge of the beam measures coverage?",
+          "part": "Apertures and dishes",
+          "worked": null,
+          "seconds": 160.458,
+          "video": "/media/ece6390/exam-2/08-which-edge-of-the-beam-measures-coverage.mp4",
+          "captions": "/media/ece6390/exam-2/08-which-edge-of-the-beam-measures-coverage.vtt"
+        },
+        {
+          "title": "A reflector organizes the aperture phase",
+          "part": "Apertures and dishes",
+          "worked": null,
+          "seconds": 75.584,
+          "video": "/media/ece6390/exam-2/09-a-reflector-organizes-the-aperture-phase.mp4",
+          "captions": "/media/ece6390/exam-2/09-a-reflector-organizes-the-aperture-phase.vtt"
+        },
+        {
+          "title": "Area connects an antenna to received watts",
+          "part": "Apertures and dishes",
+          "worked": null,
+          "seconds": 59.25,
+          "video": "/media/ece6390/exam-2/10-area-connects-an-antenna-to-received-watts.mp4",
+          "captions": "/media/ece6390/exam-2/10-area-connects-an-antenna-to-received-watts.vtt"
+        },
+        {
+          "title": "How far away does a dish look flat in phase?",
+          "part": "Apertures and dishes",
+          "worked": null,
+          "seconds": 142.0,
+          "video": "/media/ece6390/exam-2/11-how-far-away-does-a-dish-look-flat-in-phase.mp4",
+          "captions": "/media/ece6390/exam-2/11-how-far-away-does-a-dish-look-flat-in-phase.vtt"
+        },
+        {
+          "title": "How big a dish makes a five-degree beam?",
+          "part": "Ground receiver and downlink",
+          "worked": "Spring 2017 Test 2",
+          "seconds": 96.541,
+          "video": "/media/ece6390/exam-2/74-how-big-a-dish-makes-a-five-degree-beam.mp4",
+          "captions": "/media/ece6390/exam-2/74-how-big-a-dish-makes-a-five-degree-beam.vtt"
+        },
+        {
+          "title": "How smooth does the reflector need to be?",
+          "part": "Ground receiver and downlink",
+          "worked": "Spring 2017 Test 2",
+          "seconds": 86.125,
+          "video": "/media/ece6390/exam-2/75-how-smooth-does-the-reflector-need-to-be.mp4",
+          "captions": "/media/ece6390/exam-2/75-how-smooth-does-the-reflector-need-to-be.vtt"
+        },
+        {
+          "title": "Convert a surface tolerance into lost gain",
+          "part": "Ground receiver and downlink",
+          "worked": "Spring 2017 Test 2",
+          "seconds": 153.625,
+          "video": "/media/ece6390/exam-2/76-convert-a-surface-tolerance-into-lost-gain.mp4",
+          "captions": "/media/ece6390/exam-2/76-convert-a-surface-tolerance-into-lost-gain.vtt"
+        }
+      ],
+      "arrays": [
+        {
+          "title": "A finite set of patches becomes an array",
+          "part": "Arrays and steering",
+          "worked": null,
+          "seconds": 62.208,
+          "video": "/media/ece6390/exam-2/12-a-finite-set-of-patches-becomes-an-array.mp4",
+          "captions": "/media/ece6390/exam-2/12-a-finite-set-of-patches-becomes-an-array.vtt"
+        },
+        {
+          "title": "Two elements expose the mechanism",
+          "part": "Arrays and steering",
+          "worked": null,
+          "seconds": 75.25,
+          "video": "/media/ece6390/exam-2/13-two-elements-expose-the-mechanism.mp4",
+          "captions": "/media/ece6390/exam-2/13-two-elements-expose-the-mechanism.vtt"
+        },
+        {
+          "title": "A line makes cones and grating lobes",
+          "part": "Arrays and steering",
+          "worked": null,
+          "seconds": 75.375,
+          "video": "/media/ece6390/exam-2/14-a-line-makes-cones-and-grating-lobes.mp4",
+          "captions": "/media/ece6390/exam-2/14-a-line-makes-cones-and-grating-lobes.vtt"
+        },
+        {
+          "title": "A plane adds a second steering coordinate",
+          "part": "Arrays and steering",
+          "worked": null,
+          "seconds": 68.0,
+          "video": "/media/ece6390/exam-2/15-a-plane-adds-a-second-steering-coordinate.mp4",
+          "captions": "/media/ece6390/exam-2/15-a-plane-adds-a-second-steering-coordinate.vtt"
+        },
+        {
+          "title": "Steering also changes the complete beam",
+          "part": "Arrays and steering",
+          "worked": null,
+          "seconds": 59.125,
+          "video": "/media/ece6390/exam-2/16-steering-also-changes-the-complete-beam.mp4",
+          "captions": "/media/ece6390/exam-2/16-steering-also-changes-the-complete-beam.vtt"
+        },
+        {
+          "title": "Where does a second full-strength beam come from?",
+          "part": "Arrays and steering",
+          "worked": null,
+          "seconds": 154.0,
+          "video": "/media/ece6390/exam-2/17-where-does-a-second-full-strength-beam-come-from.mp4",
+          "captions": "/media/ece6390/exam-2/17-where-does-a-second-full-strength-beam-come-from.vtt"
+        },
+        {
+          "title": "Normalized shape is only the beginning",
+          "part": "Arrays and steering",
+          "worked": null,
+          "seconds": 82.875,
+          "video": "/media/ece6390/exam-2/18-normalized-shape-is-only-the-beginning.mp4",
+          "captions": "/media/ece6390/exam-2/18-normalized-shape-is-only-the-beginning.vtt"
+        }
+      ],
+      "link": [
+        {
+          "title": "The observer determines the look angles",
+          "part": "Geometry and the link",
+          "worked": null,
+          "seconds": 62.792,
+          "video": "/media/ece6390/exam-2/19-the-observer-determines-the-look-angles.mp4",
+          "captions": "/media/ece6390/exam-2/19-the-observer-determines-the-look-angles.vtt"
+        },
+        {
+          "title": "Turn beam intensity into received power",
+          "part": "Geometry and the link",
+          "worked": null,
+          "seconds": 58.416,
+          "video": "/media/ece6390/exam-2/20-turn-beam-intensity-into-received-power.mp4",
+          "captions": "/media/ece6390/exam-2/20-turn-beam-intensity-into-received-power.vtt"
+        },
+        {
+          "title": "Recover gain from a normalized pattern",
+          "part": "Geometry and the link",
+          "worked": null,
+          "seconds": 156.459,
+          "video": "/media/ece6390/exam-2/21-recover-gain-from-a-normalized-pattern.mp4",
+          "captions": "/media/ece6390/exam-2/21-recover-gain-from-a-normalized-pattern.vtt"
+        },
+        {
+          "title": "From transmitter watts to received power",
+          "part": "Geometry and the link",
+          "worked": null,
+          "seconds": 63.0,
+          "video": "/media/ece6390/exam-2/22-from-transmitter-watts-to-received-power.mp4",
+          "captions": "/media/ece6390/exam-2/22-from-transmitter-watts-to-received-power.vtt"
+        },
+        {
+          "title": "From four array elements to a coverage map",
+          "part": "Geometry and the link",
+          "worked": null,
+          "seconds": 94.0,
+          "video": "/media/ece6390/exam-2/23-from-four-array-elements-to-a-coverage-map.mp4",
+          "captions": "/media/ece6390/exam-2/23-from-four-array-elements-to-a-coverage-map.vtt"
+        },
+        {
+          "title": "Noise connects watts to decision quality",
+          "part": "Geometry and the link",
+          "worked": null,
+          "seconds": 71.0,
+          "video": "/media/ece6390/exam-2/24-noise-connects-watts-to-decision-quality.mp4",
+          "captions": "/media/ece6390/exam-2/24-noise-connects-watts-to-decision-quality.vtt"
+        },
+        {
+          "title": "Follow one carrier through three noise measurements",
+          "part": "Geometry and the link",
+          "worked": null,
+          "seconds": 153.333,
+          "video": "/media/ece6390/exam-2/25-follow-one-carrier-through-three-noise-measurements.mp4",
+          "captions": "/media/ece6390/exam-2/25-follow-one-carrier-through-three-noise-measurements.vtt"
+        },
+        {
+          "title": "How much noise does the amplifier add?",
+          "part": "Ground receiver and downlink",
+          "worked": "Spring 2017 Test 2",
+          "seconds": 74.667,
+          "video": "/media/ece6390/exam-2/73-how-much-noise-does-the-amplifier-add.mp4",
+          "captions": "/media/ece6390/exam-2/73-how-much-noise-does-the-amplifier-add.vtt"
+        }
+      ],
+      "digital": [
+        {
+          "title": "Sampling chooses the times",
+          "part": "Digital representation",
+          "worked": null,
+          "seconds": 69.875,
+          "video": "/media/ece6390/exam-2/26-sampling-chooses-the-times.mp4",
+          "captions": "/media/ece6390/exam-2/26-sampling-chooses-the-times.vtt"
+        },
+        {
+          "title": "Rebuild a waveform from its samples",
+          "part": "Digital representation",
+          "worked": null,
+          "seconds": 66.625,
+          "video": "/media/ece6390/exam-2/27-rebuild-a-waveform-from-its-samples.mp4",
+          "captions": "/media/ece6390/exam-2/27-rebuild-a-waveform-from-its-samples.vtt"
+        },
+        {
+          "title": "Quantization chooses recorded levels",
+          "part": "Digital representation",
+          "worked": null,
+          "seconds": 61.125,
+          "video": "/media/ece6390/exam-2/28-quantization-chooses-recorded-levels.mp4",
+          "captions": "/media/ece6390/exam-2/28-quantization-chooses-recorded-levels.vtt"
+        },
+        {
+          "title": "Spend more quantization levels on quiet sounds",
+          "part": "Digital representation",
+          "worked": null,
+          "seconds": 62.583,
+          "video": "/media/ece6390/exam-2/29-spend-more-quantization-levels-on-quiet-sounds.mp4",
+          "captions": "/media/ece6390/exam-2/29-spend-more-quantization-levels-on-quiet-sounds.vtt"
+        },
+        {
+          "title": "Compression shortens a description",
+          "part": "Digital representation",
+          "worked": null,
+          "seconds": 75.375,
+          "video": "/media/ece6390/exam-2/30-compression-shortens-a-description.mp4",
+          "captions": "/media/ece6390/exam-2/30-compression-shortens-a-description.vtt"
+        },
+        {
+          "title": "Follow four source symbols through a prefix tree",
+          "part": "Digital representation",
+          "worked": null,
+          "seconds": 142.167,
+          "video": "/media/ece6390/exam-2/31-follow-four-source-symbols-through-a-prefix-tree.mp4",
+          "captions": "/media/ece6390/exam-2/31-follow-four-source-symbols-through-a-prefix-tree.vtt"
+        },
+        {
+          "title": "From a 10 MHz analog signal to a symbol rate",
+          "part": "Protecting and transmitting data",
+          "worked": "Fall 2012 Test 3",
+          "seconds": 86.0,
+          "video": "/media/ece6390/exam-2/85-from-a-10-mhz-analog-signal-to-a-symbol-rate.mp4",
+          "captions": "/media/ece6390/exam-2/85-from-a-10-mhz-analog-signal-to-a-symbol-rate.vtt"
+        },
+        {
+          "title": "Can the same instrument use fewer symbols?",
+          "part": "Protecting and transmitting data",
+          "worked": "Fall 2012 Test 3",
+          "seconds": 72.5,
+          "video": "/media/ece6390/exam-2/86-can-the-same-instrument-use-fewer-symbols.mp4",
+          "captions": "/media/ece6390/exam-2/86-can-the-same-instrument-use-fewer-symbols.vtt"
+        }
+      ],
+      "pulses": [
+        {
+          "title": "Each symbol contributes an entire pulse",
+          "part": "Pulses and synchronization",
+          "worked": null,
+          "seconds": 63.667,
+          "video": "/media/ece6390/exam-2/32-each-symbol-contributes-an-entire-pulse.mp4",
+          "captions": "/media/ece6390/exam-2/32-each-symbol-contributes-an-entire-pulse.vtt"
+        },
+        {
+          "title": "Time width and bandwidth move together",
+          "part": "Pulses and synchronization",
+          "worked": null,
+          "seconds": 67.708,
+          "video": "/media/ece6390/exam-2/33-time-width-and-bandwidth-move-together.mp4",
+          "captions": "/media/ece6390/exam-2/33-time-width-and-bandwidth-move-together.vtt"
+        },
+        {
+          "title": "Can a longer Fourier transform separate two tones?",
+          "part": "Pulses and synchronization",
+          "worked": null,
+          "seconds": 148.083,
+          "video": "/media/ece6390/exam-2/34-can-a-longer-fourier-transform-separate-two-tones.mp4",
+          "captions": "/media/ece6390/exam-2/34-can-a-longer-fourier-transform-separate-two-tones.vtt"
+        },
+        {
+          "title": "Match the filter to the known pulse",
+          "part": "Pulses and synchronization",
+          "worked": null,
+          "seconds": 78.167,
+          "video": "/media/ece6390/exam-2/35-match-the-filter-to-the-known-pulse.mp4",
+          "captions": "/media/ece6390/exam-2/35-match-the-filter-to-the-known-pulse.vtt"
+        },
+        {
+          "title": "Watch a receiver choose when to sample",
+          "part": "Pulses and synchronization",
+          "worked": null,
+          "seconds": 145.25,
+          "video": "/media/ece6390/exam-2/36-watch-a-receiver-choose-when-to-sample.mp4",
+          "captions": "/media/ece6390/exam-2/36-watch-a-receiver-choose-when-to-sample.vtt"
+        },
+        {
+          "title": "Find the packet, then hold the decision clock",
+          "part": "Pulses and synchronization",
+          "worked": null,
+          "seconds": 73.708,
+          "video": "/media/ece6390/exam-2/37-find-the-packet-then-hold-the-decision-clock.mp4",
+          "captions": "/media/ece6390/exam-2/37-find-the-packet-then-hold-the-decision-clock.vtt"
+        },
+        {
+          "title": "Frequency and timing errors differ",
+          "part": "Pulses and synchronization",
+          "worked": null,
+          "seconds": 73.834,
+          "video": "/media/ece6390/exam-2/38-frequency-and-timing-errors-differ.mp4",
+          "captions": "/media/ece6390/exam-2/38-frequency-and-timing-errors-differ.vtt"
+        }
+      ],
+      "modulation": [
+        {
+          "title": "I and Q create one real radio waveform",
+          "part": "Modulation and useful rate",
+          "worked": null,
+          "seconds": 69.0,
+          "video": "/media/ece6390/exam-2/39-i-and-q-create-one-real-radio-waveform.mp4",
+          "captions": "/media/ece6390/exam-2/39-i-and-q-create-one-real-radio-waveform.vtt"
+        },
+        {
+          "title": "More symbols mean closer decisions",
+          "part": "Modulation and useful rate",
+          "worked": null,
+          "seconds": 63.833,
+          "video": "/media/ece6390/exam-2/40-more-symbols-mean-closer-decisions.mp4",
+          "captions": "/media/ece6390/exam-2/40-more-symbols-mean-closer-decisions.vtt"
+        },
+        {
+          "title": "Encode the change between phases",
+          "part": "Modulation and useful rate",
+          "worked": null,
+          "seconds": 88.708,
+          "video": "/media/ece6390/exam-2/41-encode-the-change-between-phases.mp4",
+          "captions": "/media/ece6390/exam-2/41-encode-the-change-between-phases.vtt"
+        },
+        {
+          "title": "Sidebands explain channel occupancy",
+          "part": "Modulation and useful rate",
+          "worked": null,
+          "seconds": 50.709,
+          "video": "/media/ece6390/exam-2/42-sidebands-explain-channel-occupancy.mp4",
+          "captions": "/media/ece6390/exam-2/42-sidebands-explain-channel-occupancy.vtt"
+        },
+        {
+          "title": "Read an eight-level television signal",
+          "part": "Modulation and useful rate",
+          "worked": null,
+          "seconds": 70.791,
+          "video": "/media/ece6390/exam-2/43-read-an-eight-level-television-signal.mp4",
+          "captions": "/media/ece6390/exam-2/43-read-an-eight-level-television-signal.vtt"
+        },
+        {
+          "title": "From information bits to radio bandwidth",
+          "part": "Modulation and useful rate",
+          "worked": null,
+          "seconds": 59.834,
+          "video": "/media/ece6390/exam-2/44-from-information-bits-to-radio-bandwidth.mp4",
+          "captions": "/media/ece6390/exam-2/44-from-information-bits-to-radio-bandwidth.vtt"
+        },
+        {
+          "title": "Adapt to the available link quality",
+          "part": "Modulation and useful rate",
+          "worked": null,
+          "seconds": 61.916,
+          "video": "/media/ece6390/exam-2/45-adapt-to-the-available-link-quality.mp4",
+          "captions": "/media/ece6390/exam-2/45-adapt-to-the-available-link-quality.vtt"
+        },
+        {
+          "title": "Account for every second of a six-megahertz channel",
+          "part": "Modulation and useful rate",
+          "worked": null,
+          "seconds": 140.625,
+          "video": "/media/ece6390/exam-2/46-account-for-every-second-of-a-six-megahertz-channel.mp4",
+          "captions": "/media/ece6390/exam-2/46-account-for-every-second-of-a-six-megahertz-channel.vtt"
+        },
+        {
+          "title": "Multipath makes some frequencies harder than others",
+          "part": "Modulation and useful rate",
+          "worked": null,
+          "seconds": 91.292,
+          "video": "/media/ece6390/exam-2/47-multipath-makes-some-frequencies-harder-than-others.mp4",
+          "captions": "/media/ece6390/exam-2/47-multipath-makes-some-frequencies-harder-than-others.vtt"
+        },
+        {
+          "title": "How much carrier power does an ideal channel require?",
+          "part": "Power required for reliable bits",
+          "worked": "Fall 2012 Test 3",
+          "seconds": 71.666,
+          "video": "/media/ece6390/exam-2/87-how-much-carrier-power-does-an-ideal-channel-require.mp4",
+          "captions": "/media/ece6390/exam-2/87-how-much-carrier-power-does-an-ideal-channel-require.vtt"
+        },
+        {
+          "title": "Compare QPSK with the capacity limit on the same scale",
+          "part": "Power required for reliable bits",
+          "worked": "Fall 2012 Test 3",
+          "seconds": 72.417,
+          "video": "/media/ece6390/exam-2/89-compare-qpsk-with-the-capacity-limit-on-the-same-scale.mp4",
+          "captions": "/media/ece6390/exam-2/89-compare-qpsk-with-the-capacity-limit-on-the-same-scale.vtt"
+        },
+        {
+          "title": "Read the capacity limit at a specified data rate",
+          "part": "Power required for reliable bits",
+          "worked": "Fall 2012 Test 3",
+          "seconds": 155.792,
+          "video": "/media/ece6390/exam-2/90-read-the-capacity-limit-at-a-specified-data-rate.mp4",
+          "captions": "/media/ece6390/exam-2/90-read-the-capacity-limit-at-a-specified-data-rate.vtt"
+        }
+      ],
+      "advanced-digital": [
+        {
+          "title": "Rings and amplifiers shape the choice",
+          "part": "Satellite broadcasting",
+          "worked": null,
+          "seconds": 65.792,
+          "video": "/media/ece6390/exam-2/48-rings-and-amplifiers-shape-the-choice.mp4",
+          "captions": "/media/ece6390/exam-2/48-rings-and-amplifiers-shape-the-choice.vtt"
+        },
+        {
+          "title": "Why does a satellite amplifier squeeze outer points?",
+          "part": "Satellite broadcasting",
+          "worked": null,
+          "seconds": 145.583,
+          "video": "/media/ece6390/exam-2/49-why-does-a-satellite-amplifier-squeeze-outer-points.mp4",
+          "captions": "/media/ece6390/exam-2/49-why-does-a-satellite-amplifier-squeeze-outer-points.vtt"
+        },
+        {
+          "title": "A physical frame spends time on overhead",
+          "part": "Satellite broadcasting",
+          "worked": null,
+          "seconds": 65.75,
+          "video": "/media/ece6390/exam-2/50-a-physical-frame-spends-time-on-overhead.mp4",
+          "captions": "/media/ece6390/exam-2/50-a-physical-frame-spends-time-on-overhead.vtt"
+        },
+        {
+          "title": "How many more bits fit in the same channel?",
+          "part": "Ground receiver and downlink",
+          "worked": "Spring 2017 Test 2",
+          "seconds": 72.875,
+          "video": "/media/ece6390/exam-2/77-how-many-more-bits-fit-in-the-same-channel.mp4",
+          "captions": "/media/ece6390/exam-2/77-how-many-more-bits-fit-in-the-same-channel.vtt"
+        },
+        {
+          "title": "How can 64 symbols occupy four power levels?",
+          "part": "Ground receiver and downlink",
+          "worked": "Spring 2017 Test 2",
+          "seconds": 66.875,
+          "video": "/media/ece6390/exam-2/79-how-can-64-symbols-occupy-four-power-levels.mp4",
+          "captions": "/media/ece6390/exam-2/79-how-can-64-symbols-occupy-four-power-levels.vtt"
+        }
+      ],
+      "detection": [
+        {
+          "title": "An error lies beyond a decision boundary",
+          "part": "Detection and reliability",
+          "worked": null,
+          "seconds": 75.0,
+          "video": "/media/ece6390/exam-2/51-an-error-lies-beyond-a-decision-boundary.mp4",
+          "captions": "/media/ece6390/exam-2/51-an-error-lies-beyond-a-decision-boundary.vtt"
+        },
+        {
+          "title": "Energy definitions change comparisons",
+          "part": "Detection and reliability",
+          "worked": null,
+          "seconds": 49.667,
+          "video": "/media/ece6390/exam-2/52-energy-definitions-change-comparisons.mp4",
+          "captions": "/media/ece6390/exam-2/52-energy-definitions-change-comparisons.vtt"
+        },
+        {
+          "title": "Symbol errors differ from bit errors",
+          "part": "Detection and reliability",
+          "worked": null,
+          "seconds": 66.583,
+          "video": "/media/ece6390/exam-2/53-symbol-errors-differ-from-bit-errors.mp4",
+          "captions": "/media/ece6390/exam-2/53-symbol-errors-differ-from-bit-errors.vtt"
+        },
+        {
+          "title": "Count a corner crossing once",
+          "part": "Detection and reliability",
+          "worked": null,
+          "seconds": 146.583,
+          "video": "/media/ece6390/exam-2/54-count-a-corner-crossing-once.mp4",
+          "captions": "/media/ece6390/exam-2/54-count-a-corner-crossing-once.vtt"
+        },
+        {
+          "title": "A symbol error and a bit error count different things",
+          "part": "Ground receiver and downlink",
+          "worked": "Spring 2017 Test 2",
+          "seconds": 95.417,
+          "video": "/media/ece6390/exam-2/78-a-symbol-error-and-a-bit-error-count-different-things.mp4",
+          "captions": "/media/ece6390/exam-2/78-a-symbol-error-and-a-bit-error-count-different-things.vtt"
+        },
+        {
+          "title": "How much energy does an uncoded bit need?",
+          "part": "Power required for reliable bits",
+          "worked": "Fall 2012 Test 3",
+          "seconds": 72.375,
+          "video": "/media/ece6390/exam-2/88-how-much-energy-does-an-uncoded-bit-need.mp4",
+          "captions": "/media/ece6390/exam-2/88-how-much-energy-does-an-uncoded-bit-need.vtt"
+        }
+      ],
+      "coding": [
+        {
+          "title": "Redundancy defines legal sequences",
+          "part": "Error correction",
+          "worked": null,
+          "seconds": 65.334,
+          "video": "/media/ece6390/exam-2/55-redundancy-defines-legal-sequences.mp4",
+          "captions": "/media/ece6390/exam-2/55-redundancy-defines-legal-sequences.vtt"
+        },
+        {
+          "title": "A convolutional encoder remembers history",
+          "part": "Error correction",
+          "worked": null,
+          "seconds": 58.666,
+          "video": "/media/ece6390/exam-2/56-a-convolutional-encoder-remembers-history.mp4",
+          "captions": "/media/ece6390/exam-2/56-a-convolutional-encoder-remembers-history.vtt"
+        },
+        {
+          "title": "Decode evidence across time",
+          "part": "Error correction",
+          "worked": null,
+          "seconds": 66.625,
+          "video": "/media/ece6390/exam-2/57-decode-evidence-across-time.mp4",
+          "captions": "/media/ece6390/exam-2/57-decode-evidence-across-time.vtt"
+        },
+        {
+          "title": "Two weak votes against one confident observation",
+          "part": "Error correction",
+          "worked": null,
+          "seconds": 151.0,
+          "video": "/media/ece6390/exam-2/58-two-weak-votes-against-one-confident-observation.mp4",
+          "captions": "/media/ece6390/exam-2/58-two-weak-votes-against-one-confident-observation.vtt"
+        },
+        {
+          "title": "Read coding gain at one error target",
+          "part": "Error correction",
+          "worked": null,
+          "seconds": 79.5,
+          "video": "/media/ece6390/exam-2/59-read-coding-gain-at-one-error-target.mp4",
+          "captions": "/media/ece6390/exam-2/59-read-coding-gain-at-one-error-target.vtt"
+        },
+        {
+          "title": "Sparse checks support iterative decoding",
+          "part": "Error correction",
+          "worked": null,
+          "seconds": 54.75,
+          "video": "/media/ece6390/exam-2/60-sparse-checks-support-iterative-decoding.mp4",
+          "captions": "/media/ece6390/exam-2/60-sparse-checks-support-iterative-decoding.vtt"
+        },
+        {
+          "title": "How a parity check sends confidence back",
+          "part": "Error correction",
+          "worked": null,
+          "seconds": 153.625,
+          "video": "/media/ece6390/exam-2/61-how-a-parity-check-sends-confidence-back.mp4",
+          "captions": "/media/ece6390/exam-2/61-how-a-parity-check-sends-confidence-back.vtt"
+        },
+        {
+          "title": "Which kind of redundancy protects a message?",
+          "part": "Protecting and transmitting data",
+          "worked": "Fall 2012 Test 3",
+          "seconds": 74.0,
+          "video": "/media/ece6390/exam-2/83-which-kind-of-redundancy-protects-a-message.mp4",
+          "captions": "/media/ece6390/exam-2/83-which-kind-of-redundancy-protects-a-message.vtt"
+        }
+      ],
+      "navigation": [
+        {
+          "title": "A known code becomes a stopwatch",
+          "part": "Navigation and timing",
+          "worked": null,
+          "seconds": 74.084,
+          "video": "/media/ece6390/exam-2/62-a-known-code-becomes-a-stopwatch.mp4",
+          "captions": "/media/ece6390/exam-2/62-a-known-code-becomes-a-stopwatch.vtt"
+        },
+        {
+          "title": "Generate a spreading code and test its rejection",
+          "part": "Navigation and timing",
+          "worked": null,
+          "seconds": 90.083,
+          "video": "/media/ece6390/exam-2/63-generate-a-spreading-code-and-test-its-rejection.mp4",
+          "captions": "/media/ece6390/exam-2/63-generate-a-spreading-code-and-test-its-rejection.vtt"
+        },
+        {
+          "title": "Acquire delay and frequency, then track",
+          "part": "Navigation and timing",
+          "worked": null,
+          "seconds": 68.75,
+          "video": "/media/ece6390/exam-2/64-acquire-delay-and-frequency-then-track.mp4",
+          "captions": "/media/ece6390/exam-2/64-acquire-delay-and-frequency-then-track.vtt"
+        },
+        {
+          "title": "Watch an echo pull a ranging loop off time",
+          "part": "Navigation and timing",
+          "worked": null,
+          "seconds": 148.542,
+          "video": "/media/ece6390/exam-2/65-watch-an-echo-pull-a-ranging-loop-off-time.mp4",
+          "captions": "/media/ece6390/exam-2/65-watch-an-echo-pull-a-ranging-loop-off-time.vtt"
+        },
+        {
+          "title": "Pseudorange includes the receiver clock",
+          "part": "Navigation and timing",
+          "worked": null,
+          "seconds": 65.708,
+          "video": "/media/ece6390/exam-2/66-pseudorange-includes-the-receiver-clock.mp4",
+          "captions": "/media/ece6390/exam-2/66-pseudorange-includes-the-receiver-clock.vtt"
+        },
+        {
+          "title": "Draw a position from two differences of arrival time",
+          "part": "Navigation and timing",
+          "worked": null,
+          "seconds": 144.583,
+          "video": "/media/ece6390/exam-2/67-draw-a-position-from-two-differences-of-arrival-time.mp4",
+          "captions": "/media/ece6390/exam-2/67-draw-a-position-from-two-differences-of-arrival-time.vtt"
+        },
+        {
+          "title": "Separate carrier, chip and navigation-message clocks",
+          "part": "Navigation and timing",
+          "worked": null,
+          "seconds": 83.625,
+          "video": "/media/ece6390/exam-2/68-separate-carrier-chip-and-navigation-message-clocks.mp4",
+          "captions": "/media/ece6390/exam-2/68-separate-carrier-chip-and-navigation-message-clocks.vtt"
+        },
+        {
+          "title": "Corrections target different error mechanisms",
+          "part": "Navigation and timing",
+          "worked": null,
+          "seconds": 101.292,
+          "video": "/media/ece6390/exam-2/69-corrections-target-different-error-mechanisms.mp4",
+          "captions": "/media/ece6390/exam-2/69-corrections-target-different-error-mechanisms.vtt"
+        },
+        {
+          "title": "What do two navigation frequencies cancel?",
+          "part": "Navigation and timing",
+          "worked": null,
+          "seconds": 153.792,
+          "video": "/media/ece6390/exam-2/70-what-do-two-navigation-frequencies-cancel.mp4",
+          "captions": "/media/ece6390/exam-2/70-what-do-two-navigation-frequencies-cancel.vtt"
+        },
+        {
+          "title": "Measurement precision meets sky geometry",
+          "part": "Navigation and timing",
+          "worked": null,
+          "seconds": 78.25,
+          "video": "/media/ece6390/exam-2/71-measurement-precision-meets-sky-geometry.mp4",
+          "captions": "/media/ece6390/exam-2/71-measurement-precision-meets-sky-geometry.vtt"
+        },
+        {
+          "title": "Doppler measures motion along the ray",
+          "part": "Navigation and timing",
+          "worked": null,
+          "seconds": 80.333,
+          "video": "/media/ece6390/exam-2/72-doppler-measures-motion-along-the-ray.mp4",
+          "captions": "/media/ece6390/exam-2/72-doppler-measures-motion-along-the-ray.vtt"
+        },
+        {
+          "title": "Which changes make a ranging signal more precise?",
+          "part": "Satellite ranging and clocks",
+          "worked": "Spring 2017 Test 2",
+          "seconds": 77.0,
+          "video": "/media/ece6390/exam-2/80-which-changes-make-a-ranging-signal-more-precise.mp4",
+          "captions": "/media/ece6390/exam-2/80-which-changes-make-a-ranging-signal-more-precise.vtt"
+        },
+        {
+          "title": "Three ranging signals against one GPS reference",
+          "part": "Satellite ranging and clocks",
+          "worked": "Spring 2017 Test 2",
+          "seconds": 87.208,
+          "video": "/media/ece6390/exam-2/81-three-ranging-signals-against-one-gps-reference.mp4",
+          "captions": "/media/ece6390/exam-2/81-three-ranging-signals-against-one-gps-reference.vtt"
+        },
+        {
+          "title": "What does averaging four clock readings buy?",
+          "part": "Satellite ranging and clocks",
+          "worked": "Spring 2017 Test 2",
+          "seconds": 75.125,
+          "video": "/media/ece6390/exam-2/82-what-does-averaging-four-clock-readings-buy.mp4",
+          "captions": "/media/ece6390/exam-2/82-what-does-averaging-four-clock-readings-buy.vtt"
+        },
+        {
+          "title": "What happens when a radio changes frequency mid-message?",
+          "part": "Protecting and transmitting data",
+          "worked": "Fall 2012 Test 3",
+          "seconds": 60.459,
+          "video": "/media/ece6390/exam-2/84-what-happens-when-a-radio-changes-frequency-mid-message.mp4",
+          "captions": "/media/ece6390/exam-2/84-what-happens-when-a-radio-changes-frequency-mid-message.vtt"
+        },
+        {
+          "title": "Where should three receivers listen from?",
+          "part": "Locating a transmitter by time of arrival",
+          "worked": "Fall 2012 Test 3",
+          "seconds": 77.083,
+          "video": "/media/ece6390/exam-2/91-where-should-three-receivers-listen-from.mp4",
+          "captions": "/media/ece6390/exam-2/91-where-should-three-receivers-listen-from.vtt"
+        },
+        {
+          "title": "What limits the timing measurement at one base station?",
+          "part": "Locating a transmitter by time of arrival",
+          "worked": "Fall 2012 Test 3",
+          "seconds": 72.375,
+          "video": "/media/ece6390/exam-2/92-what-limits-the-timing-measurement-at-one-base-station.mp4",
+          "captions": "/media/ece6390/exam-2/92-what-limits-the-timing-measurement-at-one-base-station.vtt"
+        },
+        {
+          "title": "How far can a millisecond of timing data resolve?",
+          "part": "Locating a transmitter by time of arrival",
+          "worked": "Fall 2012 Test 3",
+          "seconds": 75.458,
+          "video": "/media/ece6390/exam-2/93-how-far-can-a-millisecond-of-timing-data-resolve.mp4",
+          "captions": "/media/ece6390/exam-2/93-how-far-can-a-millisecond-of-timing-data-resolve.vtt"
+        },
+        {
+          "title": "Why can a precise arrival time point to the wrong place?",
+          "part": "Locating a transmitter by time of arrival",
+          "worked": "Fall 2012 Test 3",
+          "seconds": 62.084,
+          "video": "/media/ece6390/exam-2/94-why-can-a-precise-arrival-time-point-to-the-wrong-place.mp4",
+          "captions": "/media/ece6390/exam-2/94-why-can-a-precise-arrival-time-point-to-the-wrong-place.vtt"
+        },
+        {
+          "title": "Will a shorter chip always improve a position estimate?",
+          "part": "Locating a transmitter by time of arrival",
+          "worked": "Fall 2012 Test 3",
+          "seconds": 85.625,
+          "video": "/media/ece6390/exam-2/95-will-a-shorter-chip-always-improve-a-position-estimate.mp4",
+          "captions": "/media/ece6390/exam-2/95-will-a-shorter-chip-always-improve-a-position-estimate.vtt"
+        }
+      ]
+    },
+    "exam-1": {
+      "introduction": [
+        {
+          "title": "Where is the weather picture?",
+          "part": "A satellite weather link",
+          "worked": null,
+          "seconds": 69.25,
+          "video": "/media/ece6390/exam-1/01-where-is-the-weather-picture.mp4",
+          "captions": "/media/ece6390/exam-1/01-where-is-the-weather-picture.vtt"
+        }
+      ],
+      "orbits": [
+        {
+          "title": "Why does a low satellite cross so quickly?",
+          "part": "Orbit and motion",
+          "worked": null,
+          "seconds": 73.25,
+          "video": "/media/ece6390/exam-1/02-why-does-a-low-satellite-cross-so-quickly.mp4",
+          "captions": "/media/ece6390/exam-1/02-why-does-a-low-satellite-cross-so-quickly.vtt"
+        },
+        {
+          "title": "Why a satellite lingers near apogee",
+          "part": "Orbit and motion",
+          "worked": null,
+          "seconds": 69.5,
+          "video": "/media/ece6390/exam-1/03-why-a-satellite-lingers-near-apogee.mp4",
+          "captions": "/media/ece6390/exam-1/03-why-a-satellite-lingers-near-apogee.vtt"
+        },
+        {
+          "title": "Where does the speed go on the climb?",
+          "part": "Orbit and motion",
+          "worked": null,
+          "seconds": 71.917,
+          "video": "/media/ece6390/exam-1/04-where-does-the-speed-go-on-the-climb.mp4",
+          "captions": "/media/ece6390/exam-1/04-where-does-the-speed-go-on-the-climb.vtt"
+        },
+        {
+          "title": "Put a clock on the ellipse",
+          "part": "Orbit and motion",
+          "worked": null,
+          "seconds": 67.833,
+          "video": "/media/ece6390/exam-1/05-put-a-clock-on-the-ellipse.mp4",
+          "captions": "/media/ece6390/exam-1/05-put-a-clock-on-the-ellipse.vtt"
+        },
+        {
+          "title": "Which latitudes can the orbit reach?",
+          "part": "Orbit and motion",
+          "worked": null,
+          "seconds": 69.5,
+          "video": "/media/ece6390/exam-1/06-which-latitudes-can-the-orbit-reach.mp4",
+          "captions": "/media/ece6390/exam-1/06-which-latitudes-can-the-orbit-reach.vtt"
+        },
+        {
+          "title": "Choose an orbit for the service",
+          "part": "Orbit and motion",
+          "worked": null,
+          "seconds": 78.417,
+          "video": "/media/ece6390/exam-1/07-choose-an-orbit-for-the-service.mp4",
+          "captions": "/media/ece6390/exam-1/07-choose-an-orbit-for-the-service.vtt"
+        },
+        {
+          "title": "Draw the orbit on a rotating Earth",
+          "part": "Orbit and motion",
+          "worked": null,
+          "seconds": 69.25,
+          "video": "/media/ece6390/exam-1/08-draw-the-orbit-on-a-rotating-earth.mp4",
+          "captions": "/media/ece6390/exam-1/08-draw-the-orbit-on-a-rotating-earth.vtt"
+        },
+        {
+          "title": "Two burns to reach a higher circle",
+          "part": "Orbit and motion",
+          "worked": null,
+          "seconds": 68.0,
+          "video": "/media/ece6390/exam-1/09-two-burns-to-reach-a-higher-circle.mp4",
+          "captions": "/media/ece6390/exam-1/09-two-burns-to-reach-a-higher-circle.vtt"
+        },
+        {
+          "title": "Ride the satellite’s moving axes",
+          "part": "Orbit and motion",
+          "worked": null,
+          "seconds": 73.0,
+          "video": "/media/ece6390/exam-1/10-ride-the-satellites-moving-axes.mp4",
+          "captions": "/media/ece6390/exam-1/10-ride-the-satellites-moving-axes.vtt"
+        },
+        {
+          "title": "Is the widening orbit real?",
+          "part": "Orbit and motion",
+          "worked": null,
+          "seconds": 74.333,
+          "video": "/media/ece6390/exam-1/11-is-the-widening-orbit-real.mp4",
+          "captions": "/media/ece6390/exam-1/11-is-the-widening-orbit-real.vtt"
+        },
+        {
+          "title": "One solar push, two changing components",
+          "part": "Orbit and motion",
+          "worked": null,
+          "seconds": 73.75,
+          "video": "/media/ece6390/exam-1/12-one-solar-push-two-changing-components.mp4",
+          "captions": "/media/ece6390/exam-1/12-one-solar-push-two-changing-components.vtt"
+        },
+        {
+          "title": "Distinguish a disturbed orbit from a pointing error",
+          "part": "Orbit and motion",
+          "worked": null,
+          "seconds": 74.917,
+          "video": "/media/ece6390/exam-1/13-distinguish-a-disturbed-orbit-from-a-pointing-error.mp4",
+          "captions": "/media/ece6390/exam-1/13-distinguish-a-disturbed-orbit-from-a-pointing-error.vtt"
+        },
+        {
+          "title": "An ellipse from two speed readings",
+          "part": "A positioning link and its spacecraft",
+          "worked": "Practice problem",
+          "seconds": 67.25,
+          "video": "/media/ece6390/exam-1/56-an-ellipse-from-two-speed-readings.mp4",
+          "captions": "/media/ece6390/exam-1/56-an-ellipse-from-two-speed-readings.vtt"
+        },
+        {
+          "title": "Time a lunar orbit with one radius",
+          "part": "An Earth–Moon observing mission",
+          "worked": "Practice problem",
+          "seconds": 72.084,
+          "video": "/media/ece6390/exam-1/64-time-a-lunar-orbit-with-one-radius.mp4",
+          "captions": "/media/ece6390/exam-1/64-time-a-lunar-orbit-with-one-radius.vtt"
+        },
+        {
+          "title": "How much does the Moon change the net pull?",
+          "part": "An Earth–Moon observing mission",
+          "worked": "Practice problem",
+          "seconds": 73.666,
+          "video": "/media/ece6390/exam-1/65-how-much-does-the-moon-change-the-net-pull.mp4",
+          "captions": "/media/ece6390/exam-1/65-how-much-does-the-moon-change-the-net-pull.vtt"
+        },
+        {
+          "title": "Find the shape when the speed doubles",
+          "part": "An Earth–Moon observing mission",
+          "worked": "Practice problem",
+          "seconds": 64.5,
+          "video": "/media/ece6390/exam-1/68-find-the-shape-when-the-speed-doubles.mp4",
+          "captions": "/media/ece6390/exam-1/68-find-the-shape-when-the-speed-doubles.vtt"
+        }
+      ],
+      "look-angles": [
+        {
+          "title": "Where should the ground antenna look?",
+          "part": "Pointing from the ground",
+          "worked": null,
+          "seconds": 71.083,
+          "video": "/media/ece6390/exam-1/14-where-should-the-ground-antenna-look.mp4",
+          "captions": "/media/ece6390/exam-1/14-where-should-the-ground-antenna-look.vtt"
+        },
+        {
+          "title": "When does a pass actually begin?",
+          "part": "Pointing from the ground",
+          "worked": null,
+          "seconds": 70.583,
+          "video": "/media/ece6390/exam-1/15-when-does-a-pass-actually-begin.mp4",
+          "captions": "/media/ece6390/exam-1/15-when-does-a-pass-actually-begin.vtt"
+        },
+        {
+          "title": "Build a horizon at the receiving station",
+          "part": "Pointing from the ground",
+          "worked": null,
+          "seconds": 72.75,
+          "video": "/media/ece6390/exam-1/16-build-a-horizon-at-the-receiving-station.mp4",
+          "captions": "/media/ece6390/exam-1/16-build-a-horizon-at-the-receiving-station.vtt"
+        },
+        {
+          "title": "Choose the right compass quadrant",
+          "part": "Pointing from the ground",
+          "worked": null,
+          "seconds": 73.584,
+          "video": "/media/ece6390/exam-1/17-choose-the-right-compass-quadrant.mp4",
+          "captions": "/media/ece6390/exam-1/17-choose-the-right-compass-quadrant.vtt"
+        },
+        {
+          "title": "Can one elevation measurement reveal altitude?",
+          "part": "A positioning link and its spacecraft",
+          "worked": "Practice problem",
+          "seconds": 71.583,
+          "video": "/media/ece6390/exam-1/57-can-one-elevation-measurement-reveal-altitude.mp4",
+          "captions": "/media/ece6390/exam-1/57-can-one-elevation-measurement-reveal-altitude.vtt"
+        }
+      ],
+      "spacecraft": [
+        {
+          "title": "How much electrical power does the transmitter need?",
+          "part": "Keeping a spacecraft running",
+          "worked": null,
+          "seconds": 64.333,
+          "video": "/media/ece6390/exam-1/18-how-much-electrical-power-does-the-transmitter-need.mp4",
+          "captions": "/media/ece6390/exam-1/18-how-much-electrical-power-does-the-transmitter-need.vtt"
+        },
+        {
+          "title": "Paying for a change of orbit",
+          "part": "Keeping a spacecraft running",
+          "worked": null,
+          "seconds": 78.75,
+          "video": "/media/ece6390/exam-1/19-paying-for-a-change-of-orbit.mp4",
+          "captions": "/media/ece6390/exam-1/19-paying-for-a-change-of-orbit.vtt"
+        },
+        {
+          "title": "Why an ion thruster takes its time",
+          "part": "Keeping a spacecraft running",
+          "worked": null,
+          "seconds": 64.667,
+          "video": "/media/ece6390/exam-1/20-why-an-ion-thruster-takes-its-time.mp4",
+          "captions": "/media/ece6390/exam-1/20-why-an-ion-thruster-takes-its-time.vtt"
+        },
+        {
+          "title": "Three directions compete for one spacecraft",
+          "part": "Keeping a spacecraft running",
+          "worked": null,
+          "seconds": 68.75,
+          "video": "/media/ece6390/exam-1/21-three-directions-compete-for-one-spacecraft.mp4",
+          "captions": "/media/ece6390/exam-1/21-three-directions-compete-for-one-spacecraft.vtt"
+        },
+        {
+          "title": "The rectangle a solar cell can actually deliver",
+          "part": "Keeping a spacecraft running",
+          "worked": null,
+          "seconds": 73.75,
+          "video": "/media/ece6390/exam-1/22-the-rectangle-a-solar-cell-can-actually-deliver.mp4",
+          "captions": "/media/ece6390/exam-1/22-the-rectangle-a-solar-cell-can-actually-deliver.vtt"
+        },
+        {
+          "title": "How much sunlight reaches the bus?",
+          "part": "Keeping a spacecraft running",
+          "worked": null,
+          "seconds": 67.5,
+          "video": "/media/ece6390/exam-1/23-how-much-sunlight-reaches-the-bus.mp4",
+          "captions": "/media/ece6390/exam-1/23-how-much-sunlight-reaches-the-bus.vtt"
+        },
+        {
+          "title": "Earth's shadow sets the battery clock",
+          "part": "Keeping a spacecraft running",
+          "worked": null,
+          "seconds": 69.916,
+          "video": "/media/ece6390/exam-1/24-earth-s-shadow-sets-the-battery-clock.mp4",
+          "captions": "/media/ece6390/exam-1/24-earth-s-shadow-sets-the-battery-clock.vtt"
+        },
+        {
+          "title": "Can it recover before the next eclipse?",
+          "part": "Keeping a spacecraft running",
+          "worked": null,
+          "seconds": 68.084,
+          "video": "/media/ece6390/exam-1/25-can-it-recover-before-the-next-eclipse.mp4",
+          "captions": "/media/ece6390/exam-1/25-can-it-recover-before-the-next-eclipse.vtt"
+        },
+        {
+          "title": "Where the waste heat goes",
+          "part": "Keeping a spacecraft running",
+          "worked": null,
+          "seconds": 69.25,
+          "video": "/media/ece6390/exam-1/26-where-the-waste-heat-goes.mp4",
+          "captions": "/media/ece6390/exam-1/26-where-the-waste-heat-goes.vtt"
+        },
+        {
+          "title": "One upset or years of damage?",
+          "part": "Keeping a spacecraft running",
+          "worked": null,
+          "seconds": 73.416,
+          "video": "/media/ece6390/exam-1/27-one-upset-or-years-of-damage.mp4",
+          "captions": "/media/ece6390/exam-1/27-one-upset-or-years-of-damage.vtt"
+        },
+        {
+          "title": "Two ways to relay a signal",
+          "part": "Keeping a spacecraft running",
+          "worked": null,
+          "seconds": 70.917,
+          "video": "/media/ece6390/exam-1/28-two-ways-to-relay-a-signal.mp4",
+          "captions": "/media/ece6390/exam-1/28-two-ways-to-relay-a-signal.vtt"
+        },
+        {
+          "title": "Pick an energy source for the mission",
+          "part": "Keeping a spacecraft running",
+          "worked": null,
+          "seconds": 72.833,
+          "video": "/media/ece6390/exam-1/29-pick-an-energy-source-for-the-mission.mp4",
+          "captions": "/media/ece6390/exam-1/29-pick-an-energy-source-for-the-mission.vtt"
+        },
+        {
+          "title": "What powers an instrument beyond the planets?",
+          "part": "A positioning link and its spacecraft",
+          "worked": "Practice problem",
+          "seconds": 70.667,
+          "video": "/media/ece6390/exam-1/58-what-powers-an-instrument-beyond-the-planets.mp4",
+          "captions": "/media/ece6390/exam-1/58-what-powers-an-instrument-beyond-the-planets.vtt"
+        },
+        {
+          "title": "Why choose liquids for a crewed ascent?",
+          "part": "A positioning link and its spacecraft",
+          "worked": "Practice problem",
+          "seconds": 69.166,
+          "video": "/media/ece6390/exam-1/59-why-choose-liquids-for-a-crewed-ascent.mp4",
+          "captions": "/media/ece6390/exam-1/59-why-choose-liquids-for-a-crewed-ascent.vtt"
+        },
+        {
+          "title": "Where can solar electric propulsion keep pushing?",
+          "part": "A positioning link and its spacecraft",
+          "worked": "Practice problem",
+          "seconds": 67.25,
+          "video": "/media/ece6390/exam-1/60-where-can-solar-electric-propulsion-keep-pushing.mp4",
+          "captions": "/media/ece6390/exam-1/60-where-can-solar-electric-propulsion-keep-pushing.vtt"
+        }
+      ],
+      "waves": [
+        {
+          "title": "Where a radio wave begins",
+          "part": "Electromagnetic waves",
+          "worked": null,
+          "seconds": 65.5,
+          "video": "/media/ece6390/exam-1/30-where-a-radio-wave-begins.mp4",
+          "captions": "/media/ece6390/exam-1/30-where-a-radio-wave-begins.vtt"
+        },
+        {
+          "title": "What a quarter-cycle delay does",
+          "part": "Electromagnetic waves",
+          "worked": null,
+          "seconds": 64.917,
+          "video": "/media/ece6390/exam-1/31-what-a-quarter-cycle-delay-does.mp4",
+          "captions": "/media/ece6390/exam-1/31-what-a-quarter-cycle-delay-does.vtt"
+        },
+        {
+          "title": "How a standing wave satisfies the wave equation",
+          "part": "Electromagnetic waves",
+          "worked": null,
+          "seconds": 67.25,
+          "video": "/media/ece6390/exam-1/32-how-a-standing-wave-satisfies-the-wave-equation.mp4",
+          "captions": "/media/ece6390/exam-1/32-how-a-standing-wave-satisfies-the-wave-equation.vtt"
+        },
+        {
+          "title": "Which way does the crest travel?",
+          "part": "Electromagnetic waves",
+          "worked": null,
+          "seconds": 66.583,
+          "video": "/media/ece6390/exam-1/33-which-way-does-the-crest-travel.mp4",
+          "captions": "/media/ece6390/exam-1/33-which-way-does-the-crest-travel.vtt"
+        },
+        {
+          "title": "What a field probe sees at one point",
+          "part": "Electromagnetic waves",
+          "worked": null,
+          "seconds": 61.334,
+          "video": "/media/ece6390/exam-1/34-what-a-field-probe-sees-at-one-point.mp4",
+          "captions": "/media/ece6390/exam-1/34-what-a-field-probe-sees-at-one-point.vtt"
+        },
+        {
+          "title": "How field readings become watts per square meter",
+          "part": "Electromagnetic waves",
+          "worked": null,
+          "seconds": 65.416,
+          "video": "/media/ece6390/exam-1/35-how-field-readings-become-watts-per-square-meter.mp4",
+          "captions": "/media/ece6390/exam-1/35-how-field-readings-become-watts-per-square-meter.vtt"
+        },
+        {
+          "title": "Why a distant spherical wave looks flat",
+          "part": "Electromagnetic waves",
+          "worked": null,
+          "seconds": 63.584,
+          "video": "/media/ece6390/exam-1/36-why-a-distant-spherical-wave-looks-flat.mp4",
+          "captions": "/media/ece6390/exam-1/36-why-a-distant-spherical-wave-looks-flat.vtt"
+        },
+        {
+          "title": "Build the fields of an incoming radio wave",
+          "part": "A positioning link and its spacecraft",
+          "worked": "Practice problem",
+          "seconds": 71.75,
+          "video": "/media/ece6390/exam-1/61-build-the-fields-of-an-incoming-radio-wave.mp4",
+          "captions": "/media/ece6390/exam-1/61-build-the-fields-of-an-incoming-radio-wave.vtt"
+        },
+        {
+          "title": "Read frequency decades through their wavelengths",
+          "part": "A positioning link and its spacecraft",
+          "worked": "Practice problem",
+          "seconds": 74.917,
+          "video": "/media/ece6390/exam-1/62-read-frequency-decades-through-their-wavelengths.mp4",
+          "captions": "/media/ece6390/exam-1/62-read-frequency-decades-through-their-wavelengths.vtt"
+        },
+        {
+          "title": "Translate the microwave letter bands",
+          "part": "A positioning link and its spacecraft",
+          "worked": "Practice problem",
+          "seconds": 67.583,
+          "video": "/media/ece6390/exam-1/63-translate-the-microwave-letter-bands.mp4",
+          "captions": "/media/ece6390/exam-1/63-translate-the-microwave-letter-bands.vtt"
+        },
+        {
+          "title": "Recover the electric field from a magnetic probe",
+          "part": "An Earth–Moon observing mission",
+          "worked": "Practice problem",
+          "seconds": 74.5,
+          "video": "/media/ece6390/exam-1/69-recover-the-electric-field-from-a-magnetic-probe.mp4",
+          "captions": "/media/ece6390/exam-1/69-recover-the-electric-field-from-a-magnetic-probe.vtt"
+        },
+        {
+          "title": "Does a downward-traveling wave arrive from above?",
+          "part": "An Earth–Moon observing mission",
+          "worked": "Practice problem",
+          "seconds": 78.25,
+          "video": "/media/ece6390/exam-1/70-does-a-downward-traveling-wave-arrive-from-above.mp4",
+          "captions": "/media/ece6390/exam-1/70-does-a-downward-traveling-wave-arrive-from-above.vtt"
+        }
+      ],
+      "antennas": [
+        {
+          "title": "How current becomes directionality",
+          "part": "Wire antennas",
+          "worked": null,
+          "seconds": 67.25,
+          "video": "/media/ece6390/exam-1/37-how-current-becomes-directionality.mp4",
+          "captions": "/media/ece6390/exam-1/37-how-current-becomes-directionality.vtt"
+        },
+        {
+          "title": "Same length, different radiation resistance",
+          "part": "Wire antennas",
+          "worked": null,
+          "seconds": 63.5,
+          "video": "/media/ece6390/exam-1/38-same-length-different-radiation-resistance.mp4",
+          "captions": "/media/ece6390/exam-1/38-same-length-different-radiation-resistance.vtt"
+        },
+        {
+          "title": "Why a vertical dipole can miss an overhead pass",
+          "part": "Wire antennas",
+          "worked": null,
+          "seconds": 65.5,
+          "video": "/media/ece6390/exam-1/39-why-a-vertical-dipole-can-miss-an-overhead-pass.mp4",
+          "captions": "/media/ece6390/exam-1/39-why-a-vertical-dipole-can-miss-an-overhead-pass.vtt"
+        },
+        {
+          "title": "Which slice gives the beamwidth?",
+          "part": "Wire antennas",
+          "worked": null,
+          "seconds": 63.75,
+          "video": "/media/ece6390/exam-1/40-which-slice-gives-the-beamwidth.mp4",
+          "captions": "/media/ece6390/exam-1/40-which-slice-gives-the-beamwidth.vtt"
+        },
+        {
+          "title": "What a normalized pattern leaves out",
+          "part": "Wire antennas",
+          "worked": null,
+          "seconds": 66.0,
+          "video": "/media/ece6390/exam-1/41-what-a-normalized-pattern-leaves-out.mp4",
+          "captions": "/media/ece6390/exam-1/41-what-a-normalized-pattern-leaves-out.vtt"
+        },
+        {
+          "title": "Where do the transmitter's watts go?",
+          "part": "Wire antennas",
+          "worked": null,
+          "seconds": 70.25,
+          "video": "/media/ece6390/exam-1/42-where-do-the-transmitter-s-watts-go.mp4",
+          "captions": "/media/ece6390/exam-1/42-where-do-the-transmitter-s-watts-go.vtt"
+        },
+        {
+          "title": "What a feed-line measurement can tell you",
+          "part": "Wire antennas",
+          "worked": null,
+          "seconds": 69.916,
+          "video": "/media/ece6390/exam-1/43-what-a-feed-line-measurement-can-tell-you.mp4",
+          "captions": "/media/ece6390/exam-1/43-what-a-feed-line-measurement-can-tell-you.vtt"
+        },
+        {
+          "title": "Why turning a receiver can cost three decibels",
+          "part": "Wire antennas",
+          "worked": null,
+          "seconds": 66.5,
+          "video": "/media/ece6390/exam-1/44-why-turning-a-receiver-can-cost-three-decibels.mp4",
+          "captions": "/media/ece6390/exam-1/44-why-turning-a-receiver-can-cost-three-decibels.vtt"
+        },
+        {
+          "title": "What changes when you add a ground plane or fold",
+          "part": "Wire antennas",
+          "worked": null,
+          "seconds": 69.417,
+          "video": "/media/ece6390/exam-1/45-what-changes-when-you-add-a-ground-plane-or-fold.mp4",
+          "captions": "/media/ece6390/exam-1/45-what-changes-when-you-add-a-ground-plane-or-fold.vtt"
+        },
+        {
+          "title": "Predicting a loop's polarization by current symmetry",
+          "part": "Wire antennas",
+          "worked": null,
+          "seconds": 66.0,
+          "video": "/media/ece6390/exam-1/46-predicting-a-loop-s-polarization-by-current-symmetry.mp4",
+          "captions": "/media/ece6390/exam-1/46-predicting-a-loop-s-polarization-by-current-symmetry.vtt"
+        },
+        {
+          "title": "Fit Earth inside an antenna cone at apogee",
+          "part": "An Earth–Moon observing mission",
+          "worked": "Practice problem",
+          "seconds": 71.25,
+          "video": "/media/ece6390/exam-1/66-fit-earth-inside-an-antenna-cone-at-apogee.mp4",
+          "captions": "/media/ece6390/exam-1/66-fit-earth-inside-an-antenna-cone-at-apogee.vtt"
+        }
+      ],
+      "radio": [
+        {
+          "title": "From transmitted watts to collected watts",
+          "part": "The radio link",
+          "worked": null,
+          "seconds": 67.0,
+          "video": "/media/ece6390/exam-1/47-from-transmitted-watts-to-collected-watts.mp4",
+          "captions": "/media/ece6390/exam-1/47-from-transmitted-watts-to-collected-watts.vtt"
+        },
+        {
+          "title": "Decibels need a reference",
+          "part": "The radio link",
+          "worked": null,
+          "seconds": 69.167,
+          "video": "/media/ece6390/exam-1/48-decibels-need-a-reference.mp4",
+          "captions": "/media/ece6390/exam-1/48-decibels-need-a-reference.vtt"
+        },
+        {
+          "title": "A 25-watt downlink, line by line",
+          "part": "The radio link",
+          "worked": null,
+          "seconds": 71.0,
+          "video": "/media/ece6390/exam-1/49-a-25-watt-downlink-line-by-line.mp4",
+          "captions": "/media/ece6390/exam-1/49-a-25-watt-downlink-line-by-line.vtt"
+        },
+        {
+          "title": "Predict the effect of doubling range",
+          "part": "The radio link",
+          "worked": null,
+          "seconds": 71.75,
+          "video": "/media/ece6390/exam-1/50-predict-the-effect-of-doubling-range.mp4",
+          "captions": "/media/ece6390/exam-1/50-predict-the-effect-of-doubling-range.vtt"
+        },
+        {
+          "title": "Does the received signal clear the noise?",
+          "part": "The radio link",
+          "worked": null,
+          "seconds": 72.0,
+          "video": "/media/ece6390/exam-1/51-does-the-received-signal-clear-the-noise.mp4",
+          "captions": "/media/ece6390/exam-1/51-does-the-received-signal-clear-the-noise.vtt"
+        },
+        {
+          "title": "Which end of the cable gets the amplifier?",
+          "part": "The radio link",
+          "worked": null,
+          "seconds": 72.25,
+          "video": "/media/ece6390/exam-1/52-which-end-of-the-cable-gets-the-amplifier.mp4",
+          "captions": "/media/ece6390/exam-1/52-which-end-of-the-cable-gets-the-amplifier.vtt"
+        },
+        {
+          "title": "Why the frequency shift crosses zero overhead",
+          "part": "The radio link",
+          "worked": null,
+          "seconds": 71.583,
+          "video": "/media/ece6390/exam-1/53-why-the-frequency-shift-crosses-zero-overhead.mp4",
+          "captions": "/media/ece6390/exam-1/53-why-the-frequency-shift-crosses-zero-overhead.vtt"
+        },
+        {
+          "title": "How much rain lies along the ray?",
+          "part": "The radio link",
+          "worked": null,
+          "seconds": 68.0,
+          "video": "/media/ece6390/exam-1/54-how-much-rain-lies-along-the-ray.mp4",
+          "captions": "/media/ece6390/exam-1/54-how-much-rain-lies-along-the-ray.vtt"
+        },
+        {
+          "title": "How high can the navigation carrier go?",
+          "part": "A positioning link and its spacecraft",
+          "worked": "Practice problem",
+          "seconds": 71.917,
+          "video": "/media/ece6390/exam-1/55-how-high-can-the-navigation-carrier-go.mp4",
+          "captions": "/media/ece6390/exam-1/55-how-high-can-the-navigation-carrier-go.vtt"
+        },
+        {
+          "title": "Choose a carrier for a small satellite",
+          "part": "An Earth–Moon observing mission",
+          "worked": "Practice problem",
+          "seconds": 73.0,
+          "video": "/media/ece6390/exam-1/67-choose-a-carrier-for-a-small-satellite.mp4",
+          "captions": "/media/ece6390/exam-1/67-choose-a-carrier-for-a-small-satellite.vtt"
+        }
+      ]
+    }
+  },
+  "topics": {
+    "kepler-ellipse": [
+      "/media/ece6390/exam-1/03-why-a-satellite-lingers-near-apogee.mp4",
+      "/media/ece6390/exam-1/05-put-a-clock-on-the-ellipse.mp4",
+      "/media/ece6390/exam-1/56-an-ellipse-from-two-speed-readings.mp4"
+    ],
+    "geo-frames": [
+      "/media/ece6390/exam-1/08-draw-the-orbit-on-a-rotating-earth.mp4",
+      "/media/ece6390/exam-1/10-ride-the-satellites-moving-axes.mp4"
+    ],
+    "solar-pressure-components": [
+      "/media/ece6390/exam-1/12-one-solar-push-two-changing-components.mp4",
+      "/media/ece6390/exam-1/11-is-the-widening-orbit-real.mp4"
+    ],
+    "numerical-orbits": [
+      "/media/ece6390/exam-1/11-is-the-widening-orbit-real.mp4",
+      "/media/ece6390/exam-1/13-distinguish-a-disturbed-orbit-from-a-pointing-error.mp4"
+    ],
+    "hohmann-transfer": [
+      "/media/ece6390/exam-1/09-two-burns-to-reach-a-higher-circle.mp4"
+    ],
+    "orbit-types": [
+      "/media/ece6390/exam-1/06-which-latitudes-can-the-orbit-reach.mp4",
+      "/media/ece6390/exam-1/07-choose-an-orbit-for-the-service.mp4",
+      "/media/ece6390/exam-1/02-why-does-a-low-satellite-cross-so-quickly.mp4"
+    ],
+    "look-triangle": [
+      "/media/ece6390/exam-1/14-where-should-the-ground-antenna-look.mp4",
+      "/media/ece6390/exam-1/16-build-a-horizon-at-the-receiving-station.mp4",
+      "/media/ece6390/exam-1/15-when-does-a-pass-actually-begin.mp4"
+    ],
+    "azimuth-components": [
+      "/media/ece6390/exam-1/17-choose-the-right-compass-quadrant.mp4"
+    ],
+    "eclipse-battery": [
+      "/media/ece6390/exam-1/24-earth-s-shadow-sets-the-battery-clock.mp4",
+      "/media/ece6390/exam-1/25-can-it-recover-before-the-next-eclipse.mp4"
+    ],
+    "solar-array": [
+      "/media/ece6390/exam-1/22-the-rectangle-a-solar-cell-can-actually-deliver.mp4",
+      "/media/ece6390/exam-1/23-how-much-sunlight-reaches-the-bus.mp4"
+    ],
+    "rocket-mass": [
+      "/media/ece6390/exam-1/19-paying-for-a-change-of-orbit.mp4",
+      "/media/ece6390/exam-1/59-why-choose-liquids-for-a-crewed-ascent.mp4"
+    ],
+    "electric-propulsion": [
+      "/media/ece6390/exam-1/20-why-an-ion-thruster-takes-its-time.mp4",
+      "/media/ece6390/exam-1/60-where-can-solar-electric-propulsion-keep-pushing.mp4"
+    ],
+    "thermal-balance": [
+      "/media/ece6390/exam-1/26-where-the-waste-heat-goes.mp4"
+    ],
+    "radiation-redundancy": [
+      "/media/ece6390/exam-1/27-one-upset-or-years-of-damage.mp4"
+    ],
+    "divergence-curl": [
+      "/media/ece6390/exam-1/30-where-a-radio-wave-begins.mp4"
+    ],
+    "standing-wave": [
+      "/media/ece6390/exam-1/32-how-a-standing-wave-satisfies-the-wave-equation.mp4"
+    ],
+    "plane-wave": [
+      "/media/ece6390/exam-1/33-which-way-does-the-crest-travel.mp4",
+      "/media/ece6390/exam-1/35-how-field-readings-become-watts-per-square-meter.mp4"
+    ],
+    "polarization": [
+      "/media/ece6390/exam-1/44-why-turning-a-receiver-can-cost-three-decibels.mp4",
+      "/media/ece6390/exam-1/46-predicting-a-loop-s-polarization-by-current-symmetry.mp4"
+    ],
+    "phasor-interference": [
+      "/media/ece6390/exam-1/31-what-a-quarter-cycle-delay-does.mp4",
+      "/media/ece6390/exam-1/34-what-a-field-probe-sees-at-one-point.mp4"
+    ],
+    "double-curl": [
+      "/media/ece6390/exam-1/61-build-the-fields-of-an-incoming-radio-wave.mp4"
+    ],
+    "displacement-current": [
+      "/media/ece6390/exam-1/30-where-a-radio-wave-begins.mp4"
+    ],
+    "helmholtz-curvature": [
+      "/media/ece6390/exam-1/36-why-a-distant-spherical-wave-looks-flat.mp4"
+    ],
+    "dipole-pattern": [
+      "/media/ece6390/exam-1/37-how-current-becomes-directionality.mp4",
+      "/media/ece6390/exam-1/39-why-a-vertical-dipole-can-miss-an-overhead-pass.mp4",
+      "/media/ece6390/exam-1/40-which-slice-gives-the-beamwidth.mp4"
+    ],
+    "gain-references": [
+      "/media/ece6390/exam-1/41-what-a-normalized-pattern-leaves-out.mp4",
+      "/media/ece6390/exam-1/42-where-do-the-transmitter-s-watts-go.mp4",
+      "/media/ece6390/exam-1/43-what-a-feed-line-measurement-can-tell-you.mp4"
+    ],
+    "solid-angle": [
+      "/media/ece6390/exam-1/66-fit-earth-inside-an-antenna-cone-at-apogee.mp4"
+    ],
+    "db-distance": [
+      "/media/ece6390/exam-1/48-decibels-need-a-reference.mp4",
+      "/media/ece6390/exam-1/50-predict-the-effect-of-doubling-range.mp4"
+    ],
+    "link-budget": [
+      "/media/ece6390/exam-1/47-from-transmitted-watts-to-collected-watts.mp4",
+      "/media/ece6390/exam-1/49-a-25-watt-downlink-line-by-line.mp4"
+    ],
+    "receiver-noise": [
+      "/media/ece6390/exam-1/52-which-end-of-the-cable-gets-the-amplifier.mp4",
+      "/media/ece6390/exam-1/51-does-the-received-signal-clear-the-noise.mp4"
+    ],
+    "doppler-shift": [
+      "/media/ece6390/exam-1/53-why-the-frequency-shift-crosses-zero-overhead.mp4"
+    ],
+    "rain-path": [
+      "/media/ece6390/exam-1/54-how-much-rain-lies-along-the-ray.mp4"
+    ],
+    "bandwidth-noise": [
+      "/media/ece6390/exam-1/51-does-the-received-signal-clear-the-noise.mp4"
+    ],
+    "free-space-flux": [
+      "/media/ece6390/exam-1/47-from-transmitted-watts-to-collected-watts.mp4",
+      "/media/ece6390/exam-1/35-how-field-readings-become-watts-per-square-meter.mp4"
+    ],
+    "aperture-phasors": [
+      "/media/ece6390/exam-2/05-an-opening-becomes-a-beam.mp4",
+      "/media/ece6390/exam-2/06-read-the-landmarks-of-a-beam.mp4"
+    ],
+    "circular-aperture": [
+      "/media/ece6390/exam-2/08-which-edge-of-the-beam-measures-coverage.mp4",
+      "/media/ece6390/exam-2/06-read-the-landmarks-of-a-beam.mp4"
+    ],
+    "dish-gain": [
+      "/media/ece6390/exam-2/10-area-connects-an-antenna-to-received-watts.mp4",
+      "/media/ece6390/exam-2/74-how-big-a-dish-makes-a-five-degree-beam.mp4"
+    ],
+    "dish-illumination": [
+      "/media/ece6390/exam-2/07-taper-exchanges-sidelobes-for-beam-width.mp4",
+      "/media/ece6390/exam-2/09-a-reflector-organizes-the-aperture-phase.mp4"
+    ],
+    "reflector-screens": [
+      "/media/ece6390/exam-2/11-how-far-away-does-a-dish-look-flat-in-phase.mp4",
+      "/media/ece6390/exam-2/75-how-smooth-does-the-reflector-need-to-be.mp4",
+      "/media/ece6390/exam-2/76-convert-a-surface-tolerance-into-lost-gain.mp4"
+    ],
+    "array-multiplication": [
+      "/media/ece6390/exam-2/12-a-finite-set-of-patches-becomes-an-array.mp4",
+      "/media/ece6390/exam-2/16-steering-also-changes-the-complete-beam.mp4"
+    ],
+    "array-path-phase": [
+      "/media/ece6390/exam-2/13-two-elements-expose-the-mechanism.mp4",
+      "/media/ece6390/exam-2/04-from-wave-curvature-to-array-phase.mp4"
+    ],
+    "grating-lobes": [
+      "/media/ece6390/exam-2/14-a-line-makes-cones-and-grating-lobes.mp4",
+      "/media/ece6390/exam-2/17-where-does-a-second-full-strength-beam-come-from.mp4"
+    ],
+    "planar-array": [
+      "/media/ece6390/exam-2/15-a-plane-adds-a-second-steering-coordinate.mp4"
+    ],
+    "beamforming-frontends": [
+      "/media/ece6390/exam-2/16-steering-also-changes-the-complete-beam.mp4"
+    ],
+    "satellite-scan-angle": [
+      "/media/ece6390/exam-2/19-the-observer-determines-the-look-angles.mp4"
+    ],
+    "array-footprint": [
+      "/media/ece6390/exam-2/23-from-four-array-elements-to-a-coverage-map.mp4",
+      "/media/ece6390/exam-2/20-turn-beam-intensity-into-received-power.mp4"
+    ],
+    "array-normalization": [
+      "/media/ece6390/exam-2/21-recover-gain-from-a-normalized-pattern.mp4",
+      "/media/ece6390/exam-2/18-normalized-shape-is-only-the-beginning.mp4"
+    ],
+    "sampling-alias": [
+      "/media/ece6390/exam-2/26-sampling-chooses-the-times.mp4"
+    ],
+    "sinc-reconstruction": [
+      "/media/ece6390/exam-2/27-rebuild-a-waveform-from-its-samples.mp4"
+    ],
+    "quantization-pcm": [
+      "/media/ece6390/exam-2/28-quantization-chooses-recorded-levels.mp4",
+      "/media/ece6390/exam-2/85-from-a-10-mhz-analog-signal-to-a-symbol-rate.mp4"
+    ],
+    "companding": [
+      "/media/ece6390/exam-2/29-spend-more-quantization-levels-on-quiet-sounds.mp4"
+    ],
+    "source-compression": [
+      "/media/ece6390/exam-2/30-compression-shortens-a-description.mp4",
+      "/media/ece6390/exam-2/31-follow-four-source-symbols-through-a-prefix-tree.mp4",
+      "/media/ece6390/exam-2/86-can-the-same-instrument-use-fewer-symbols.mp4"
+    ],
+    "nyquist-pulse": [
+      "/media/ece6390/exam-2/32-each-symbol-contributes-an-entire-pulse.mp4",
+      "/media/ece6390/exam-2/36-watch-a-receiver-choose-when-to-sample.mp4"
+    ],
+    "rectangular-pulse-spectrum": [
+      "/media/ece6390/exam-2/33-time-width-and-bandwidth-move-together.mp4"
+    ],
+    "fft-frequency-grid": [
+      "/media/ece6390/exam-2/34-can-a-longer-fourier-transform-separate-two-tones.mp4"
+    ],
+    "eye-diagram": [
+      "/media/ece6390/exam-2/36-watch-a-receiver-choose-when-to-sample.mp4"
+    ],
+    "matched-filter": [
+      "/media/ece6390/exam-2/35-match-the-filter-to-the-known-pulse.mp4"
+    ],
+    "packet-sync": [
+      "/media/ece6390/exam-2/37-find-the-packet-then-hold-the-decision-clock.mp4",
+      "/media/ece6390/exam-2/38-frequency-and-timing-errors-differ.mp4"
+    ],
+    "iq-constellation": [
+      "/media/ece6390/exam-2/39-i-and-q-create-one-real-radio-waveform.mp4",
+      "/media/ece6390/exam-2/40-more-symbols-mean-closer-decisions.mp4"
+    ],
+    "carrier-offset": [
+      "/media/ece6390/exam-2/38-frequency-and-timing-errors-differ.mp4"
+    ],
+    "carrier-sidebands": [
+      "/media/ece6390/exam-2/42-sidebands-explain-channel-occupancy.mp4"
+    ],
+    "differential-phase": [
+      "/media/ece6390/exam-2/41-encode-the-change-between-phases.mp4"
+    ],
+    "gt-link-margin": [
+      "/media/ece6390/exam-2/25-follow-one-carrier-through-three-noise-measurements.mp4",
+      "/media/ece6390/exam-2/73-how-much-noise-does-the-amplifier-add.mp4"
+    ],
+    "rate-bandwidth": [
+      "/media/ece6390/exam-2/44-from-information-bits-to-radio-bandwidth.mp4",
+      "/media/ece6390/exam-2/46-account-for-every-second-of-a-six-megahertz-channel.mp4"
+    ],
+    "adaptive-modcod": [
+      "/media/ece6390/exam-2/45-adapt-to-the-available-link-quality.mp4"
+    ],
+    "ofdm-multipath": [
+      "/media/ece6390/exam-2/47-multipath-makes-some-frequencies-harder-than-others.mp4"
+    ],
+    "modem-chain": [
+      "/media/ece6390/exam-2/39-i-and-q-create-one-real-radio-waveform.mp4",
+      "/media/ece6390/exam-2/44-from-information-bits-to-radio-bandwidth.mp4"
+    ],
+    "broadcast-constellations": [
+      "/media/ece6390/exam-2/48-rings-and-amplifiers-shape-the-choice.mp4",
+      "/media/ece6390/exam-2/79-how-can-64-symbols-occupy-four-power-levels.mp4"
+    ],
+    "dvbs2-chain": [
+      "/media/ece6390/exam-2/50-a-physical-frame-spends-time-on-overhead.mp4",
+      "/media/ece6390/exam-2/77-how-many-more-bits-fit-in-the-same-channel.mp4"
+    ],
+    "amplifier-backoff": [
+      "/media/ece6390/exam-2/49-why-does-a-satellite-amplifier-squeeze-outer-points.mp4",
+      "/media/ece6390/exam-2/48-rings-and-amplifiers-shape-the-choice.mp4"
+    ],
+    "energy-per-bit": [
+      "/media/ece6390/exam-2/52-energy-definitions-change-comparisons.mp4",
+      "/media/ece6390/exam-2/88-how-much-energy-does-an-uncoded-bit-need.mp4"
+    ],
+    "bpsk-detection": [
+      "/media/ece6390/exam-2/51-an-error-lies-beyond-a-decision-boundary.mp4"
+    ],
+    "qam-error-probability": [
+      "/media/ece6390/exam-2/53-symbol-errors-differ-from-bit-errors.mp4",
+      "/media/ece6390/exam-2/54-count-a-corner-crossing-once.mp4",
+      "/media/ece6390/exam-2/78-a-symbol-error-and-a-bit-error-count-different-things.mp4"
+    ],
+    "product-parity": [
+      "/media/ece6390/exam-2/55-redundancy-defines-legal-sequences.mp4",
+      "/media/ece6390/exam-2/83-which-kind-of-redundancy-protects-a-message.mp4"
+    ],
+    "block-code-distance": [
+      "/media/ece6390/exam-2/55-redundancy-defines-legal-sequences.mp4"
+    ],
+    "convolutional-code": [
+      "/media/ece6390/exam-2/56-a-convolutional-encoder-remembers-history.mp4",
+      "/media/ece6390/exam-2/57-decode-evidence-across-time.mp4"
+    ],
+    "coding-gain": [
+      "/media/ece6390/exam-2/59-read-coding-gain-at-one-error-target.mp4"
+    ],
+    "iterative-decoding": [
+      "/media/ece6390/exam-2/60-sparse-checks-support-iterative-decoding.mp4"
+    ],
+    "ldpc-constraints": [
+      "/media/ece6390/exam-2/61-how-a-parity-check-sends-confidence-back.mp4",
+      "/media/ece6390/exam-2/60-sparse-checks-support-iterative-decoding.mp4"
+    ],
+    "soft-decisions": [
+      "/media/ece6390/exam-2/58-two-weak-votes-against-one-confident-observation.mp4"
+    ],
+    "gnss-orbits": [
+      "/media/ece6390/exam-2/71-measurement-precision-meets-sky-geometry.mp4"
+    ],
+    "doppler-pass": [
+      "/media/ece6390/exam-2/72-doppler-measures-motion-along-the-ray.mp4"
+    ],
+    "pseudorange-clock": [
+      "/media/ece6390/exam-2/66-pseudorange-includes-the-receiver-clock.mp4",
+      "/media/ece6390/exam-2/82-what-does-averaging-four-clock-readings-buy.mp4"
+    ],
+    "gnss-geometry": [
+      "/media/ece6390/exam-2/71-measurement-precision-meets-sky-geometry.mp4",
+      "/media/ece6390/exam-2/91-where-should-three-receivers-listen-from.mp4"
+    ],
+    "pn-correlation": [
+      "/media/ece6390/exam-2/62-a-known-code-becomes-a-stopwatch.mp4",
+      "/media/ece6390/exam-2/63-generate-a-spreading-code-and-test-its-rejection.mp4"
+    ],
+    "lfsr-code": [
+      "/media/ece6390/exam-2/63-generate-a-spreading-code-and-test-its-rejection.mp4"
+    ],
+    "processing-gain": [
+      "/media/ece6390/exam-2/63-generate-a-spreading-code-and-test-its-rejection.mp4",
+      "/media/ece6390/exam-2/84-what-happens-when-a-radio-changes-frequency-mid-message.mp4"
+    ],
+    "gnss-error-budget": [
+      "/media/ece6390/exam-2/69-corrections-target-different-error-mechanisms.mp4",
+      "/media/ece6390/exam-2/80-which-changes-make-a-ranging-signal-more-precise.mp4"
+    ],
+    "navigation-frames": [
+      "/media/ece6390/exam-2/66-pseudorange-includes-the-receiver-clock.mp4"
+    ],
+    "near-far": [
+      "/media/ece6390/exam-2/63-generate-a-spreading-code-and-test-its-rejection.mp4"
+    ],
+    "dual-frequency": [
+      "/media/ece6390/exam-2/70-what-do-two-navigation-frequencies-cancel.mp4"
+    ],
+    "gnss-acquisition": [
+      "/media/ece6390/exam-2/64-acquire-delay-and-frequency-then-track.mp4"
+    ],
+    "gnss-dop-3d": [
+      "/media/ece6390/exam-2/71-measurement-precision-meets-sky-geometry.mp4"
+    ],
+    "code-tracking": [
+      "/media/ece6390/exam-2/65-watch-an-echo-pull-a-ranging-loop-off-time.mp4"
+    ],
+    "tdoa-hyperbola": [
+      "/media/ece6390/exam-2/67-draw-a-position-from-two-differences-of-arrival-time.mp4",
+      "/media/ece6390/exam-2/91-where-should-three-receivers-listen-from.mp4",
+      "/media/ece6390/exam-2/94-why-can-a-precise-arrival-time-point-to-the-wrong-place.mp4"
+    ],
+    "differential-correction": [
+      "/media/ece6390/exam-2/69-corrections-target-different-error-mechanisms.mp4"
+    ],
+    "gps-signal-plan": [
+      "/media/ece6390/exam-2/68-separate-carrier-chip-and-navigation-message-clocks.mp4",
+      "/media/ece6390/exam-2/81-three-ranging-signals-against-one-gps-reference.mp4"
+    ]
+  }
+}

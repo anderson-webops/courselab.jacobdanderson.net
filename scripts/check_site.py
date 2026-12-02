@@ -47,6 +47,9 @@ def check():
         assert (dist / name).is_file(), f'Missing required artifact: {name}'
     allowed_links = {link['url'] for links in json.loads((ROOT / 'src/related-tools.json').read_text()).values() for link in links}
     allowed_links.update(json.loads((ROOT / 'src/provenance.json').read_text()).get('reference_links', []))
+    # Study-video segments are provisioned on the host under /media/ (see the segment archive), not inside dist/.
+    media = {seg[key].lstrip('/') for book in json.loads((ROOT / 'src/video-segments.json').read_text())['books'].values()
+             for segments in book.values() for seg in segments for key in ('video', 'captions')}
     for file in dist.rglob('*.html'):
         text = file.read_text()
         page = Page()
@@ -76,6 +79,9 @@ def check():
                 continue
             target = (file.parent / unquote(parsed.path)).resolve()
             assert target.is_relative_to(dist), f'Path escapes dist: {url}'
+            if tag in ('video', 'track'):
+                assert target.relative_to(dist).as_posix() in media, f'Unlisted media {url}'
+                continue
             if target.is_dir():
                 target /= 'index.html'
             assert target.is_file(), f'Missing linked file {url}'
@@ -95,6 +101,7 @@ def check():
     info = json.loads((dist / 'source-info.json').read_text())
     for name, digest in info['source_sha256'].items():
         assert digest == hashlib.sha256((ROOT / 'src' / name).read_bytes()).hexdigest(), f'Source hash mismatch: {name}'
+    assert all("media-src 'self'" in p.read_text() for p in dist.rglob('*.html') if '<video' in p.read_text())
     headers = (dist / '_headers').read_text()
     assert "frame-ancestors 'none'" in headers
     assert 'immutable' not in headers, 'Unhashed assets must not use immutable caching'

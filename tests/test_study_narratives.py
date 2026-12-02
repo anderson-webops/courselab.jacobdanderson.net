@@ -20,7 +20,7 @@ class Elements(HTMLParser):
 class StudyNarrativeTests(unittest.TestCase):
     def test_both_exam_readings_preserve_all_scientific_figures(self):
         books=json.loads((ROOT/'src/study-narratives.json').read_text())
-        self.assertEqual({b['id']:b['figureCount'] for b in books},{'exam-1':54,'exam-2':138})
+        self.assertEqual({b['id']:b['figureCount'] for b in books},{'exam-1':54,'exam-2':142})
         for book in books:
             for chapter in book['chapters']:
                 with self.subTest(chapter=chapter['route']):

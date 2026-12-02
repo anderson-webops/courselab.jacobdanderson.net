@@ -99,11 +99,29 @@ QUESTIONS = {
 }
 
 
+def video_section(file, relative, segments):
+    """Chapter segments of the study videos, served by the host at /media/; nothing loads until play."""
+    items = []
+    for n, seg in enumerate(segments, 1):
+        minutes, seconds = divmod(round(seg['seconds']), 60)
+        label = ' · '.join(x for x in (f'{minutes}:{seconds:02d}', seg['part'], seg.get('worked') or '') if x)
+        items.append('<li><div class="study-video"><video controls preload="none" playsinline width="1920" height="1080" src="'
+                     + html.escape(relative(file, seg['video']), quote=True) + '"><track kind="captions" srclang="en" label="English" src="'
+                     + html.escape(relative(file, seg['captions']), quote=True) + '"></video><p class="study-video-caption"><strong>'
+                     + html.escape(seg['title']) + '</strong> <span class="study-video-meta">' + html.escape(label) + '</span></p></div></li>')
+    return ('<section class="study-videos" aria-labelledby="video-segments"><h2 id="video-segments">Video segments</h2>'
+            '<p class="study-videos-intro">Read the section first. Each segment opens with the question it answers; pause there and predict the result before it plays.</p>'
+            '<ol class="study-video-list">' + ''.join(items) + '</ol></section>')
+
+
 def build_study_pages(root, csp, courses, page, relative, practice, index):
     source = root/'src/study-narratives.json'
     if not source.exists():
         return {'overview':'','search':[]}
     books=json.loads(source.read_text());dest=root/'dist'
+    manifest=json.loads((root/'src/video-segments.json').read_text()) if (root/'src/video-segments.json').exists() else {'books':{},'topics':{}}
+    videos=manifest['books']
+
     shutil.copytree(root/'src/narrative-figures',dest/'assets/narratives',dirs_exist_ok=True)
     shutil.copyfile(root/'src/narratives.css',dest/'assets/narratives.css')
     topic_lookup={x['route'].rstrip('/').split('/')[-1]:x for x in index if x['course']=='gt/ece6390'}
@@ -132,6 +150,9 @@ def build_study_pages(root, csp, courses, page, relative, practice, index):
                 related.setdefault(ident,[]).append((book['title']+': '+chapter['title']+', Fig. '+fragment[1],chapter['route']+'#'+figure))
             if experiments:
                 content+='<section class="study-experiments"><h2>Explore the figures</h2><ul class="study-links">'+''.join(experiments)+'</ul></section>'
+            segments=videos.get(book['id'],{}).get(chapter['slug'],[])
+            if segments:
+                content+=video_section(file,relative,segments)
             question=QUESTIONS.get(chapter['slug'],QUESTIONS['radio'])
             content+=practice('ece6390-'+book['id']+'-'+chapter['slug'],[dict(zip(('prompt','hint','answer'),question))])
             sequence=[]
@@ -165,4 +186,11 @@ def build_study_pages(root, csp, courses, page, relative, practice, index):
         assert '<section class="topic-reading practice"' in text
         text=text.replace('<section class="topic-reading practice"',section+'<section class="topic-reading practice"',1)
         file.write_text(text)
+    # Last insertion before Practice, so lesson videos sit directly above it.
+    by_path={seg['video']:seg for book in videos.values() for segs in book.values() for seg in segs}
+    for ident,paths in manifest.get('topics',{}).items():
+        lesson='courses/gt/ece6390/topics/'+ident+'/index.html'
+        text=(dest/lesson).read_text();marker='<section class="topic-reading practice"'
+        assert text.count(marker)==1 and 'study-videos' not in text, 'Lesson video slot: '+ident
+        (dest/lesson).write_text(text.replace(marker,video_section(lesson,relative,[by_path[x] for x in paths])+marker,1))
     return {'overview':'<section class="study-overviews"><h2>Study narratives</h2><ul class="study-cards">'+''.join(overview)+'</ul></section>','search':search}
