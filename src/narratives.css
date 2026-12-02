@@ -36,3 +36,15 @@
 .study-video-caption { margin:.45rem 0 0; line-height:1.45; }
 .study-video-meta { display:block; font-size:.9em; opacity:.8; }
 @media print { .study-page { max-width:none; font-size:11pt; } .narrative-figure { break-inside:avoid; } .study-experiments,.study-videos,.study-page .practice,.study-page .topic-sequence { display:none; } }
+
+.practice-packets { list-style:none; padding:0; }
+.practice-packets li { padding:12px 0; border-bottom:1px solid var(--line); }
+.practice-packets p { margin:.15em 0; }
+.practice-document img { display:block; max-width:100%; height:auto; margin:1em 0; background:white; }
+.practice-document math[display=block] { display:block; overflow-x:auto; padding:.35em 0; }
+.practice-document td, .practice-document th { white-space:normal; }
+@media print {
+  .practice-document .topic-breadcrumb, .practice-document h1 + p:has(a) { display:none; }
+  .practice-document h2, .practice-document h3 { break-after:avoid; }
+  .practice-document img, .practice-document tr { break-inside:avoid; }
+}

@@ -2,6 +2,7 @@
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+from zipfile import ZipFile
 import hashlib
 import json
 import re
@@ -94,14 +95,27 @@ def check():
     for file in dist.rglob('*'):
         if not file.is_file():
             continue
-        payload = file.read_bytes()
-        if file.suffix == '.png':
-            assert payload.startswith(b'\x89PNG\r\n\x1a\n'), f'Invalid PNG: {file.name}'
-            text = payload.decode('latin1')
+        def check_payload(name, payload):
+            if name.endswith('.png'):
+                assert payload.startswith(b'\x89PNG\r\n\x1a\n'), f'Invalid PNG: {name}'
+                text = payload.decode('latin1')
+            else:
+                text = payload.decode('utf-8')
+            assert '/Users/' not in text and '/Volumes/' not in text, f'Local path leaked in {name}'
+            assert not re.search(r'\b(?:AKIA[A-Z0-9]{16}|gh[pousr]_[A-Za-z0-9]{20,})\b', text), 'Unexpected credential-shaped value'
+        if file.suffix == '.zip':
+            assert file.relative_to(dist).as_posix() == 'downloads/ece6390-study-sources.zip'
+            with ZipFile(file) as bundle:
+                for name in bundle.namelist():
+                    check_payload(name, bundle.read(name))
+        elif file.suffix == '.pdf':
+            assert file.parent == dist/'downloads'
+            source={'study-narrative-exam-1.pdf':'exam-1.pdf','study-narrative-exam-2.pdf':'exam-2.pdf'}[file.name]
+            data=file.read_bytes()
+            assert data.startswith(b'%PDF-') and data == (ROOT/'src/narrative-downloads'/source).read_bytes()
+            assert not any(marker in data for marker in (b'/Users/', b'/Volumes/', b'file://'))
         else:
-            text = payload.decode('utf-8')
-        assert '/Users/' not in text, f'Local path leaked in {file.name}'
-        assert not re.search(r'\b(?:AKIA[A-Z0-9]{16}|gh[pousr]_[A-Za-z0-9]{20,})\b', text), 'Unexpected credential-shaped value'
+            check_payload(file.name, file.read_bytes())
     info = json.loads((dist / 'source-info.json').read_text())
     for name, digest in info['source_sha256'].items():
         assert digest == hashlib.sha256((ROOT / 'src' / name).read_bytes()).hexdigest(), f'Source hash mismatch: {name}'

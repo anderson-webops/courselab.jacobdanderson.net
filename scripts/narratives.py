@@ -120,6 +120,12 @@ def video_section(file, relative, segments):
             '<ol class="study-video-list">' + ''.join(items) + '</ol></section>')
 
 
+try:
+    from scripts.practice_library import ARCHIVE, build_practice_library
+except ModuleNotFoundError:
+    from practice_library import ARCHIVE, build_practice_library
+
+
 def build_study_pages(root, csp, courses, page, relative, practice, index):
     source = root/'src/study-narratives.json'
     if not source.exists():
@@ -131,10 +137,13 @@ def build_study_pages(root, csp, courses, page, relative, practice, index):
     shutil.copytree(root/'src/narrative-figures',dest/'assets/narratives',dirs_exist_ok=True)
     shutil.copyfile(root/'src/narratives.css',dest/'assets/narratives.css')
     topic_lookup={x['route'].rstrip('/').split('/')[-1]:x for x in index if x['course']=='gt/ece6390'}
-    overview=[];search=[];related={}
+    packets, search=build_practice_library(root,csp,courses,page,relative,books)
+    overview=[];related={}
     for book in books:
         overview_file='courses/gt/ece6390/study/'+book['id']+'/index.html'
         overview_route='/'+overview_file.removesuffix('index.html')
+        pdf='/downloads/study-narrative-'+book['id']+'.pdf'
+        shutil.copyfile(root/'src/narrative-downloads'/(book['id']+'.pdf'),dest/pdf.lstrip('/'))
         chapter_links=[]
         for at,chapter in enumerate(book['chapters']):
             file=chapter['route'].lstrip('/')+'index.html'
@@ -177,7 +186,7 @@ def build_study_pages(root, csp, courses, page, relative, practice, index):
             chapter_links.append('<li><a href="'+relative(overview_file,chapter['route'])+'">'+html.escape(chapter['title'])+'</a></li>')
             search.append({'title':book['title']+': '+chapter['title'],'course':'gt/ece6390','code':'ECE 6390','group':'Study narrative','route':chapter['route'],'text':chapter['title']})
         body=('<main id="main" class="study-page"><p class="topic-breadcrumb"><a href="../../">ECE 6390</a></p><h1>'+book['title']+'</h1><p class="study-summary">'+html.escape(book['description'])+'</p>'
-              '<section><h2>Reading sequence</h2><ol class="study-chapters">'+''.join(chapter_links)+'</ol></section></main>')
+              '<p><a download href="'+relative(overview_file,pdf)+'">Download the complete study narrative (PDF)</a></p><section><h2>Reading sequence</h2><ol class="study-chapters">'+''.join(chapter_links)+'</ol></section>'+packets[book['id']]+'<p><a download href="'+relative(overview_file,ARCHIVE)+'">Download study sources, figures and practice sets (ZIP)</a></p></main>')
         extra='<link rel="stylesheet" href="'+relative(overview_file,'/assets/narratives.css')+'">'
         out=dest/overview_file;out.parent.mkdir(parents=True,exist_ok=True)
         out.write_text(page(overview_file,book['title']+' study narrative',body,csp,courses,'gt/ece6390',extra=extra))
@@ -199,4 +208,4 @@ def build_study_pages(root, csp, courses, page, relative, practice, index):
         text=(dest/lesson).read_text();marker='<section class="topic-reading practice"'
         assert text.count(marker)==1 and 'study-videos' not in text, 'Lesson video slot: '+ident
         (dest/lesson).write_text(text.replace(marker,video_section(lesson,relative,[by_path[x] for x in paths])+marker,1))
-    return {'overview':'<section class="study-overviews"><h2>Study narratives</h2><ul class="study-cards">'+''.join(overview)+'</ul></section>','search':search}
+    return {'overview':'<section class="study-overviews"><h2>Study narratives and practice exams</h2><ul class="study-cards">'+''.join(overview)+'</ul></section>','search':search}

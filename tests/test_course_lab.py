@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 import re
 import unittest
+from zipfile import ZipFile
 from urllib.parse import unquote, urljoin, urlsplit
 
 
@@ -108,16 +109,36 @@ class CourseLabTests(unittest.TestCase):
                 continue
             with self.subTest(artifact=str(artifact.relative_to(DIST))):
                 self.assertNotIn(artifact.suffix.lower(),
-                                 {'.pdf', '.plist', '.py', '.docx', '.note', '.mp3', '.m4a'})
+                                 {'.plist', '.py', '.docx', '.note', '.mp3', '.m4a'})
                 payload = artifact.read_bytes()
-                if artifact.suffix == '.png':
-                    self.assertTrue(payload.startswith(b'\x89PNG\r\n\x1a\n'))
-                    text = payload.decode('latin1')
+                if artifact.suffix == '.pdf':
+                    self.assertIn(artifact.relative_to(DIST).as_posix(), {
+                        'downloads/study-narrative-exam-1.pdf', 'downloads/study-narrative-exam-2.pdf'})
+                    self.assertTrue(payload.startswith(b'%PDF-'))
+                    self.assertNotRegex(payload, rb'file://|/Users/|/Volumes/')
+                elif artifact.suffix == '.zip':
+                    self.assertEqual(artifact, DIST / 'downloads/ece6390-study-sources.zip')
+                    with ZipFile(artifact) as bundle:
+                        self.assertIsNone(bundle.testzip())
+                        self.assertEqual(len(bundle.namelist()), len(set(bundle.namelist())))
+                        self.assertIn('public-references.txt', bundle.namelist())
+                        for name in bundle.namelist():
+                            path = Path(name)
+                            self.assertFalse(path.is_absolute() or '..' in path.parts)
+                            self.assertIn(path.suffix, {'.html', '.png', '.txt'})
+                            self.check_public_payload(path, bundle.read(name))
                 else:
-                    text = payload.decode('utf-8')
-                self.assertNotIn('/Users/', text)
-                self.assertNotIn('/Volumes/', text)
-                self.assertNotRegex(text, r'file://|libgen\.(?:li|rs)|solutions-manual')
+                    self.check_public_payload(artifact, payload)
+
+    def check_public_payload(self, path, payload):
+        if path.suffix == '.png':
+            self.assertTrue(payload.startswith(b'\x89PNG\r\n\x1a\n'))
+            text = payload.decode('latin1')
+        else:
+            text = payload.decode('utf-8')
+        self.assertNotIn('/Users/', text)
+        self.assertNotIn('/Volumes/', text)
+        self.assertNotRegex(text, r'file://|libgen\.(?:li|rs)|solutions-manual')
 
 
 if __name__ == '__main__':

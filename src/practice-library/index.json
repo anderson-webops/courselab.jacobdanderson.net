@@ -1,0 +1,79 @@
+[
+  {
+    "exam": "exam-1",
+    "slug": "orbit-and-rf",
+    "title": "Topic drills and two timed mock exams",
+    "description": "Waves, orbits, look angles, spacecraft, RF links and wire antennas. The final four drills introduce apertures.",
+    "solutions": true
+  },
+  {
+    "exam": "exam-2",
+    "slug": "mock-a",
+    "title": "Practice test A",
+    "description": "I/Q demodulation, block codes, GNSS signals and spot beams.",
+    "solutions": true
+  },
+  {
+    "exam": "exam-2",
+    "slug": "mock-b",
+    "title": "Practice test B",
+    "description": "Digital transmission, phased arrays, error correction and spread spectrum.",
+    "solutions": true
+  },
+  {
+    "exam": "exam-2",
+    "slug": "mock-c",
+    "title": "Practice test C",
+    "description": "Downlink budget, radiolocation, source coding and QAM errors.",
+    "solutions": true
+  },
+  {
+    "exam": "exam-2",
+    "slug": "apertures",
+    "title": "Apertures and dish antennas · papers A and B",
+    "description": "Two 100-point papers on angular patterns, illumination and reflector design.",
+    "solutions": true
+  },
+  {
+    "exam": "exam-2",
+    "slug": "apertures-and-arrays",
+    "title": "Apertures and arrays · papers C and D",
+    "description": "Two 100-point papers on beamwidth, reflector limits and array synthesis.",
+    "solutions": true
+  },
+  {
+    "exam": "exam-2",
+    "slug": "progressive",
+    "title": "Arrays, navigation and digital signals",
+    "description": "Progressive drills from wavelength and phase to receiver timing and digital links.",
+    "solutions": true
+  },
+  {
+    "exam": "exam-2",
+    "slug": "weekly-one",
+    "title": "Apertures to digital signals",
+    "description": "Five paired reading and practice sessions.",
+    "solutions": true
+  },
+  {
+    "exam": "exam-2",
+    "slug": "weekly-two",
+    "title": "Beams, codes and receiver timing",
+    "description": "Five paired sessions on arrays, spreading, navigation and digital communications.",
+    "solutions": true
+  },
+  {
+    "exam": "exam-1",
+    "slug": "foundation-quiz-1",
+    "title": "Orbit, Spacecraft, and RF Foundations",
+    "description": "Five problems · 90 minutes · 100 points.",
+    "solutions": true
+  },
+  {
+    "exam": "exam-2",
+    "slug": "foundation-quiz-2",
+    "title": "Antennas, Digital Links, and Navigation",
+    "description": "Five problems · 90 minutes · 100 points.",
+    "solutions": true
+  }
+]

@@ -1,0 +1,60 @@
+<h2 id="problem-1-elliptical-earth-orbit---20-points">Problem 1: Elliptical Earth orbit - 20 points</h2>
+<p>A satellite has perigee altitude 800 km and apogee altitude 19,000 km.</p>
+<ol type="1">
+<li>Determine semi-major axis and eccentricity. - 8 points</li>
+<li>Determine orbital period. - 6 points</li>
+<li>Determine the ratio of perigee speed to apogee speed without separately calculating both speeds. Explain the conservation law used. - 6 points</li>
+</ol>
+<h2 id="problem-2-geo-viewing-geometry---15-points">Problem 2: GEO viewing geometry - 15 points</h2>
+<p>A ground station is at latitude 28.0 degrees north. Its longitude differs from a GEO satellite’s longitude by 15.0 degrees.</p>
+<ol type="1">
+<li>Determine the Earth-centered angle between the station and satellite subpoint. - 4 points</li>
+<li>Determine slant range. - 5 points</li>
+<li>Determine elevation angle and state whether it meets a 10-degree minimum elevation criterion for this practice problem. Justify the interpretation. - 6 points</li>
+</ol>
+<h2 id="problem-3-link-budget-and-doppler---25-points">Problem 3: Link budget and Doppler - 25 points</h2>
+<p>An 8.20 GHz downlink has slant range 25,000 km. Satellite EIRP is 46 dBW. Ground receive gain is 33 dBi. Combined pointing, polarization, atmospheric, and feeder losses are 3.5 dB. The receiver requires -129 dBW at its input.</p>
+<ol type="1">
+<li>Calculate free-space path loss and received carrier power. - 10 points</li>
+<li>Calculate link margin. - 5 points</li>
+<li>During approach, range decreases at 2.4 km/s. Calculate approximate received-frequency shift and state its sign relative to the transmitted carrier. - 5 points</li>
+<li>Name one transmitter-side and one receiver-side change that could each increase link margin, and name a cost of each. - 5 points</li>
+</ol>
+<h2 id="problem-4-noise-and-weather-margin---20-points">Problem 4: Noise and weather margin - 20 points</h2>
+<p>The receiver in Problem 3 has system noise temperature 450 K and equivalent noise bandwidth 10 MHz.</p>
+<ol type="1">
+<li>Calculate receiver noise power in dBW. - 6 points</li>
+<li>Use your received carrier power to calculate <code>C/N</code>. If Problem 3 is incomplete, carry a symbol for received carrier power. - 6 points</li>
+<li>A rain event adds 2.5 dB attenuation. Determine the new received carrier power and <code>C/N</code>, then explain whether at least 3.0 dB of link margin remains above the receiver-input threshold specified in Problem 3. - 5 points</li>
+<li>Explain why lowering receiver bandwidth is not automatically a valid fix. - 3 points</li>
+</ol>
+<h2 id="problem-5-spacecraft-power-decision---20-points">Problem 5: Spacecraft power decision - 20 points</h2>
+<p>A 100-minute LEO orbit includes 38 minutes of eclipse. Spacecraft load is 500 W in sunlight and 650 W in eclipse. Charge efficiency is 0.85.</p>
+<ol type="1">
+<li>Calculate eclipse energy that must be delivered by storage. - 5 points</li>
+<li>Calculate the additional average solar-array power during sunlight needed to replace that energy. - 5 points</li>
+<li>Compare solar-array area, battery depth of discharge, payload duty cycling, and operational margin as design levers. - 6 points</li>
+<li>Explain one way attitude or thermal requirements could change the power design. - 4 points</li>
+</ol>
+<h2 id="practice-quiz-1-formula-sheet">Practice Quiz 1 formula sheet</h2>
+<ul>
+<li><code>R_E = 6378 km</code></li>
+<li><code>R_GEO = 42164 km</code></li>
+<li><code>mu_E = 398600 km^3/s^2</code> when orbital radii are in kilometers</li>
+<li><code>c = 2.998 x 10^8 m/s</code></li>
+<li><code>k = 1.380649 x 10^-23 J/K</code></li>
+<li><code>a = (r_p + r_a)/2</code></li>
+<li><code>e = (r_a - r_p)/(r_a + r_p)</code></li>
+<li><code>T = 2 pi sqrt(a^3/mu_E)</code></li>
+<li><code>v^2 = mu_E (2/r - 1/a)</code></li>
+<li>At apsides, conservation of angular momentum gives <code>r_p v_p = r_a v_a</code>.</li>
+<li><code>cos(gamma) = cos(latitude) cos(delta_longitude)</code> for an equatorial GEO satellite.</li>
+<li><code>d^2 = R_E^2 + R_GEO^2 - 2 R_E R_GEO cos(gamma)</code></li>
+<li><code>tan(elevation) = [cos(gamma) - R_E/R_GEO] / sin(gamma)</code></li>
+<li><code>L_FS(dB) = 92.45 + 20 log10(f_GHz) + 20 log10(R_km)</code></li>
+<li><code>P_R(dBW) = EIRP(dBW) + G_R(dBi) - L_FS(dB) - L_other(dB)</code></li>
+<li><code>delta_f approximately -(v_r/c) f_c</code>, with positive <code>v_r</code> for increasing range.</li>
+<li><code>P_N = k T B</code></li>
+<li><code>P(dBW) = 10 log10[P(W)]</code></li>
+<li>Energy equals power multiplied by time.</li>
+</ul>

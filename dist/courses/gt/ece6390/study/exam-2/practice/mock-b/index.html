@@ -1,0 +1,328 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://analytics.jacobdanderson.net/api/send; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'"><title>Practice test B | Course Lab</title><link rel="canonical" href="https://courselab.jacobdanderson.net/courses/gt/ece6390/study/exam-2/practice/mock-b/"><link rel="icon" href="../../../../../../../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../../../../../assets/course-lab.css"><link rel="stylesheet" href="../../../../../../../assets/topics.css"><link rel="stylesheet" href="../../../../../../../assets/catalog.css"><link rel="stylesheet" href="../../../../../../../assets/narratives.css"><link rel="stylesheet" href="../../../../../../../assets/status-slots.css"><script src="../../../../../../../assets/status-slots.js" defer></script><script src="../../../../../../../assets/course-pageview.js" data-page-path="/courses/gt/ece6390/study/exam-2/practice/mock-b/" defer></script></head><body class="topic-site"><a class="lab-skip" href="#main">Skip to content</a><header class="catalog-header"><nav class="catalog-bar" aria-label="Site"><div class="catalog-primary"><a data-site-view="courses" href="../../../../../../">Courses</a><a data-site-view="topics" href="../../../../../../../topics/" aria-current="page">Topics</a><a data-site-view="simulations" href="../../../../lab/">Simulations</a></div><a data-site-view="search" href="../../../../../../../search/">Search</a></nav></header><main id="main" class="study-page practice-document"><p class="topic-breadcrumb"><a href="../../../../">Course overview</a> / <a href="../../">Exam 2</a></p><h1>Practice test B</h1><p><a href="solutions/">Worked solutions</a></p><h2 id="short-answer-section-16-points">1. Short Answer Section (16 points)</h2>
+<ol type="a">
+<li><p>To avoid aliasing, a baseband signal of bandwidth <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>B</mi><annotation encoding="application/x-tex">B</annotation></semantics></math> must be sampled at a rate of at least <strong>_____</strong>.</p></li>
+<li><p>Each additional bit of uniform quantization improves the quantization SNR by about <strong>_____</strong> dB.</p></li>
+<li><p>A <strong>_____</strong> (such as <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>-law) reshapes an analog signal before uniform quantization so that quiet passages receive finer steps.</p></li>
+<li><p>True or False: Huffman coding is a lossy compression method. <strong>_____</strong></p></li>
+<li><p>The ratio of chip rate to information bit rate in a direct-sequence spread spectrum system is called the <strong>_____</strong> gain.</p></li>
+<li><p>When a strong nearby transmitter overwhelms a weak distant one sharing the same CDMA channel, the result is called the <strong>_____</strong> problem.</p></li>
+<li><p>North American terrestrial digital television (ATSC) uses <strong>_____</strong> modulation.</p></li>
+<li><p>True or False: A broadside uniform linear array with one-wavelength element spacing has grating lobes along the array axis. <strong>_____</strong></p></li>
+</ol>
+<h2 id="short-discussion-section">2. Short Discussion Section:</h2>
+<p>Answer the questions below with very concise, well-articulated answers. Verbosity will be penalized.</p>
+<ol type="a">
+<li><p>Satellite digital television relies on QPSK and APSK, while terrestrial digital television uses 8-VSB and 64-QAM. Why? (7 points)</p></li>
+<li><p>Forward error correction matters even more on satellite links than on terrestrial links. Why? (6 points)</p></li>
+<li><p>GPS shares one carrier among its satellites with CDMA. Why is this preferable to TDMA or FDMA for this application? (7 points)</p></li>
+</ol>
+<h2 id="digital-transmission-20-points">3. Digital Transmission (20 points):</h2>
+<p><span>You are digitizing a 4.2-MHz baseband analog video signal. You sample 25% faster than the Nyquist rate, quantize each sample with 10 bits, compress the bit stream by a factor of 20 (compressed rate is 1/20 of the uncompressed rate), and protect it with a rate-3/4 forward error correction code. The coded bits are sent with 16-APSK using raised-cosine pulses with roll-off factor <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>0.25</mn></mrow><annotation encoding="application/x-tex">\alpha = 0.25</annotation></semantics></math>.</span></p>
+<ol type="a">
+<li><p>What is the sampling rate? (3 points)</p></li>
+<li><p>What is the uncompressed bit rate? (3 points)</p></li>
+<li><p>What is the coded (transmitted) bit rate? (4 points)</p></li>
+<li><p>What is the symbol rate? (4 points)</p></li>
+<li><p>What RF bandwidth does the signal occupy? (3 points)</p></li>
+<li><p>What is the quantization SNR of each sample? (3 points)</p></li>
+</ol>
+<h2 id="phased-array-20-points">4. Phased Array (20 points):</h2>
+<p><span>An 8-element uniform linear array of isotropic elements operates at 12 GHz with an element spacing of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.7</mn><mi>λ</mi></mrow><annotation encoding="application/x-tex">0.7\lambda</annotation></semantics></math>. The beam is steered 30<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mo>∘</mo></msup><annotation encoding="application/x-tex">^\circ</annotation></semantics></math> from broadside by a progressive phase shift between neighboring elements.</span></p>
+<ol type="a">
+<li><p>What phase step (in degrees) must the feed apply between neighboring elements? (5 points)</p></li>
+<li><p>Does a grating lobe enter visible space? If so, where? (6 points)</p></li>
+<li><p>What is the normalized array factor (in dB) toward broadside while the beam points at 30<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mo>∘</mo></msup><annotation encoding="application/x-tex">^\circ</annotation></semantics></math>? (5 points)</p></li>
+<li><p>Estimate the half-power beamwidth at broadside and at the 30<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mo>∘</mo></msup><annotation encoding="application/x-tex">^\circ</annotation></semantics></math> steering angle. (4 points)</p></li>
+</ol>
+<h2 id="forward-error-correction-14-points">5. Forward Error Correction (14 points):</h2>
+<p><span>Below is a convolutional encoder. The output alternates <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>v</mi><mn>1</mn></msub><mo>,</mo><msub><mi>v</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">v_1, v_2</annotation></semantics></math> for each input bit. Both registers start at 0, and two 0 tail bits follow the data to flush the encoder.</span></p>
+<div class="center">
+<p><img src="figures/questions-01.png" loading="lazy" alt="5. Forward Error Correction (14 points):"></p>
+</div>
+<p>Write the output of this coder for the input sequence 1 0 1 1 (earliest bit first). What are the rate and constraint length of this encoder? (14 points)</p>
+<h2 id="spread-spectrum-10-points">6. Spread Spectrum (10 points):</h2>
+<p><span>A GPS-like direct-sequence receiver uses a 1.023 Mchip/s code with 50 bit/s data. An unmatched interfering signal arrives 50 dB stronger than the desired signal.</span></p>
+<ol type="a">
+<li><p>What is the processing gain in dB? (4 points)</p></li>
+<li><p>What is the signal-to-interference ratio after despreading? (4 points)</p></li>
+<li><p>Name one remedy. (2 points)</p></li>
+</ol>
+<div class="center">
+<p><span><strong>Cheat Sheet</strong></span></p>
+</div>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right"><mi>N</mi><mrow><mtext mathvariant="normal">-bit uniform quantization: </mtext><mspace></mspace></mrow><mrow><mi mathvariant="normal">S</mi><mi mathvariant="normal">N</mi><mi mathvariant="normal">R</mi></mrow></mtd><mtd columnalign="left"><mo>=</mo><mn>6</mn><mi>N</mi><mspace></mspace><mtext mathvariant="normal">dB</mtext></mtd></mtr><mtr><mtd columnalign="right"><msub><mi>B</mi><mrow><mi mathvariant="normal">R</mi><mi>F</mi></mrow></msub></mtd><mtd columnalign="left"><mo>=</mo><msub><mi>R</mi><mi>s</mi></msub><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>α</mi><mo stretchy="false" form="postfix">)</mo><mspace></mspace><mtext mathvariant="normal">(raised-cosine pulses)</mtext></mtd></mtr><mtr><mtd columnalign="right"><mo stretchy="false" form="prefix">|</mo><mi>A</mi><mi>F</mi><mo stretchy="false" form="prefix">(</mo><mi>θ</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="prefix">|</mo></mtd><mtd columnalign="left"><mo>=</mo><mrow><mo stretchy="true" form="prefix">|</mo><mfrac><mrow><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>N</mi><mi>ψ</mi><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mi>N</mi><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mi>ψ</mi><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac><mo stretchy="true" form="postfix">|</mo></mrow><mo>,</mo><mspace></mspace><mi>ψ</mi><mo>=</mo><mi>k</mi><mi>d</mi><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>θ</mi><mo>+</mo><mi>β</mi><mo>,</mo><mspace></mspace><mi>k</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>/</mi><mi>λ</mi></mtd></mtr><mtr><mtd columnalign="right"><msub><mi>θ</mi><mrow><mn>3</mn><mspace></mspace><mi mathvariant="normal">d</mi><mi>B</mi></mrow></msub></mtd><mtd columnalign="left"><mo>≈</mo><mfrac><mrow><mn>0.886</mn><mspace></mspace><mi>λ</mi></mrow><mrow><mi>N</mi><mi>d</mi><mrow><mi mathvariant="normal">cos</mi><mo>&#8289;</mo></mrow><msub><mi>θ</mi><mn>0</mn></msub></mrow></mfrac><mspace></mspace><mtext mathvariant="normal">rad</mtext></mtd></mtr><mtr><mtd columnalign="right"><msub><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mi>C</mi><mi>N</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi mathvariant="normal">d</mi><mi>e</mi><mi>s</mi><mi>p</mi><mi>r</mi><mi>e</mi><mi>a</mi><mi>d</mi></mrow></msub></mtd><mtd columnalign="left"><mo>=</mo><mi>M</mi><msub><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mi>C</mi><mi>N</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mi mathvariant="normal">s</mi><mi>p</mi><mi>r</mi><mi>e</mi><mi>a</mi><mi>d</mi></mrow></msub><mo>,</mo><mspace></mspace><mi>M</mi><mo>=</mo><mfrac><msub><mi>R</mi><mi>c</mi></msub><msub><mi>R</mi><mi>b</mi></msub></mfrac></mtd></mtr><mtr><mtd columnalign="right"><mtext mathvariant="normal">Channel Capacity</mtext></mtd><mtd columnalign="left"><mo>=</mo><mi>B</mi><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mspace></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mfrac><mi>C</mi><mi>N</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{align*}
+N\text{-bit uniform quantization: } \mathrm{SNR} &amp;= 6N\ \text{dB}\\[3pt]B_{\mathrm RF} &amp;= R_s(1+\alpha)\quad\text{(raised-cosine pulses)}\\[3pt]|AF(\theta)| &amp;= \left|\frac{\sin(N\psi/2)}{N\sin(\psi/2)}\right|,\qquad \psi = k d\sin\theta+\beta,\quad k=2\pi/\lambda\\[3pt]\theta_{3\,\mathrm dB} &amp;\approx \frac{0.886\,\lambda}{N d\cos\theta_0}\ \text{rad}\\[3pt]\left(\frac{C}{N}\right)_{\mathrm despread} &amp;= M\left(\frac{C}{N}\right)_{\mathrm spread},\qquad M = \frac{R_c}{R_b}\\[3pt]\text{Channel Capacity} &amp;= B\log_2\!\left(1+\frac{C}{N}\right)
+\end{align*}</annotation></semantics></math></p>
+<div class="center">
+<table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(x)</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(x)</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(x)</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(x)</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(x)</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.00</td>
+<td>0.5</td>
+<td>1.00</td>
+<td>0.1587</td>
+<td>2.00</td>
+<td>0.02275</td>
+<td>3.00</td>
+<td>0.00135</td>
+<td>4.00</td>
+<td>3.167e-05</td>
+</tr>
+<tr>
+<td>0.05</td>
+<td>0.4801</td>
+<td>1.05</td>
+<td>0.1469</td>
+<td>2.05</td>
+<td>0.02018</td>
+<td>3.05</td>
+<td>0.001144</td>
+<td>4.05</td>
+<td>2.561e-05</td>
+</tr>
+<tr>
+<td>0.10</td>
+<td>0.4602</td>
+<td>1.10</td>
+<td>0.1357</td>
+<td>2.10</td>
+<td>0.01786</td>
+<td>3.10</td>
+<td>0.0009676</td>
+<td>4.10</td>
+<td>2.066e-05</td>
+</tr>
+<tr>
+<td>0.15</td>
+<td>0.4404</td>
+<td>1.15</td>
+<td>0.1251</td>
+<td>2.15</td>
+<td>0.01578</td>
+<td>3.15</td>
+<td>0.0008164</td>
+<td>4.15</td>
+<td>1.662e-05</td>
+</tr>
+<tr>
+<td>0.20</td>
+<td>0.4207</td>
+<td>1.20</td>
+<td>0.1151</td>
+<td>2.20</td>
+<td>0.0139</td>
+<td>3.20</td>
+<td>0.0006871</td>
+<td>4.20</td>
+<td>1.335e-05</td>
+</tr>
+<tr>
+<td>0.25</td>
+<td>0.4013</td>
+<td>1.25</td>
+<td>0.1056</td>
+<td>2.25</td>
+<td>0.01222</td>
+<td>3.25</td>
+<td>0.000577</td>
+<td>4.25</td>
+<td>1.069e-05</td>
+</tr>
+<tr>
+<td>0.30</td>
+<td>0.3821</td>
+<td>1.30</td>
+<td>0.0968</td>
+<td>2.30</td>
+<td>0.01072</td>
+<td>3.30</td>
+<td>0.0004834</td>
+<td>4.30</td>
+<td>8.54e-06</td>
+</tr>
+<tr>
+<td>0.35</td>
+<td>0.3632</td>
+<td>1.35</td>
+<td>0.08851</td>
+<td>2.35</td>
+<td>0.009387</td>
+<td>3.35</td>
+<td>0.0004041</td>
+<td>4.35</td>
+<td>6.807e-06</td>
+</tr>
+<tr>
+<td>0.40</td>
+<td>0.3446</td>
+<td>1.40</td>
+<td>0.08076</td>
+<td>2.40</td>
+<td>0.008198</td>
+<td>3.40</td>
+<td>0.0003369</td>
+<td>4.40</td>
+<td>5.413e-06</td>
+</tr>
+<tr>
+<td>0.45</td>
+<td>0.3264</td>
+<td>1.45</td>
+<td>0.07353</td>
+<td>2.45</td>
+<td>0.007143</td>
+<td>3.45</td>
+<td>0.0002803</td>
+<td>4.45</td>
+<td>4.294e-06</td>
+</tr>
+<tr>
+<td>0.50</td>
+<td>0.3085</td>
+<td>1.50</td>
+<td>0.06681</td>
+<td>2.50</td>
+<td>0.00621</td>
+<td>3.50</td>
+<td>0.0002326</td>
+<td>4.50</td>
+<td>3.398e-06</td>
+</tr>
+<tr>
+<td>0.55</td>
+<td>0.2912</td>
+<td>1.55</td>
+<td>0.06057</td>
+<td>2.55</td>
+<td>0.005386</td>
+<td>3.55</td>
+<td>0.0001926</td>
+<td>4.55</td>
+<td>2.682e-06</td>
+</tr>
+<tr>
+<td>0.60</td>
+<td>0.2743</td>
+<td>1.60</td>
+<td>0.0548</td>
+<td>2.60</td>
+<td>0.004661</td>
+<td>3.60</td>
+<td>0.0001591</td>
+<td>4.60</td>
+<td>2.112e-06</td>
+</tr>
+<tr>
+<td>0.65</td>
+<td>0.2578</td>
+<td>1.65</td>
+<td>0.04947</td>
+<td>2.65</td>
+<td>0.004025</td>
+<td>3.65</td>
+<td>0.0001311</td>
+<td>4.65</td>
+<td>1.66e-06</td>
+</tr>
+<tr>
+<td>0.70</td>
+<td>0.242</td>
+<td>1.70</td>
+<td>0.04457</td>
+<td>2.70</td>
+<td>0.003467</td>
+<td>3.70</td>
+<td>0.0001078</td>
+<td>4.70</td>
+<td>1.301e-06</td>
+</tr>
+<tr>
+<td>0.75</td>
+<td>0.2266</td>
+<td>1.75</td>
+<td>0.04006</td>
+<td>2.75</td>
+<td>0.00298</td>
+<td>3.75</td>
+<td>8.842e-05</td>
+<td>4.75</td>
+<td>1.017e-06</td>
+</tr>
+<tr>
+<td>0.80</td>
+<td>0.2119</td>
+<td>1.80</td>
+<td>0.03593</td>
+<td>2.80</td>
+<td>0.002555</td>
+<td>3.80</td>
+<td>7.235e-05</td>
+<td>4.80</td>
+<td>7.933e-07</td>
+</tr>
+<tr>
+<td>0.85</td>
+<td>0.1977</td>
+<td>1.85</td>
+<td>0.03216</td>
+<td>2.85</td>
+<td>0.002186</td>
+<td>3.85</td>
+<td>5.906e-05</td>
+<td>4.85</td>
+<td>6.173e-07</td>
+</tr>
+<tr>
+<td>0.90</td>
+<td>0.1841</td>
+<td>1.90</td>
+<td>0.02872</td>
+<td>2.90</td>
+<td>0.001866</td>
+<td>3.90</td>
+<td>4.81e-05</td>
+<td>4.90</td>
+<td>4.792e-07</td>
+</tr>
+<tr>
+<td>0.95</td>
+<td>0.1711</td>
+<td>1.95</td>
+<td>0.02559</td>
+<td>2.95</td>
+<td>0.001589</td>
+<td>3.95</td>
+<td>3.908e-05</td>
+<td>4.95</td>
+<td>3.711e-07</td>
+</tr>
+<tr>
+<td>1.00</td>
+<td>0.1587</td>
+<td>2.00</td>
+<td>0.02275</td>
+<td>3.00</td>
+<td>0.00135</td>
+<td>4.00</td>
+<td>3.167e-05</td>
+<td>5.00</td>
+<td>2.867e-07</td>
+</tr>
+</tbody>
+</table>
+</div>
+</main></body></html>

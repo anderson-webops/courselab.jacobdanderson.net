@@ -1,0 +1,58 @@
+<h2 id="problem-1-reflector-antenna-design---20-points">Problem 1: Reflector antenna design - 20 points</h2>
+<p>A spacecraft uses a 1.10 m circular reflector at 20.0 GHz with aperture efficiency 0.58.</p>
+<ol type="1">
+<li>Calculate wavelength, effective aperture, and gain in dBi. - 9 points</li>
+<li>Estimate half-power beamwidth. - 4 points</li>
+<li>If RMS surface error is 0.60 mm, calculate the Ruze efficiency factor. - 4 points</li>
+<li>Explain one pointing or deployment implication of the result. - 3 points</li>
+</ol>
+<h2 id="problem-2-array-scan-and-architecture---15-points">Problem 2: Array scan and architecture - 15 points</h2>
+<p>An 8-element linear array of isotropic elements with spacing <code>d = lambda/2</code> scans to 35 degrees from broadside. Treat this as an array-factor-only problem.</p>
+<ol type="1">
+<li>Write a progressive phase law using a clearly stated sign convention. - 5 points</li>
+<li>Explain how you would test for grating lobes if spacing increased to <code>0.80 lambda</code>. - 4 points</li>
+<li>Compare one benefit and one cost of fully digital beamforming with analog phase shifting for a multi-beam satellite payload. - 6 points</li>
+</ol>
+<h2 id="problem-3-end-to-end-digital-rate-and-bandwidth---30-points">Problem 3: End-to-end digital rate and bandwidth - 30 points</h2>
+<p>A 4.0 MHz baseband source is sampled at 10.0 MS/s with 12 bits per sample. Source coding reduces the rate to 40 percent of raw. A rate-2/3 channel code is used. The waveform uses 8-PSK with root-raised-cosine roll-off 0.20.</p>
+<ol type="1">
+<li>Calculate raw, compressed, and coded bit rates. - 8 points</li>
+<li>Calculate symbol rate and approximate occupied bandwidth. - 7 points</li>
+<li>The received waveform has <code>C/N = 8.0 dB</code> in that occupied bandwidth. Calculate <code>E_b/N_0</code> using net information rate. - 7 points</li>
+<li>Explain two reasons that moving to a higher-order constellation may fail to increase useful throughput. - 4 points</li>
+<li>State how coding rate and roll-off could be adapted during a fade without claiming a specific standard. - 4 points</li>
+</ol>
+<h2 id="problem-4-gnss-timing-and-error-geometry---20-points">Problem 4: GNSS timing and error geometry - 20 points</h2>
+<p>A receiver tracks signals with 0.50 microsecond chip duration. Independent one-sigma range errors are 1.8 m ionosphere, 0.7 m troposphere, 1.2 m multipath, 0.5 m receiver noise, and 0.8 m satellite clock/ephemeris. Position geometry factor is 2.1.</p>
+<ol type="1">
+<li>Calculate distance traveled by light in one chip. - 4 points</li>
+<li>Combine range errors by root-sum-square. - 6 points</li>
+<li>Estimate position-domain standard deviation using the given geometry factor. - 4 points</li>
+<li>Explain why the chip distance is much larger than the final error estimate and why poor geometry can still dominate. - 6 points</li>
+</ol>
+<h2 id="problem-5-integrated-adaptive-link-decision---15-points">Problem 5: Integrated adaptive-link decision - 15 points</h2>
+<p>A Ka-band LEO downlink experiences a predicted 4 dB rain fade at a ground site. Before rain, the link has 6 dB margin. The satellite is power-limited, uses a narrow high-gain beam, and must deliver time-sensitive data.</p>
+<ol type="1">
+<li>Determine residual margin under the simplified fade estimate. - 3 points</li>
+<li>Propose a prioritized response using some combination of coding, modulation, data rate, site diversity, scheduling, pointing, storage, and power. - 8 points</li>
+<li>Identify one measurement needed before automating the response and one failure mode of the policy. - 4 points</li>
+</ol>
+<h2 id="practice-quiz-2-formula-sheet">Practice Quiz 2 formula sheet</h2>
+<ul>
+<li><code>c = 2.998 x 10^8 m/s</code></li>
+<li><code>k = 1.380649 x 10^-23 J/K</code></li>
+<li><code>lambda = c/f</code></li>
+<li><code>A_e = eta pi D^2/4</code></li>
+<li><code>G = 4 pi A_e/lambda^2 = eta (pi D/lambda)^2</code></li>
+<li><code>theta_3dB(deg) approximately 70 lambda/D</code></li>
+<li><code>eta_Ruze = exp[-(4 pi sigma/lambda)^2]</code></li>
+<li>For a linear array, <code>AF(theta) = sum_n w_n exp[j n (k d sin(theta) + beta)]</code> for one common broadside convention.</li>
+<li>Possible beam directions satisfy <code>sin(theta_m) = sin(theta_0) + m lambda/d</code> under a consistent sign convention.</li>
+<li><code>raw bit rate = sample rate x bits/sample</code></li>
+<li><code>coded bit rate = information rate / code rate</code></li>
+<li><code>symbol rate = coded bit rate / log2(M)</code></li>
+<li><code>B approximately (1 + alpha) R_s</code></li>
+<li><code>(E_b/N_0)_dB = (C/N)_dB + 10 log10(B/R_b)</code> when <code>R_b</code> is the chosen information-bit rate and definitions are consistent.</li>
+<li>Independent standard deviations combine as <code>sigma_total = sqrt(sum sigma_i^2)</code>.</li>
+<li>Simplified position error equals geometry factor multiplied by range-error standard deviation.</li>
+</ul>

@@ -1,0 +1,323 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://analytics.jacobdanderson.net/api/send; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'"><title>Practice test C | Course Lab</title><link rel="canonical" href="https://courselab.jacobdanderson.net/courses/gt/ece6390/study/exam-2/practice/mock-c/"><link rel="icon" href="../../../../../../../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../../../../../assets/course-lab.css"><link rel="stylesheet" href="../../../../../../../assets/topics.css"><link rel="stylesheet" href="../../../../../../../assets/catalog.css"><link rel="stylesheet" href="../../../../../../../assets/narratives.css"><link rel="stylesheet" href="../../../../../../../assets/status-slots.css"><script src="../../../../../../../assets/status-slots.js" defer></script><script src="../../../../../../../assets/course-pageview.js" data-page-path="/courses/gt/ece6390/study/exam-2/practice/mock-c/" defer></script></head><body class="topic-site"><a class="lab-skip" href="#main">Skip to content</a><header class="catalog-header"><nav class="catalog-bar" aria-label="Site"><div class="catalog-primary"><a data-site-view="courses" href="../../../../../../">Courses</a><a data-site-view="topics" href="../../../../../../../topics/" aria-current="page">Topics</a><a data-site-view="simulations" href="../../../../lab/">Simulations</a></div><a data-site-view="search" href="../../../../../../../search/">Search</a></nav></header><main id="main" class="study-page practice-document"><p class="topic-breadcrumb"><a href="../../../../">Course overview</a> / <a href="../../">Exam 2</a></p><h1>Practice test C</h1><p><a href="solutions/">Worked solutions</a></p><h2 id="short-answer-section-14-points">1. Short Answer Section (14 points)</h2>
+<ol type="a">
+<li><p>As bandwidth grows without bound, reliable communication requires <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>b</mi></msub><mi>/</mi><msub><mi>N</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">E_b/N_0</annotation></semantics></math> of at least <strong>_____</strong> dB.</p></li>
+<li><p>Dilution of precision grows when the satellites in view are clustered <strong>_____</strong>.</p></li>
+<li><p>A receiver at a precisely surveyed location that broadcasts pseudorange corrections enables <strong>_____</strong> GPS.</p></li>
+<li><p>True or False: Combining pseudoranges measured on two carrier frequencies can remove the first-order ionospheric delay. <strong>_____</strong></p></li>
+<li><p>OFDM places a <strong>_____</strong> prefix in front of each symbol to absorb multipath delay spread.</p></li>
+<li><p>True or False: For the same average symbol energy, the points of 16-QAM are closer together than the points of QPSK. <strong>_____</strong></p></li>
+<li><p>In DVB-S2, an outer <strong>_____</strong> code is concatenated with an inner LDPC code.</p></li>
+</ol>
+<h2 id="downlink-budget-and-bit-errors-30-points">2. Downlink Budget and Bit Errors (30 points):</h2>
+<p><span>A geostationary satellite broadcasts a QPSK signal at 12 GHz with an EIRP of 44 dBW. A ground station 38,000 km away receives it with a 0.9 m dish of 65% aperture efficiency and a system noise temperature of 150 K. The symbol rate is 20 Msymbol/s. Assume ideal pointing and polarization.</span></p>
+<ol type="a">
+<li><p>What is the free-space path loss in dB? (5 points)</p></li>
+<li><p>What is the receive antenna gain in dBi? (5 points)</p></li>
+<li><p>What is the received carrier power in dBW? (3 points)</p></li>
+<li><p>What is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mi>/</mi><msub><mi>N</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">C/N_0</annotation></semantics></math> in dB-Hz? (5 points)</p></li>
+<li><p>What are <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>s</mi></msub><mi>/</mi><msub><mi>N</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">E_s/N_0</annotation></semantics></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mi>b</mi></msub><mi>/</mi><msub><mi>N</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">E_b/N_0</annotation></semantics></math> in dB? (4 points)</p></li>
+<li><p>Estimate the uncoded bit error rate. (5 points)</p></li>
+<li><p>A rain storm adds 3 dB of attenuation. Estimate the new bit error rate. (3 points)</p></li>
+</ol>
+<h2 id="radiolocation-analysis-20-points">3. Radiolocation Analysis (20 points):</h2>
+<p><span>A Time Difference Of Arrival (TDOA) system estimates the 2D position of a handset by measuring the arrival time of its signal at 3 carefully synchronized base stations.</span></p>
+<ol type="a">
+<li><p>Sketch the position of the user relative to the 3 base stations that minimizes the dilution of precision. (4 points)</p></li>
+<li><p>The air interface is GSM (RF bandwidth 200 kHz, symbol period <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mi>s</mi></msub><mo>=</mo><mn>3.69</mn><mspace></mspace><mi>μ</mi></mrow><annotation encoding="application/x-tex">T_s = 3.69\ \mu</annotation></semantics></math>s). The handset power measured at each base station is -85 dBm, the in-band interference from nearby users totals -100 dBm, and each measurement radio has a system noise temperature of 290 K. Each base station integrates over 2 ms of symbols. Assuming no dilution of precision and errors due only to noise and interference, what is the expected position standard deviation? (10 points)</p></li>
+<li><p>List two other sources of location error in this system. (3 points)</p></li>
+<li><p>By what factor does the result of (b) change if the integration time grows to 8 ms? (3 points)</p></li>
+</ol>
+<h2 id="source-coding-12-points">4. Source Coding (12 points):</h2>
+<p><span>A source emits five symbols with probabilities A: 0.5, B: 0.2, C: 0.15, D: 0.1, E: 0.05.</span></p>
+<ol type="a">
+<li><p>Build a Huffman code for this source. (6 points)</p></li>
+<li><p>What is the average code length? How does it compare with a fixed-length code? (4 points)</p></li>
+<li><p>What is the entropy of the source? (2 points)</p></li>
+</ol>
+<h2 id="qam-bit-errors-14-points">5. QAM Bit Errors (14 points):</h2>
+<ol type="a">
+<li><p>Estimate the bit error rate of a 16-QAM link operating at a carrier-to-noise ratio of 18 dB. (6 points)</p></li>
+<li><p>What carrier-to-noise ratio would 64-QAM need to achieve the same bit error rate? (5 points)</p></li>
+<li><p>Why do satellite systems label QAM and APSK constellations with a Gray code? (3 points)</p></li>
+</ol>
+<h2 id="search-and-rescue-doppler-10-points">6. Search-and-Rescue Doppler (10 points):</h2>
+<p><span>A search-and-rescue satellite orbits at 850 km in a circular orbit and listens to a distress beacon transmitting at exactly 406 MHz. Ignoring the Earth’s rotation, estimate the largest Doppler shift the satellite can observe from a beacon on the ground.</span></p>
+<div class="center">
+<p><span><strong>Cheat Sheet</strong></span></p>
+</div>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mtable><mtr><mtd columnalign="right"><msub><mi>L</mi><mrow><mi mathvariant="normal">F</mi><mi>S</mi></mrow></msub></mtd><mtd columnalign="left"><mo>=</mo><mn>20</mn><msub><mrow><mi mathvariant="normal">log</mi><mo>&#8289;</mo></mrow><mn>10</mn></msub><mspace></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mn>4</mn><mi>π</mi><mi>R</mi></mrow><mi>λ</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mspace></mspace><mtext mathvariant="normal">dB</mtext><mo>,</mo><mspace></mspace><mi>G</mi><mo>=</mo><mi>η</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>π</mi><mi>D</mi></mrow><mi>λ</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mtd></mtr><mtr><mtd columnalign="right"><msub><mi>N</mi><mn>0</mn></msub></mtd><mtd columnalign="left"><mo>=</mo><mi>k</mi><mi>T</mi><mo>,</mo><mspace></mspace><msub><mi>P</mi><mi>N</mi></msub><mo>=</mo><mi>k</mi><mi>T</mi><mi>B</mi><mo>,</mo><mspace></mspace><mi>k</mi><mo>=</mo><mn>1.3807</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>23</mn></mrow></msup><mspace></mspace><mtext mathvariant="normal">J/K</mtext></mtd></mtr><mtr><mtd columnalign="right"><mfrac><msub><mi>E</mi><mi>s</mi></msub><msub><mi>N</mi><mn>0</mn></msub></mfrac></mtd><mtd columnalign="left"><mo>=</mo><mfrac><mrow><mi>C</mi><mi>/</mi><msub><mi>N</mi><mn>0</mn></msub></mrow><msub><mi>R</mi><mi>s</mi></msub></mfrac><mo>,</mo><mspace></mspace><msub><mtext mathvariant="normal">BER</mtext><mrow><mi mathvariant="normal">Q</mi><mi>P</mi><mi>S</mi><mi>K</mi></mrow></msub><mo>=</mo><mi>Q</mi><mspace></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msqrt><mrow><mn>2</mn><msub><mi>E</mi><mi>b</mi></msub><mi>/</mi><msub><mi>N</mi><mn>0</mn></msub></mrow></msqrt><mo stretchy="true" form="postfix">)</mo></mrow></mtd></mtr><mtr><mtd columnalign="right"><mrow><mtext mathvariant="normal">BER for </mtext><mspace></mspace></mrow><mi>M</mi><mtext mathvariant="normal">-QAM</mtext></mtd><mtd columnalign="left"><mo>≈</mo><mn>4</mn><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mstyle displaystyle="false"><mfrac><mn>1</mn><msqrt><mi>M</mi></msqrt></mfrac></mstyle><mo stretchy="true" form="postfix">)</mo></mrow><mi>Q</mi><mspace></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msqrt><mrow><mn>3</mn><mspace></mspace><mrow><mi mathvariant="normal">C</mi><mi mathvariant="normal">I</mi><mi mathvariant="normal">N</mi><mi mathvariant="normal">R</mi></mrow><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>M</mi><mo>−</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo></mrow></msqrt><mo stretchy="true" form="postfix">)</mo></mrow></mtd></mtr><mtr><mtd columnalign="right"><msub><mi>σ</mi><mi>r</mi></msub></mtd><mtd columnalign="left"><mo>=</mo><mi>c</mi><mspace></mspace><msub><mi>T</mi><mi>c</mi></msub><msqrt><mfrac><mrow><msub><mi>N</mi><mrow><mi mathvariant="normal">s</mi><mi>a</mi><mi>t</mi></mrow></msub><mspace></mspace><msub><mi>T</mi><mi>b</mi></msub></mrow><mrow><mo stretchy="false" form="prefix">(</mo><mi>C</mi><mi>/</mi><mi>N</mi><mo stretchy="false" form="postfix">)</mo><mspace></mspace><msub><mi>T</mi><mrow><mi mathvariant="normal">i</mi><mi>n</mi><mi>t</mi></mrow></msub></mrow></mfrac></msqrt><mo>,</mo><mspace></mspace><mi>c</mi><mo>=</mo><mn>3.0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mspace></mspace><mtext mathvariant="normal">m/s</mtext></mtd></mtr><mtr><mtd columnalign="right"><mi>f</mi></mtd><mtd columnalign="left"><mo>=</mo><msub><mi>f</mi><mi>c</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mfrac><msub><mi>v</mi><mi>R</mi></msub><mi>c</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace></mspace><msub><mi>μ</mi><mi>E</mi></msub><mo>=</mo><mn>3.986</mn><mo>×</mo><msup><mn>10</mn><mn>14</mn></msup><mspace></mspace><msup><mtext mathvariant="normal">m</mtext><mn>3</mn></msup><mi>/</mi><msup><mtext mathvariant="normal">s</mtext><mn>2</mn></msup><mo>,</mo><mspace></mspace><msub><mi>R</mi><mi>E</mi></msub><mo>=</mo><mn>6378</mn><mspace></mspace><mtext mathvariant="normal">km</mtext></mtd></mtr></mtable><annotation encoding="application/x-tex">\begin{align*}
+L_{\mathrm FS} &amp;= 20\log_{10}\!\left(\frac{4\pi R}{\lambda}\right)\ \text{dB},\qquad G = \eta\left(\frac{\pi D}{\lambda}\right)^2\\[3pt]N_0 &amp;= kT,\quad P_N = kTB,\quad k = 1.3807\times10^{-23}\ \text{J/K}\\[3pt]\frac{E_s}{N_0} &amp;= \frac{C/N_0}{R_s},\qquad \text{BER}_{\mathrm QPSK} = Q\!\left(\sqrt{2E_b/N_0}\right)\\[3pt]\text{BER for } M\text{-QAM} &amp;\approx 4\left(1-\tfrac{1}{\sqrt M}\right)Q\!\left(\sqrt{3\,\mathrm{CINR}/(M-1)}\right)\\[3pt]\sigma_r &amp;= c\,T_c\sqrt{\frac{N_{\mathrm sat}\,T_b}{(C/N)\,T_{\mathrm int}}},\qquad c = 3.0\times10^8\ \text{m/s}\\[3pt]f &amp;= f_c\left(1-\frac{v_R}{c}\right),\qquad \mu_E = 3.986\times10^{14}\ \text{m}^3/\text{s}^2,\quad R_E = 6378\ \text{km}
+\end{align*}</annotation></semantics></math></p>
+<div class="center">
+<table>
+<thead>
+<tr>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(x)</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(x)</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(x)</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(x)</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></th>
+<th><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo stretchy="false" form="prefix">(</mo><mi>x</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">Q(x)</annotation></semantics></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.00</td>
+<td>0.5</td>
+<td>1.00</td>
+<td>0.1587</td>
+<td>2.00</td>
+<td>0.02275</td>
+<td>3.00</td>
+<td>0.00135</td>
+<td>4.00</td>
+<td>3.167e-05</td>
+</tr>
+<tr>
+<td>0.05</td>
+<td>0.4801</td>
+<td>1.05</td>
+<td>0.1469</td>
+<td>2.05</td>
+<td>0.02018</td>
+<td>3.05</td>
+<td>0.001144</td>
+<td>4.05</td>
+<td>2.561e-05</td>
+</tr>
+<tr>
+<td>0.10</td>
+<td>0.4602</td>
+<td>1.10</td>
+<td>0.1357</td>
+<td>2.10</td>
+<td>0.01786</td>
+<td>3.10</td>
+<td>0.0009676</td>
+<td>4.10</td>
+<td>2.066e-05</td>
+</tr>
+<tr>
+<td>0.15</td>
+<td>0.4404</td>
+<td>1.15</td>
+<td>0.1251</td>
+<td>2.15</td>
+<td>0.01578</td>
+<td>3.15</td>
+<td>0.0008164</td>
+<td>4.15</td>
+<td>1.662e-05</td>
+</tr>
+<tr>
+<td>0.20</td>
+<td>0.4207</td>
+<td>1.20</td>
+<td>0.1151</td>
+<td>2.20</td>
+<td>0.0139</td>
+<td>3.20</td>
+<td>0.0006871</td>
+<td>4.20</td>
+<td>1.335e-05</td>
+</tr>
+<tr>
+<td>0.25</td>
+<td>0.4013</td>
+<td>1.25</td>
+<td>0.1056</td>
+<td>2.25</td>
+<td>0.01222</td>
+<td>3.25</td>
+<td>0.000577</td>
+<td>4.25</td>
+<td>1.069e-05</td>
+</tr>
+<tr>
+<td>0.30</td>
+<td>0.3821</td>
+<td>1.30</td>
+<td>0.0968</td>
+<td>2.30</td>
+<td>0.01072</td>
+<td>3.30</td>
+<td>0.0004834</td>
+<td>4.30</td>
+<td>8.54e-06</td>
+</tr>
+<tr>
+<td>0.35</td>
+<td>0.3632</td>
+<td>1.35</td>
+<td>0.08851</td>
+<td>2.35</td>
+<td>0.009387</td>
+<td>3.35</td>
+<td>0.0004041</td>
+<td>4.35</td>
+<td>6.807e-06</td>
+</tr>
+<tr>
+<td>0.40</td>
+<td>0.3446</td>
+<td>1.40</td>
+<td>0.08076</td>
+<td>2.40</td>
+<td>0.008198</td>
+<td>3.40</td>
+<td>0.0003369</td>
+<td>4.40</td>
+<td>5.413e-06</td>
+</tr>
+<tr>
+<td>0.45</td>
+<td>0.3264</td>
+<td>1.45</td>
+<td>0.07353</td>
+<td>2.45</td>
+<td>0.007143</td>
+<td>3.45</td>
+<td>0.0002803</td>
+<td>4.45</td>
+<td>4.294e-06</td>
+</tr>
+<tr>
+<td>0.50</td>
+<td>0.3085</td>
+<td>1.50</td>
+<td>0.06681</td>
+<td>2.50</td>
+<td>0.00621</td>
+<td>3.50</td>
+<td>0.0002326</td>
+<td>4.50</td>
+<td>3.398e-06</td>
+</tr>
+<tr>
+<td>0.55</td>
+<td>0.2912</td>
+<td>1.55</td>
+<td>0.06057</td>
+<td>2.55</td>
+<td>0.005386</td>
+<td>3.55</td>
+<td>0.0001926</td>
+<td>4.55</td>
+<td>2.682e-06</td>
+</tr>
+<tr>
+<td>0.60</td>
+<td>0.2743</td>
+<td>1.60</td>
+<td>0.0548</td>
+<td>2.60</td>
+<td>0.004661</td>
+<td>3.60</td>
+<td>0.0001591</td>
+<td>4.60</td>
+<td>2.112e-06</td>
+</tr>
+<tr>
+<td>0.65</td>
+<td>0.2578</td>
+<td>1.65</td>
+<td>0.04947</td>
+<td>2.65</td>
+<td>0.004025</td>
+<td>3.65</td>
+<td>0.0001311</td>
+<td>4.65</td>
+<td>1.66e-06</td>
+</tr>
+<tr>
+<td>0.70</td>
+<td>0.242</td>
+<td>1.70</td>
+<td>0.04457</td>
+<td>2.70</td>
+<td>0.003467</td>
+<td>3.70</td>
+<td>0.0001078</td>
+<td>4.70</td>
+<td>1.301e-06</td>
+</tr>
+<tr>
+<td>0.75</td>
+<td>0.2266</td>
+<td>1.75</td>
+<td>0.04006</td>
+<td>2.75</td>
+<td>0.00298</td>
+<td>3.75</td>
+<td>8.842e-05</td>
+<td>4.75</td>
+<td>1.017e-06</td>
+</tr>
+<tr>
+<td>0.80</td>
+<td>0.2119</td>
+<td>1.80</td>
+<td>0.03593</td>
+<td>2.80</td>
+<td>0.002555</td>
+<td>3.80</td>
+<td>7.235e-05</td>
+<td>4.80</td>
+<td>7.933e-07</td>
+</tr>
+<tr>
+<td>0.85</td>
+<td>0.1977</td>
+<td>1.85</td>
+<td>0.03216</td>
+<td>2.85</td>
+<td>0.002186</td>
+<td>3.85</td>
+<td>5.906e-05</td>
+<td>4.85</td>
+<td>6.173e-07</td>
+</tr>
+<tr>
+<td>0.90</td>
+<td>0.1841</td>
+<td>1.90</td>
+<td>0.02872</td>
+<td>2.90</td>
+<td>0.001866</td>
+<td>3.90</td>
+<td>4.81e-05</td>
+<td>4.90</td>
+<td>4.792e-07</td>
+</tr>
+<tr>
+<td>0.95</td>
+<td>0.1711</td>
+<td>1.95</td>
+<td>0.02559</td>
+<td>2.95</td>
+<td>0.001589</td>
+<td>3.95</td>
+<td>3.908e-05</td>
+<td>4.95</td>
+<td>3.711e-07</td>
+</tr>
+<tr>
+<td>1.00</td>
+<td>0.1587</td>
+<td>2.00</td>
+<td>0.02275</td>
+<td>3.00</td>
+<td>0.00135</td>
+<td>4.00</td>
+<td>3.167e-05</td>
+<td>5.00</td>
+<td>2.867e-07</td>
+</tr>
+</tbody>
+</table>
+</div>
+</main></body></html>
