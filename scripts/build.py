@@ -138,6 +138,8 @@ modules.find(m=>m.id==='array-multiplication').spatialPower=(theta,v)=>arrayFiel
 
 function sourceLabel(source) {''')
     js = replace_once(js, "const groups=[", (ROOT / 'src/course-update.js').read_text() + '\nconst groups=[')
+    js = replace_once(js, 'All 48 received points are visible.', '48 received samples')
+    js = replace_once(js, 'Equal I/Q scale; axes zoom with noise.', 'I/Q axes autoscale equally')
     js = replace_once(js, "const groups=[", (ROOT / 'src/course-extensions.js').read_text() + '\nconst groups=[')
     js = replace_once(js, "const groups=[", (ROOT / 'src/course-navigation.js').read_text() + '\nconst groups=[')
     js = replace_once(js, "const groups=[", (ROOT / 'src/orbit-types.js').read_text() + '\nconst groups=[')

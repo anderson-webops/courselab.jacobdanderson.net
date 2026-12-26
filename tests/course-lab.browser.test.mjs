@@ -241,7 +241,7 @@ try {
               return p.x < -.5 || p.y < -.5 || p.x > view.width + .5 || p.y > view.height + .5; });
         }).map(text => text.textContent);
       }));
-      assert.deepEqual(labelsOutside, [], `${example.id}: SVG label outside viewBox`);
+      assert.deepEqual(labelsOutside, [], `${example.id}: SVG label outside viewBox: ${labelsOutside.join(', ')}`);
       assert.equal(await page.locator('#figure.error').count(), 0);
       if (example.id === 'iq-constellation') {
         const points = await page.locator('#figure svg circle').evaluateAll(elements => elements.map(el => ({
