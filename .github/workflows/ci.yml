@@ -1,0 +1,78 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify checkout
+        run: test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+      - name: Prepare pinned validation tools
+        shell: bash
+        run: |
+          tools="$RUNNER_TEMP/courselab-ci"
+          mkdir -p "$tools/bin"
+          fetch_tool() {
+            local name="$1" version="$2" integrity="$3" archive actual
+            archive="$tools/$name.tgz"
+            curl --proto '=https' --tlsv1.2 --fail --silent --show-error \
+              --connect-timeout 15 --max-time 120 --output "$archive" \
+              "https://registry.npmjs.org/$name/-/$name-$version.tgz"
+            actual="sha512-$(openssl dgst -sha512 -binary "$archive" | openssl base64 -A)"
+            if [[ "$actual" != "$integrity" ]]; then
+              printf 'Integrity check failed for %s@%s\n' "$name" "$version" >&2
+              exit 1
+            fi
+            mkdir "$tools/$name"
+            tar -xzf "$archive" --strip-components=1 -C "$tools/$name"
+          }
+          fetch_tool npm 12.2.3 'sha512-ovmNRRe76Jvcp1E6iOePQ6H9Zr4XMOrqgfaeGNhtRvP3XSl2Lo/a9C1N5/jRlLLrsqCem/omgGdZHpZ5a6yn1Q=='
+          fetch_tool playwright-core 1.65.2 'sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA=='
+          ln -s "$tools/npm/bin/npm-cli.js" "$tools/bin/npm"
+          printf '%s\n' "$tools/bin" >> "$GITHUB_PATH"
+          printf 'PLAYWRIGHT_MODULE=%s\n' "$tools/playwright-core" >> "$GITHUB_ENV"
+      - name: Validate static build and models
+        shell: bash
+        run: |
+          [[ "$(node -p process.versions.node)" == "$(< .node-version)" ]]
+          [[ "npm@$(npm --version)" == "$(node -p 'require("./package.json").packageManager')" ]]
+          npm ci --offline --ignore-scripts --no-audit --no-fund
+          npm audit
+          npm audit --omit=dev
+          npm run validate
+      - name: Run browser acceptance on loopback
+        shell: bash
+        env:
+          ORBITALHW_URL: http://127.0.0.1:4178
+          COURSELAB_URL: http://127.0.0.1:4178
+          PLAYWRIGHT_CHANNEL: chrome
+        run: |
+          python3 -B scripts/serve.py --port 4178 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true; wait "$server_pid" 2>/dev/null || true' EXIT
+          for _ in {1..30}; do
+            kill -0 "$server_pid"
+            if curl --noproxy '*' --fail --silent --max-time 2 --output /dev/null "$ORBITALHW_URL/"; then
+              npm run test:browser
+              exit
+            fi
+            sleep 1
+          done
+          printf 'Loopback preview did not start\n' >&2
+          exit 1
