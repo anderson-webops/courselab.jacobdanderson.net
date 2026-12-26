@@ -367,6 +367,16 @@ def build():
         if (ROOT/'src'/name).exists():
             shutil.copyfile(ROOT/'src'/name,assets/name)
     build_catalog(ROOT, CSP)
+    for lesson, original, caption in [
+        ('code-tracking', 'In-phase echo: α = 0.3, δ = 0.25 chip; early and late samples ½ chip apart balance',
+         'In-phase echo: α = 0.3, δ = 0.25 chip; early–late spacing ½ chip'),
+        ('sinc-reconstruction', 'Samples of a cosine at 0.18 cycles per sample, three of their sinc pulses, and the sum',
+         'Cosine at 0.18 cycles/sample: samples, three sinc pulses and their sum'),
+        ('coding-gain', 'Target 10⁻⁶: uncoded 10.53 dB, coded 4.70 dB. Asymptotic gain 10·log₁₀(r·d) = 6.99 dB.',
+         'At 10⁻⁶: 10.53 → 4.70 dB. Asymptotic gain: 10·log₁₀(r·d) = 6.99 dB.'),
+    ]:
+        page = dest / 'courses/gt/ece6390/topics' / lesson / 'index.html'
+        page.write_text(replace_once(page.read_text(), original, caption))
     shutil.copyfile(ROOT / 'src/course-pageview.js', assets / 'course-pageview.js')
     # Known automatic feedback uses reserved frames on all applicable routes.
     for page in dest.rglob('*.html'):
