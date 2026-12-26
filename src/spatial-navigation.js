@@ -214,10 +214,11 @@
         s += U.text(510, 230, 'Vertical direction component = sin E');
         if (v.separation === 0) {
           s += U.text(510, 275, 'All rays end at the same height.');
-          s += U.text(510, 309, 'Height and clock columns are dependent.');
+          s += U.text(510, 309, 'Height and clock columns');
+          s += U.text(510, 330, 'are linearly dependent.');
         } else {
-          s += U.text(510, 275, 'Two heights give different U components.');
-          s += U.text(510, 309, 'Azimuth spread also affects conditioning.');
+          s += U.text(510, 275, 'Different heights give distinct U values.');
+          s += U.text(510, 309, 'Azimuth spread affects conditioning.');
         }
         s += U.text(45, 425, 'Dashed drops show the horizontal projection of each unit ray.');
         return s;
